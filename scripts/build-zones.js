@@ -56,6 +56,7 @@ const NEW_DUNGEONS = {
 };
 const NEW_DUNGEONS_REF = 'https://wowforeverbuilds.com/leveling/route/horde';
 
+const DUNGEON_SPAN = 5;
 const SHARE = 0.75;
 const band = list => {
   const a = list.slice().sort((x, y) => x - y);
@@ -148,7 +149,11 @@ Object.entries(fc.dungeons || {}).forEach(([name, r]) => { dungeons[name] = { le
 Object.entries(quests).forEach(([name, q]) => {
   const all = q.horde.length >= q.alliance.length ? q.horde : q.alliance;
   if (!INSTANCE.test(name) || RAID.test(name) || dungeons[name] || all.length < MIN_QUESTS) return;
-  dungeons[name] = { levels: band(all), from: 'questie' };
+  // A dungeon's quests sit at the top of its range (Alcaz Prison's are all
+  // 53): a band under DUNGEON_SPAN levels opens DUNGEON_SPAN below its top
+  // (Alcaz 48-53 and Krol'dok 39-44, as announced and foreverchanges say).
+  const [lo, hi] = band(all);
+  dungeons[name] = { levels: [Math.min(lo, hi - DUNGEON_SPAN), hi], from: 'questie' };
 });
 Object.entries(NEW_DUNGEONS).forEach(([name, r]) => { if (!dungeons[name]) dungeons[name] = { levels: r, from: 'announced', ref: NEW_DUNGEONS_REF }; });
 
