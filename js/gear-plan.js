@@ -67,16 +67,28 @@
   const WEIGHTS_RAID = {
     // Per point in AP: Strength 2.2, Agility 1.56, Intellect 2.87 (out of
     // mana 27 s of 180 with raid buffs and no Mana Spring from others), crit
-    // rating 2.88, hit rating 8.1 below the 8% cap (6.4 here for the cap),
+    // rating 2.88, hit rating 7.2 below the 8% cap (RAID_HIT: 2.2 past it),
     // expertise rating 5.45, haste rating 2.42, spell damage 1.31, Nature
     // 0.67, Fire 0.64, weapon DPS 14.4.
-    Enhancement: { strength: 1.1, agility: 0.78, attackPower: 1, crit: 1.44, critRating: 1.44, hit: 3.2, hitRating: 3.2, hasteRating: 1.21, expertiseRating: 2.72,
+    Enhancement: { strength: 1.1, agility: 0.78, attackPower: 1, crit: 1.44, critRating: 1.44, hit: 3.58, hitRating: 3.58, hasteRating: 1.21, expertiseRating: 2.72,
       intellect: 1.43, stamina: 0, spellPower: 0.55, spellDamage: 0.77, natureDamage: 0.48, fireDamage: 0.46 },
     // In spell power: Nature 0.88, Fire 0.12, Intellect 0.61, Spirit 0.28,
     // MP5 0.8, crit rating 0.65, hit rating 1.57 below the cap, haste 0.69.
     Elemental: { spellPower: 1, spellDamage: 1, natureDamage: 0.88, fireDamage: 0.12, frostDamage: 0.12, intellect: 0.73, spellCrit: 0.78, critRating: 0.78,
       spellHit: 1.88, hitRating: 1.88, hasteRating: 0.83, mp5: 0.38, stamina: 0, spirit: 0.34 },
     Restoration: { healing: 1, spellPower: 1, intellect: 0.75, mp5: 1, spirit: 0.5, spellCrit: 0.4, critRating: 0.4, hasteRating: 0.6, stamina: 0 }
+  };
+  // Hit in a raid stops paying at the cap: WEIGHTS_RAID's hit weight ("under")
+  // holds up to `cap` (hit rating, 10 = 1%) counting the recommended raid
+  // build's Tidal Focus (`talent`) and the Dwarf's 1% (`racial`); past it a
+  // point is worth `over`. Enhancement measured with .cache/tools/enhsim2
+  // capscan.js (WoWSims' raid setup, hit rating -50 to +30, Nov 28): 1.46
+  // DPS per rating up to 8% (Dwarf 1% + Tidal Focus 2% + 50 on gear), 0.46
+  // past it (Flametongue and the shocks, spells, keep missing). Elemental:
+  // Classic's 16% spell cap against a level 63 boss, nothing past it.
+  const RAID_HIT = {
+    Enhancement: { cap: 80, talent: 30, racial: { Dwarf: 10 }, over: 1.12 },
+    Elemental: { cap: 160, talent: 50, racial: { Dwarf: 10 }, over: 0 }
   };
   // Enhancement's two-hander: a point of weapon DPS in these units (14.4 AP).
   const DPS_WEIGHT = 7.2;
@@ -462,5 +474,5 @@
   }
   // Quest gold of a level (data/crafts.js, from Classic's quest rewards).
 
-  root.GearPlan = { plan, value, fit, points, candidates, access, favorCost, favorFirst, SLOTS, WEIGHTS, WEIGHTS_RAID, DPS_WEIGHT, POWER, COST, MIN_LEVELS, UPGRADE };
+  root.GearPlan = { plan, value, fit, points, candidates, access, favorCost, favorFirst, SLOTS, WEIGHTS, WEIGHTS_RAID, RAID_HIT, DPS_WEIGHT, POWER, COST, MIN_LEVELS, UPGRADE };
 })(typeof window !== 'undefined' ? window : globalThis);

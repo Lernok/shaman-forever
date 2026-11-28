@@ -114,7 +114,7 @@
       case 'crafted': return t((s.learn || {}).type === 'unreleased' ? 'gp.src.unreleased' : 'wp.src.crafted', { prof: s.profession, yellow: s.yellow, skill: s.yellow }) + (s.viaAH ? ' · ' + t('wp.viaAH') : '');
       case 'boss': return t('wp.src.boss', { npc: s.npc, zone: s.zone || '?' });
       case 'drop': return t('wp.src.drop', { npc: s.npc, zone: s.zone || '?' });
-      case 'trash': return t('wp.src.trash', { zones: (s.zones || []).join(', ') || '?', n: s.count });
+      case 'trash': return s.count ? t('wp.src.trash', { zones: (s.zones || []).join(', ') || '?', n: s.count }) : t('wp.src.trashAny', { zones: (s.zones || []).join(', ') || '?' });
       case 'quest': {
         const from = s.requiredLevel && s.level && s.requiredLevel < s.level ? t('wp.src.from', { level: s.requiredLevel }) : '';
         return t(s.dungeon ? 'wp.src.dquest' : 'wp.src.quest', { quest: s.quest, level: s.level || '?', from: from }) +
