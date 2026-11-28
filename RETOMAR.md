@@ -2,6 +2,12 @@
 
 Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (plan de fases y sesiones).
 
+## 2026-11-28: chequeo general, addon 0.36.1
+
+- **Chequeo:** build, reglas, check-site, smoke (142 vistas), celular, syncs 25→27 OK (tamaños de datos estables). Sin reportes nuevos; visitas en baja (~15/día).
+- **Rangos de mazmorras (8257428):** QuestieDB ya trae las misiones de los dungeons nuevos y daba Alcaz 53-53; build-zones abre 5 niveles debajo del tope (`DUNGEON_SPAN`): Alcaz 48-53, Krol'dok 39-44, las de 60 55-60. El camino de equipo no cambia. Addon 0.36.1 con datos del sync, instalado.
+- **WoWSims upstream después del 25:** Enh cambia <0,5% (sin re-simular). Elemental: retroceso de casteo al recibir golpes (Eye of the Storm y Healing Focus ahora cuentan), rotación nueva (Chain Lightning con Clearcasting, cambio de bastón), proc de armas. Pendiente a decidir con el usuario: re-simular Ele leveo/pesos (Eye of the Storm solo).
+
 ## 2026-11-25: pre-raid, Tier 0.5, pesos re-simulados, addon 0.36.0
 
 - **WoWSims upstream ya trae los hotfixes** (datos de hechizos del cliente hasta el 23-nov, arreglos de Windfury Totem 16-nov y Flurry 17-nov): worktree en `.cache/tools/wowsims-new`, scripts en `.cache/tools/enhsim2` (`ep2.js` pesos, `var.js` builds con maná por hechizo, `coef.js` coeficientes SP/AP y costo de maná). El parche local NOV10 quedó viejo.
