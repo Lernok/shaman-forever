@@ -7712,10 +7712,8 @@
    "steps": 2
   },
   "8918": {
-   "classes": [
-    "SHAMAN"
-   ],
-   "minLevel": 58,
+   "classes": null,
+   "minLevel": null,
    "faction": "horde",
    "instance": null,
    "hardest": {
@@ -7728,10 +7726,8 @@
    "steps": 1
   },
   "8942": {
-   "classes": [
-    "SHAMAN"
-   ],
-   "minLevel": 58,
+   "classes": null,
+   "minLevel": null,
    "faction": "conflict",
    "instance": null,
    "hardest": {
@@ -7756,13 +7752,11 @@
     "from": "wowhead",
     "step": 8932
    },
-   "steps": 25
+   "steps": 41
   },
   "8957": {
-   "classes": [
-    "SHAMAN"
-   ],
-   "minLevel": 58,
+   "classes": null,
+   "minLevel": null,
    "faction": "horde",
    "instance": null,
    "hardest": {
@@ -7775,10 +7769,8 @@
    "steps": 7
   },
   "9011": {
-   "classes": [
-    "SHAMAN"
-   ],
-   "minLevel": 58,
+   "classes": null,
+   "minLevel": null,
    "faction": "horde",
    "instance": null,
    "hardest": {
@@ -17030,9 +17022,21 @@
    "rank": "rare-elite",
    "from": "wowhead"
   },
+  "8207": {
+   "name": "Greater Firebird",
+   "level": 46,
+   "rank": "rare",
+   "from": "wowhead"
+  },
   "8208": {
    "name": "Murderous Blisterpaw",
    "level": 43,
+   "rank": "rare",
+   "from": "wowhead"
+  },
+  "8210": {
+   "name": "Razortalon",
+   "level": 44,
    "rank": "rare",
    "from": "wowhead"
   },
@@ -18702,6 +18706,12 @@
    "name": "Immol'thar",
    "level": 61,
    "rank": "elite",
+   "from": "wowhead"
+  },
+  "11498": {
+   "name": "Skarr the Unbreakable",
+   "level": 58,
+   "rank": "rare-elite",
    "from": "wowhead"
   },
   "11501": {
@@ -20923,6 +20933,12 @@
    "level": null,
    "rank": "elite",
    "from": null
+  },
+  "257034": {
+   "name": "Mad Marrius",
+   "level": 41,
+   "rank": "rare-elite",
+   "from": "wowhead"
   },
   "257059": {
    "name": "Chub'chob",

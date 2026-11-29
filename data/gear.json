@@ -119564,40 +119564,6 @@
    ]
   },
   {
-   "id": 281657,
-   "name": "Corrupted Riverglades Pendant",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 3,
-   "req": 36,
-   "obtain": 36,
-   "ilvl": 41,
-   "bind": "pickup",
-   "stats": {
-    "strength": 6,
-    "agility": 9,
-    "spirit": 6
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_necklace_11",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 36,
-     "rec": 36
-    }
-   ]
-  },
-  {
    "id": 282704,
    "name": "Shadow Council Apprentice's Mantle",
    "kind": "Cloth",
@@ -129770,6 +129736,51 @@
      },
      "asap": 33,
      "rec": 38
+    }
+   ]
+  },
+  {
+   "id": 281657,
+   "name": "Corrupted Riverglades Pendant",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 3,
+   "req": 36,
+   "obtain": 38,
+   "ilvl": 41,
+   "bind": "pickup",
+   "stats": {
+    "strength": 6,
+    "agility": 9,
+    "spirit": 6
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_necklace_11",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Mad Marrius",
+     "npcId": 257034,
+     "zone": "Riverglades",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 36,
+     "rec": 38,
+     "basis": {
+      "name": "Mad Marrius",
+      "level": 41,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -143776,41 +143787,6 @@
    ]
   },
   {
-   "id": 283545,
-   "name": "Moonchaser's Headdress",
-   "kind": "Leather",
-   "slot": "Head",
-   "quality": 2,
-   "req": 41,
-   "obtain": 41,
-   "ilvl": 46,
-   "bind": "equip",
-   "armor": 101,
-   "stats": {
-    "intellect": 13
-   },
-   "bonus": {
-    "spellPower": 15
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_helmet_17",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 41,
-     "rec": 41
-    }
-   ]
-  },
-  {
    "id": 267090,
    "name": "Semblance of Twilight",
    "kind": "Neck",
@@ -152134,41 +152110,6 @@
    ]
   },
   {
-   "id": 286569,
-   "name": "Firebird Leggings",
-   "kind": "Cloth",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 43,
-   "obtain": 43,
-   "ilvl": 48,
-   "bind": "equip",
-   "armor": 55,
-   "stats": {
-    "intellect": 14
-   },
-   "bonus": {
-    "fireDamage": 17
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_cloth_14",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 43,
-     "rec": 43
-    }
-   ]
-  },
-  {
    "id": 274638,
    "name": "Sandfury Pauldrons",
    "kind": "Mail",
@@ -152634,6 +152575,52 @@
      },
      "asap": 39,
      "rec": 43
+    }
+   ]
+  },
+  {
+   "id": 283545,
+   "name": "Moonchaser's Headdress",
+   "kind": "Leather",
+   "slot": "Head",
+   "quality": 2,
+   "req": 41,
+   "obtain": 43,
+   "ilvl": 46,
+   "bind": "equip",
+   "armor": 101,
+   "stats": {
+    "intellect": 13
+   },
+   "bonus": {
+    "spellPower": 15
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_helmet_17",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Razortalon",
+     "npcId": 8210,
+     "zone": "The Hinterlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 41,
+     "rec": 43,
+     "basis": {
+      "name": "Razortalon",
+      "level": 44,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -160127,6 +160114,52 @@
       "rank": "elite",
       "from": "wowhead",
       "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 286569,
+   "name": "Firebird Leggings",
+   "kind": "Cloth",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 43,
+   "obtain": 45,
+   "ilvl": 48,
+   "bind": "equip",
+   "armor": 55,
+   "stats": {
+    "intellect": 14
+   },
+   "bonus": {
+    "fireDamage": 17
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_cloth_14",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Emberwing",
+     "npcId": 8207,
+     "zone": "Tanaris",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 43,
+     "rec": 45,
+     "basis": {
+      "name": "Emberwing",
+      "level": 46,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
      }
     }
    ]
@@ -211262,11 +211295,22 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Skarr the Broken",
+     "npcId": 11498,
+     "zone": null,
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 55,
-     "rec": 55
+     "rec": 55,
+     "basis": {
+      "name": "Skarr the Broken",
+      "level": 58,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -236724,7 +236768,7 @@
       "from": "wowhead",
       "group": true,
       "step": 8932,
-      "steps": 25
+      "steps": 41
      },
      "asap": 58,
      "rec": 58
@@ -236778,7 +236822,7 @@
       "from": "wowhead",
       "group": true,
       "step": 8932,
-      "steps": 25
+      "steps": 41
      },
      "asap": 58,
      "rec": 58
