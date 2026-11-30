@@ -3499,7 +3499,7 @@
    ]
   },
   "272432": {
-   "name": "Totem of the Maelstrom",
+   "name": "Totem of the Storm",
    "sources": [
     {
      "type": "vendor",
@@ -4542,6 +4542,17 @@
     }
    ]
   },
+  "274295": {
+   "name": "Band of Crimson Light",
+   "sources": [
+    {
+     "type": "boss",
+     "npcId": 3975,
+     "npc": "Herod",
+     "zone": "Scarlet Monastery"
+    }
+   ]
+  },
   "274380": {
    "name": "Decaying Flesh Bands",
    "sources": [
@@ -4819,6 +4830,17 @@
      "type": "boss",
      "npcId": 260202,
      "npc": "Deathless Marrow",
+     "zone": "The Drowned City"
+    }
+   ]
+  },
+  "274615": {
+   "name": "Heart of the Primeval",
+   "sources": [
+    {
+     "type": "boss",
+     "npcId": null,
+     "npc": "Primeval Elemental",
      "zone": "The Drowned City"
     }
    ]
@@ -5196,7 +5218,7 @@
      "quest": "Jom-jom's Escape",
      "minLevel": 36,
      "faction": "horde",
-     "zone": null
+     "zone": "Riverglades"
     }
    ]
   },
@@ -5209,7 +5231,7 @@
      "quest": "Jom-jom's Escape",
      "minLevel": 36,
      "faction": "horde",
-     "zone": null
+     "zone": "Riverglades"
     }
    ]
   },
@@ -9607,6 +9629,18 @@
     }
    ]
   },
+  "281665": {
+   "name": "Twilight Forgehammer",
+   "sources": [
+    {
+     "type": "drop",
+     "npcId": 258032,
+     "npc": "Twilight Forgemaster",
+     "zone": "Riverglades",
+     "rare": true
+    }
+   ]
+  },
   "281673": {
    "name": "Loop of Sacrifice",
    "sources": [
@@ -9678,6 +9712,18 @@
      "minLevel": 10,
      "faction": "both",
      "zone": "Tirisfal Glades"
+    }
+   ]
+  },
+  "282070": {
+   "name": "Gruklash's Basher",
+   "sources": [
+    {
+     "type": "drop",
+     "npcId": 8979,
+     "npc": "Gruklash",
+     "zone": "Burning Steppes",
+     "rare": true
     }
    ]
   },

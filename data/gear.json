@@ -1,5 +1,5 @@
 {
- "build": "1.60.1.71139",
+ "build": "1.60.1.71091",
  "gear": [
   {
    "id": 20144,
@@ -115490,15 +115490,9 @@
    "phase": 1,
    "sources": [
     {
-     "type": "crafted",
-     "profession": "Leatherworking",
-     "yellow": 170,
-     "grey": 180,
-     "learn": {
-      "type": "unknown"
-     },
+     "type": "unknown",
      "faction": "both",
-     "confidence": "client-data",
+     "confidence": "community-untested",
      "asap": 35,
      "rec": 35
     }
@@ -115722,7 +115716,9 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Primeval Elemental",
+     "zone": "The Drowned City",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 35,
@@ -123730,11 +123726,21 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Herod",
+     "npcId": 3975,
+     "zone": "Scarlet Monastery",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 37,
-     "rec": 37
+     "rec": 37,
+     "basis": {
+      "name": "Herod",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -125044,6 +125050,332 @@
       "steps": 1
      },
      "asap": 35,
+     "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 274938,
+   "name": "Gnollhide Tunic",
+   "kind": "Leather",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 0,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "pickup",
+   "armor": 110,
+   "stats": {
+    "agility": 11,
+    "spirit": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_leather_02",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Snargl's Snout (Alliance)",
+     "questId": 94679,
+     "level": 40,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "orange": 36,
+      "yellow": 38,
+      "green": 43,
+      "grey": 51
+     },
+     "faction": "alliance",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94679",
+     "basis": {
+      "name": "Snargl",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 36,
+     "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 274939,
+   "name": "Southern Watch Leggings",
+   "kind": "Mail",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 0,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "pickup",
+   "armor": 202,
+   "stats": {
+    "strength": 13,
+    "stamina": 8
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_03",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Snargl's Snout (Alliance)",
+     "questId": 94679,
+     "level": 40,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "orange": 36,
+      "yellow": 38,
+      "green": 43,
+      "grey": 51
+     },
+     "faction": "alliance",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94679",
+     "basis": {
+      "name": "Snargl",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 36,
+     "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 274941,
+   "name": "Bristle Hills Mystic Robe",
+   "kind": "Cloth",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 0,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "pickup",
+   "armor": 53,
+   "stats": {
+    "intellect": 11
+   },
+   "bonus": {
+    "spellPower": 12
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_cloth_24",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Snargl's Snout (Alliance)",
+     "questId": 94679,
+     "level": 40,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "orange": 36,
+      "yellow": 38,
+      "green": 43,
+      "grey": 51
+     },
+     "faction": "alliance",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94679",
+     "basis": {
+      "name": "Snargl",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 36,
+     "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 274942,
+   "name": "Bristlepelt Vest",
+   "kind": "Leather",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 0,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "pickup",
+   "armor": 110,
+   "stats": {
+    "agility": 8,
+    "stamina": 12
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_leather_02",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Snargl's Snout (Horde)",
+     "questId": 94533,
+     "level": 40,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "orange": 36,
+      "yellow": 38,
+      "green": 43,
+      "grey": 51
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94533",
+     "basis": {
+      "name": "Snargl",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 4
+     },
+     "asap": 36,
+     "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 274943,
+   "name": "Gnoll Crusher Leggings",
+   "kind": "Mail",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 0,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "pickup",
+   "armor": 202,
+   "stats": {
+    "strength": 11,
+    "intellect": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_03",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Snargl's Snout (Horde)",
+     "questId": 94533,
+     "level": 40,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "orange": 36,
+      "yellow": 38,
+      "green": 43,
+      "grey": 51
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94533",
+     "basis": {
+      "name": "Snargl",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 4
+     },
+     "asap": 36,
+     "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 274946,
+   "name": "Gnollblood Robe",
+   "kind": "Cloth",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 0,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "pickup",
+   "armor": 53,
+   "stats": {
+    "spirit": 11
+   },
+   "bonus": {
+    "spellPower": 11
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_cloth_24",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Snargl's Snout (Horde)",
+     "questId": 94533,
+     "level": 40,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "orange": 36,
+      "yellow": 38,
+      "green": 43,
+      "grey": 51
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94533",
+     "basis": {
+      "name": "Snargl",
+      "level": 40,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 4
+     },
+     "asap": 36,
      "rec": 37
     }
    ]
@@ -134983,308 +135315,6 @@
    ]
   },
   {
-   "id": 274938,
-   "name": "Gnollhide Tunic",
-   "kind": "Leather",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 0,
-   "obtain": 39,
-   "ilvl": 40,
-   "bind": "pickup",
-   "armor": 110,
-   "stats": {
-    "agility": 11,
-    "spirit": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_leather_02",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Snargl's Snout (Alliance)",
-     "questId": 94679,
-     "level": 40,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "orange": 36,
-      "yellow": 38,
-      "green": 43,
-      "grey": 51
-     },
-     "faction": "alliance",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94679",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
-     "rec": 39
-    }
-   ]
-  },
-  {
-   "id": 274939,
-   "name": "Southern Watch Leggings",
-   "kind": "Mail",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 0,
-   "obtain": 39,
-   "ilvl": 40,
-   "bind": "pickup",
-   "armor": 202,
-   "stats": {
-    "strength": 13,
-    "stamina": 8
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_03",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Snargl's Snout (Alliance)",
-     "questId": 94679,
-     "level": 40,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "orange": 36,
-      "yellow": 38,
-      "green": 43,
-      "grey": 51
-     },
-     "faction": "alliance",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94679",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
-     "rec": 39
-    }
-   ]
-  },
-  {
-   "id": 274941,
-   "name": "Bristle Hills Mystic Robe",
-   "kind": "Cloth",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 0,
-   "obtain": 39,
-   "ilvl": 40,
-   "bind": "pickup",
-   "armor": 53,
-   "stats": {
-    "intellect": 11
-   },
-   "bonus": {
-    "spellPower": 12
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_cloth_24",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Snargl's Snout (Alliance)",
-     "questId": 94679,
-     "level": 40,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "orange": 36,
-      "yellow": 38,
-      "green": 43,
-      "grey": 51
-     },
-     "faction": "alliance",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94679",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
-     "rec": 39
-    }
-   ]
-  },
-  {
-   "id": 274942,
-   "name": "Bristlepelt Vest",
-   "kind": "Leather",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 0,
-   "obtain": 39,
-   "ilvl": 40,
-   "bind": "pickup",
-   "armor": 110,
-   "stats": {
-    "agility": 8,
-    "stamina": 12
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_leather_02",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Snargl's Snout (Horde)",
-     "questId": 94533,
-     "level": 40,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "orange": 36,
-      "yellow": 38,
-      "green": 43,
-      "grey": 51
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94533",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
-     "rec": 39
-    }
-   ]
-  },
-  {
-   "id": 274943,
-   "name": "Gnoll Crusher Leggings",
-   "kind": "Mail",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 0,
-   "obtain": 39,
-   "ilvl": 40,
-   "bind": "pickup",
-   "armor": 202,
-   "stats": {
-    "strength": 11,
-    "intellect": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_03",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Snargl's Snout (Horde)",
-     "questId": 94533,
-     "level": 40,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "orange": 36,
-      "yellow": 38,
-      "green": 43,
-      "grey": 51
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94533",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
-     "rec": 39
-    }
-   ]
-  },
-  {
-   "id": 274946,
-   "name": "Gnollblood Robe",
-   "kind": "Cloth",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 0,
-   "obtain": 39,
-   "ilvl": 40,
-   "bind": "pickup",
-   "armor": 53,
-   "stats": {
-    "spirit": 11
-   },
-   "bonus": {
-    "spellPower": 11
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_cloth_24",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Snargl's Snout (Horde)",
-     "questId": 94533,
-     "level": 40,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "orange": 36,
-      "yellow": 38,
-      "green": 43,
-      "grey": 51
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94533",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
-     "rec": 39
-    }
-   ]
-  },
-  {
    "id": 277207,
    "name": "Well-Weathered Cloak",
    "kind": "Cloth",
@@ -140541,7 +140571,7 @@
       "from": "wowhead",
       "group": false,
       "step": 93062,
-      "steps": 4
+      "steps": 9
      },
      "asap": 38,
      "rec": 40
@@ -144248,14 +144278,11 @@
    "sources": [
     {
      "type": "quest",
-     "quest": "Trol'kalar (2/2)",
+     "quest": "Trol'kalar (given by Trollbane's Tomb)",
      "questId": 646,
+     "level": 42,
      "requiredLevel": 32,
      "zone": "Arathi Highlands",
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/646",
-     "level": 42,
      "bands": {
       "red": 32,
       "orange": 38,
@@ -144263,6 +144290,9 @@
       "green": 45,
       "grey": 53
      },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/646",
      "basis": {
       "name": "Prince Galen Trollbane",
       "level": 44,
@@ -144304,14 +144334,11 @@
    "sources": [
     {
      "type": "quest",
-     "quest": "Trol'kalar (2/2)",
+     "quest": "Trol'kalar (given by Trollbane's Tomb)",
      "questId": 646,
+     "level": 42,
      "requiredLevel": 32,
      "zone": "Arathi Highlands",
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/646",
-     "level": 42,
      "bands": {
       "red": 32,
       "orange": 38,
@@ -144319,6 +144346,9 @@
       "green": 45,
       "grey": 53
      },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/646",
      "basis": {
       "name": "Prince Galen Trollbane",
       "level": 44,
@@ -283967,7 +283997,7 @@
   },
   {
    "id": 272432,
-   "name": "Totem of the Maelstrom",
+   "name": "Totem of the Storm",
    "kind": "Totem",
    "slot": "Relic",
    "quality": 3,

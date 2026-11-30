@@ -1,5 +1,5 @@
 {
- "build": "1.60.1.71139",
+ "build": "1.60.1.71091",
  "weapons": [
   {
    "id": 221518,
@@ -24478,7 +24478,7 @@
       "from": "wowhead",
       "group": false,
       "step": 93062,
-      "steps": 4
+      "steps": 9
      },
      "asap": 38,
      "rec": 40
@@ -25068,7 +25068,7 @@
       "from": "wowhead",
       "group": false,
       "step": 93062,
-      "steps": 4
+      "steps": 9
      },
      "asap": 38,
      "rec": 40
@@ -25537,40 +25537,6 @@
    ]
   },
   {
-   "id": 281665,
-   "name": "Twilight Forgehammer",
-   "kind": "1H Mace",
-   "quality": 3,
-   "req": 41,
-   "obtain": 41,
-   "ilvl": 46,
-   "bind": "pickup",
-   "dps": 31,
-   "speed": 2.5,
-   "dmgMin": 54,
-   "dmgMax": 101,
-   "stats": {},
-   "bonus": {},
-   "equip": [],
-   "chance": [
-    "Chance on hit: Blast the target with the fires of a forge, inflicting 51 Fire damage."
-   ],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_hammer_20",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 41,
-     "rec": 41
-    }
-   ]
-  },
-  {
    "id": 4128,
    "name": "Silver Spade",
    "kind": "2H Mace",
@@ -25879,10 +25845,14 @@
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/95267",
      "basis": {
-      "from": "quest-level",
-      "group": false
+      "name": "Monstrous Threshadon",
+      "level": 42,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
      },
-     "asap": 38,
+     "asap": 39,
      "rec": 41
     }
    ]
@@ -27191,6 +27161,62 @@
    ]
   },
   {
+   "id": 275011,
+   "name": "Thud Hammer",
+   "kind": "2H Mace",
+   "quality": 2,
+   "req": 0,
+   "obtain": 43,
+   "ilvl": 46,
+   "bind": "pickup",
+   "dps": 35.57,
+   "speed": 3.5,
+   "dmgMin": 99,
+   "dmgMax": 150,
+   "stats": {
+    "strength": 13,
+    "stamina": 13
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_hammer_09",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Death to the Executioner",
+     "questId": 95433,
+     "level": 46,
+     "requiredLevel": 36,
+     "zone": "Riverglades",
+     "bands": {
+      "red": 36,
+      "orange": 42,
+      "yellow": 44,
+      "green": 49,
+      "grey": 58
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/95433",
+     "basis": {
+      "name": "Executioner Morg",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 41,
+     "rec": 43
+    }
+   ]
+  },
+  {
    "id": 9679,
    "name": "Tok'kar's Murloc Chopper",
    "kind": "2H Axe",
@@ -27389,6 +27415,51 @@
      "confidence": "classic-assumed",
      "asap": 43,
      "rec": 43
+    }
+   ]
+  },
+  {
+   "id": 281665,
+   "name": "Twilight Forgehammer",
+   "kind": "1H Mace",
+   "quality": 3,
+   "req": 41,
+   "obtain": 43,
+   "ilvl": 46,
+   "bind": "pickup",
+   "dps": 31,
+   "speed": 2.5,
+   "dmgMin": 54,
+   "dmgMax": 101,
+   "stats": {},
+   "bonus": {},
+   "equip": [],
+   "chance": [
+    "Chance on hit: Blast the target with the fires of a forge, inflicting 51 Fire damage."
+   ],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_hammer_20",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Twilight Forgemaster",
+     "npcId": 258032,
+     "zone": "Riverglades",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 41,
+     "rec": 43,
+     "basis": {
+      "name": "Twilight Forgemaster",
+      "level": 46,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -28662,58 +28733,6 @@
       "steps": 7
      },
      "asap": 43,
-     "rec": 45
-    }
-   ]
-  },
-  {
-   "id": 275011,
-   "name": "Thud Hammer",
-   "kind": "2H Mace",
-   "quality": 2,
-   "req": 0,
-   "obtain": 45,
-   "ilvl": 46,
-   "bind": "pickup",
-   "dps": 35.57,
-   "speed": 3.5,
-   "dmgMin": 99,
-   "dmgMax": 150,
-   "stats": {
-    "strength": 13,
-    "stamina": 13
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_hammer_09",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Death to the Executioner",
-     "questId": 95433,
-     "level": 46,
-     "requiredLevel": 36,
-     "zone": "Riverglades",
-     "bands": {
-      "red": 36,
-      "orange": 42,
-      "yellow": 44,
-      "green": 49,
-      "grey": 58
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/95433",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 36,
      "rec": 45
     }
    ]
@@ -36091,42 +36110,6 @@
    ]
   },
   {
-   "id": 282070,
-   "name": "Gruklash's Basher",
-   "kind": "2H Mace",
-   "quality": 2,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "equip",
-   "dps": 47.36,
-   "speed": 3.6,
-   "dmgMin": 136,
-   "dmgMax": 205,
-   "stats": {
-    "strength": 18,
-    "stamina": 13,
-    "spirit": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_hammer_21",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 56,
-     "rec": 56
-    }
-   ]
-  },
-  {
    "id": 274270,
    "name": "Weed Whacker",
    "kind": "2H Axe",
@@ -39839,6 +39822,53 @@
      "confidence": "classic-assumed",
      "asap": 58,
      "rec": 58
+    }
+   ]
+  },
+  {
+   "id": 282070,
+   "name": "Gruklash's Basher",
+   "kind": "2H Mace",
+   "quality": 2,
+   "req": 56,
+   "obtain": 58,
+   "ilvl": 61,
+   "bind": "equip",
+   "dps": 47.36,
+   "speed": 3.6,
+   "dmgMin": 136,
+   "dmgMax": 205,
+   "stats": {
+    "strength": 18,
+    "stamina": 13,
+    "spirit": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_hammer_21",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Gruklash",
+     "npcId": 8979,
+     "zone": "Burning Steppes",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 56,
+     "rec": 58,
+     "basis": {
+      "name": "Gruklash",
+      "level": 59,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },

@@ -8799,7 +8799,7 @@
     "from": "wowhead",
     "step": 93062
    },
-   "steps": 4
+   "steps": 9
   },
   "93165": {
    "classes": null,
@@ -9039,8 +9039,14 @@
    "minLevel": 36,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
-   "steps": 1
+   "hardest": {
+    "id": 255906,
+    "name": "Snargl",
+    "level": 40,
+    "rank": "elite",
+    "from": "wowhead"
+   },
+   "steps": 4
   },
   "94556": {
    "classes": null,
@@ -9055,7 +9061,13 @@
    "minLevel": 36,
    "faction": "alliance",
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 255906,
+    "name": "Snargl",
+    "level": 40,
+    "rank": "elite",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "94768": {
@@ -9265,7 +9277,13 @@
    "minLevel": 38,
    "faction": null,
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 260244,
+    "name": "Monstrous Threshadon",
+    "level": 42,
+    "rank": "normal",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "95273": {
@@ -9311,7 +9329,13 @@
    "minLevel": 36,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 256891,
+    "name": "Executioner Morg",
+    "level": 46,
+    "rank": "elite",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "95483": {
@@ -17352,6 +17376,12 @@
    "rank": "normal",
    "from": "wowhead"
   },
+  "8979": {
+   "name": "Gruklash",
+   "level": 59,
+   "rank": "rare",
+   "from": "wowhead"
+  },
   "8981": {
    "name": "Malfunctioning Reaver",
    "level": 56,
@@ -20862,6 +20892,12 @@
    "rank": "elite",
    "from": "wowhead"
   },
+  "255906": {
+   "name": "Snargl",
+   "level": 40,
+   "rank": "elite",
+   "from": "wowhead"
+  },
   "255995": {
    "name": "Strashaz Soldier",
    "level": null,
@@ -20922,6 +20958,12 @@
    "rank": "elite",
    "from": "wowhead"
   },
+  "256891": {
+   "name": "Executioner Morg",
+   "level": 46,
+   "rank": "elite",
+   "from": "wowhead"
+  },
   "256966": {
    "name": "Skypriest Aanders",
    "level": 8,
@@ -20944,6 +20986,12 @@
    "name": "Chub'chob",
    "level": 45,
    "rank": "elite",
+   "from": "wowhead"
+  },
+  "258032": {
+   "name": "Twilight Forgemaster",
+   "level": 46,
+   "rank": "rare-elite",
    "from": "wowhead"
   },
   "258042": {
@@ -21024,6 +21072,18 @@
    "rank": "elite",
    "from": null
   },
+  "259054": {
+   "name": "Wildplains Patriarch",
+   "level": 39,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "259055": {
+   "name": "Wildplains Huntress",
+   "level": 39,
+   "rank": "normal",
+   "from": "wowhead"
+  },
   "259267": {
    "name": "Plains Coyote",
    "level": 37,
@@ -21094,6 +21154,12 @@
    "name": "Scoutmaster Vargas",
    "level": 42,
    "rank": "elite",
+   "from": "wowhead"
+  },
+  "260244": {
+   "name": "Monstrous Threshadon",
+   "level": 42,
+   "rank": "normal",
    "from": "wowhead"
   },
   "260322": {
@@ -21244,6 +21310,18 @@
    "name": "Scaldaron",
    "level": 43,
    "rank": "rare-elite",
+   "from": "wowhead"
+  },
+  "263307": {
+   "name": "Glade Viper",
+   "level": 38,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "263343": {
+   "name": "Low Plains Buzzard",
+   "level": 38,
+   "rank": "normal",
    "from": "wowhead"
   },
   "263380": {

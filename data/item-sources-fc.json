@@ -1,7 +1,7 @@
 {
  "_readme": "Fuentes de misión del equipo nuevo de Forever (items) y datos de Forever de las misiones de Classic que dan equipo (quests), leídos de foreverchanges.pro, un dato por ítem o misión, citado en ref. Generado por scripts/fetch-item-sources.js; no editar a mano: las correcciones van en data/item-sources.json.",
  "source": "https://foreverchanges.pro",
- "fetched": "2026-11-23",
+ "fetched": "2026-11-30",
  "items": {
   "246164": {
    "name": "Skullthumper",
@@ -3203,6 +3203,52 @@
      "faction": "horde",
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/3341"
+    }
+   ]
+  },
+  "270082": {
+   "name": "Ceremonial Gown",
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Trol'kalar (given by Trollbane's Tomb)",
+     "questId": 646,
+     "level": 42,
+     "requiredLevel": 32,
+     "zone": "Arathi Highlands",
+     "bands": {
+      "red": 32,
+      "orange": 38,
+      "yellow": 40,
+      "green": 45,
+      "grey": 53
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/646"
+    }
+   ]
+  },
+  "270083": {
+   "name": "Blooded Pants",
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Trol'kalar (given by Trollbane's Tomb)",
+     "questId": 646,
+     "level": 42,
+     "requiredLevel": 32,
+     "zone": "Arathi Highlands",
+     "bands": {
+      "red": 32,
+      "orange": 38,
+      "yellow": 40,
+      "green": 45,
+      "grey": 53
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/646"
     }
    ]
   },
