@@ -722,6 +722,99 @@ local function gearTips()
 end
 SF.gearReport = gearReport
 
+-- "Pre-raid": the site's pre-raid set (Equipo › Pre-raid: no world drops, PvP
+-- in) for your spec, race and crafting professions; the pieces you don't
+-- have yet, by what the set loses without each one, and the next step of the
+-- Reals and the Tier 0.5 chain (a step is done when one of its quests is).
+local preTips
+do
+  local PRE_ICON = "Interface\\Icons\\INV_Chest_Chain_15"
+  local STEP_ICON = "Interface\\Icons\\INV_Misc_Note_01"
+  local function langCode() return (db and db.lang) or ((GetLocale() or ""):sub(1, 2) == "es" and "es" or "en") end
+  local function prePct(permille)
+    local s = string.format("+%.1f%%", permille / 10)
+    if langCode() == "es" then s = s:gsub("%.", ",") end
+    return s
+  end
+  local function preSet()
+    local P = D.pre
+    if not P then return nil, {} end
+    local spec = cdb.spec or "Enhancement"
+    local _, race = UnitRace("player")
+    local rk = (spec ~= "Restoration" and race == "Dwarf") and "d" or "o"
+    local profs, mine = {}, myProfessions()
+    for en in pairs(mine) do profs[#profs + 1] = en end
+    table.sort(profs)
+    local function get(k) local s = P.sets[k]; if type(s) == "string" then s = P.sets[s] end; return s end
+    local base = spec .. "|" .. rk .. "|"
+    local set = get(base .. table.concat(profs, ","))
+    if not set then for _, pr in ipairs(profs) do set = get(base .. pr); if set then break end end end
+    local names = {}
+    for _, en in ipairs(profs) do names[#names + 1] = mine[en].name or en end
+    return set or get(base), names
+  end
+  local function preSrc(id)
+    local _, race = UnitRace("player")
+    local s = (race == "Dwarf" and D.pre.srcA and D.pre.srcA[id]) or D.pre.src[id] or {}
+    if s.k == "t05" then return L().preT05 end
+    if s.k == "pvp" then return string.format(L().prePvp, zoneName(s.z)) end
+    if s.t == "vendor" then return string.format(L().vendor, s.n or "?") .. " · " .. zoneName(s.z) end
+    if s.t == "boss" then return string.format(L().preBoss, s.n or "?", zoneName(s.z)) end
+    if s.t == "quest" then return string.format(L().quest, s.n or "?") .. (s.z and (" · " .. zoneName(s.z)) or "") end
+    if s.t == "crafted" then local m = myProfessions()[s.n or ""]; return string.format(L().preCraft, m and m.name or s.n or "?") end
+    if s.t == "trash" or s.t == "drop" then return string.format(L().preDrop, s.n or zoneName(s.z)) end
+    return "?"
+  end
+  -- Argent Dawn Honored (the step with no quest): its standing, or a later step done.
+  local function argentHonored()
+    if not GetFactionInfoByID then return false end
+    local ok, _, _, standing = pcall(GetFactionInfoByID, 529)
+    standing = ok and readable(standing)
+    return type(standing) == "number" and standing >= 6
+  end
+  local function preSteps()
+    local steps, later = {}, false
+    local list = D.pre.plan or {}
+    for i = #list, 1, -1 do
+      local st = list[i]
+      local done = later
+      if not done then
+        for _, q in ipairs(st.q or {}) do if Api.questDone(q) then done = true; break end end
+        if not done and st.id == "argent" then done = argentHonored() end
+      end
+      later = later or done
+      steps[i] = { st = st, done = done }
+    end
+    return steps
+  end
+  preTips = function()
+    local set, profs = preSet()
+    if not set then return {} end
+    local have, left, missing = 0, 0, {}
+    for _, e in ipairs(set) do
+      if owned(e[1]) then have = have + 1 else missing[#missing + 1] = e; left = left + e[2] end
+    end
+    local tips = { { key = "pre:all", icon = PRE_ICON, head = string.format(L().preHead, have, #set),
+      src = string.format(L().preFor, specName(), #profs > 0 and table.concat(profs, ", ") or L().preNoProf),
+      gain = #missing > 0 and string.format(L().preLeft, prePct(left)) or L().preDone, lines = { L().preTip } } }
+    local steps, done = preSteps(), 0
+    local nextStep
+    for _, x in ipairs(steps) do if x.done then done = done + 1 elseif not nextStep then nextStep = x.st end end
+    if nextStep then
+      local text = nextStep[langCode()] or nextStep.es
+      tips[#tips + 1] = { key = "pre:step", icon = STEP_ICON, head = string.format(L().preStep, nextStep.l), src = text,
+        gain = string.format(L().preSteps, done, #steps), lines = { text } }
+    end
+    for _, e in ipairs(missing) do
+      local src = D.pre.src[e[1]] or {}
+      tips[#tips + 1] = { key = "pre:" .. e[1], item = e[1], head = slotName(src.s) .. ": " .. Api.itemName(e[1]),
+        src = preSrc(e[1]), gain = e[2] >= 1 and prePct(e[2]) or L().preSmall }
+    end
+    return tips
+  end
+end
+SF.preTips = preTips
+
 -- Dungeon quests to pick up before a dungeon of your level: a few levels
 -- before its range up to its end. Quests you can't start yet (a chain) point
 -- to where the chain starts. inZone: only those given in the zone you're in.
@@ -1521,7 +1614,7 @@ local function makeFrame()
   frame.tab = "next"
   frame.tabs = {}
   local x = 10
-  for _, kind in ipairs({ "next", "prog", "hidden", "gear" }) do
+  for _, kind in ipairs({ "next", "prog", "hidden", "gear", "pre" }) do
     local b = CreateFrame("Button", nil, frame)
     b:SetHeight(20)
     b:SetPoint("TOPLEFT", x, -32)
@@ -1573,13 +1666,15 @@ function render()
     tips = prog
   elseif tab == "gear" then
     tips = gearTips()
+  elseif tab == "pre" then
+    tips = preTips()
   else
     tips = archived()
   end
   local counts = { prog = #prog, hidden = #archived() }
   local labels = { prog = L().tabProg, hidden = L().tabHidden }
   for kind, b in pairs(frame.tabs) do
-    local label = kind == "next" and L().tabNext or kind == "gear" and L().tabGear or string.format(labels[kind], counts[kind])
+    local label = kind == "next" and L().tabNext or kind == "gear" and L().tabGear or kind == "pre" and L().tabPre or string.format(labels[kind], counts[kind])
     b.text:SetText(label)
     b:SetWidth(b.text:GetStringWidth() + 10)
     b.line:SetShown(kind == tab)
@@ -1588,6 +1683,7 @@ function render()
   frame.tabs.prog:SetPoint("TOPLEFT", frame.tabs.next, "TOPRIGHT", 6, 0)
   frame.tabs.hidden:SetPoint("TOPLEFT", frame.tabs.prog, "TOPRIGHT", 6, 0)
   frame.tabs.gear:SetPoint("TOPLEFT", frame.tabs.hidden, "TOPRIGHT", 6, 0)
+  frame.tabs.pre:SetPoint("TOPLEFT", frame.tabs.gear, "TOPRIGHT", 6, 0)
   frame.title:SetText(frame.lastTitle or "")
   frame.spec.text:SetText(string.format(L().spec, specName()))
   local fit = cdb.size and math.max(1, math.min(ROWS, math.floor(((frame.sizing and frame:GetHeight() or cdb.size[2]) - TOP - 26) / ROW_H))) or AUTO
@@ -1601,15 +1697,15 @@ function render()
       local have = tip.q and carrying(tip.q)
       r.have:SetShown(have and true or false)
       r.gain:SetText(have and (L().haveQuest .. (tip.gain and (" · " .. tip.gain) or "")) or tip.gain or "")
-      r:SetAlpha((tab == "next" or tab == "prog" or tab == "gear") and 1 or 0.75)
-      r.dismiss:SetShown(tab ~= "gear")
+      r:SetAlpha((tab == "next" or tab == "prog" or tab == "gear" or tab == "pre") and 1 or 0.75)
+      r.dismiss:SetShown(tab ~= "gear" and tab ~= "pre")
       r:Show()
     else
       r:Hide()
     end
   end
   local n = math.min(#tips, fit)
-  frame.empty:SetText(#tips == 0 and (tab == "next" and L().nothing or tab == "prog" and L().nothingProg or L().nothingHidden) or "")
+  frame.empty:SetText(#tips == 0 and (tab == "next" and L().nothing or tab == "prog" and L().nothingProg or tab == "pre" and L().preNone or L().nothingHidden) or "")
   frame.more:ClearAllPoints()
   frame.more:SetPoint("TOPLEFT", 10, -TOP - 4 - n * ROW_H)
   frame.more:SetText(#tips > fit and string.format(L().more, #tips - fit) or "")
@@ -1617,7 +1713,7 @@ function render()
   frame.hint:ClearAllPoints()
   frame.hint:SetPoint("TOPLEFT", 10, -TOP - 4 - n * ROW_H - extra)
   frame.hint:SetPoint("RIGHT", -40, 0)
-  frame.hint:SetText(n > 0 and (tab == "hidden" and L().hintHidden or tab == "gear" and L().hintGear or L().hint) or "")
+  frame.hint:SetText(n > 0 and (tab == "hidden" and L().hintHidden or tab == "gear" and L().hintGear or tab == "pre" and L().hintPre or L().hint) or "")
   if not frame.sizing then
     if cdb.size then frame:SetSize(cdb.size[1], cdb.size[2])
     else frame:SetHeight(#tips == 0 and (TOP + 34) or (TOP + 26 + n * ROW_H + extra)) end
@@ -3519,6 +3615,9 @@ SlashCmdList.SHAMANFOREVER = function(msg)
   elseif cmd == "equipo" or cmd == "gear" then
     SF.open(true)
     if frame then frame.tab = "gear"; render() end
+  elseif cmd == "prerraid" or cmd == "preraid" or cmd == "pre" then
+    SF.open(true)
+    if frame then frame.tab = "pre"; render() end
   elseif cmd == "talentos" or cmd == "talents" then
     cdb.talents = not cdb.talents
     say(L().help[5]:format(onOff(cdb.talents)))

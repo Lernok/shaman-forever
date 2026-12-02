@@ -1,0 +1,74 @@
+{
+  "_readme": "Pasos del pre-raid que no son una pieza: los Reals de Pix Xizzix y la cadena del Tier 0.5 (Dungeon Set 2). Cada paso: done = misiones (nombre en QuestieDB) que lo dan por hecho al completarse cualquiera (el addon las convierte en ids); sin done se tilda a mano. Fuentes: forg.gg/en/forever/tips/dungeon-set-2-upgrade, wowhandbook.com/endgame/t05-upgrade, zockify.com/forever/tier-0-5, conquestcapped.com (Reals y Tier 0.5), mmonerds.com (Pix Xizzix); leídas el 2026-12-02.",
+  "steps": [
+    {
+      "id": "reals",
+      "level": 55,
+      "done": ["Show Me the Money!"],
+      "es": "Show Me the Money! con Pix Xizzix (Booty Bay): desde ahí los jefes de dungeon de nivel 55+ dan Tarnished Undermine Reals (una vez por día cada jefe; tope 165). Scholomance da ~13 por vuelta.",
+      "en": "Show Me the Money! from Pix Xizzix (Booty Bay): from then on level 55+ dungeon bosses give Tarnished Undermine Reals (once a day each; cap 165). Scholomance gives ~13 a run."
+    },
+    {
+      "id": "t05-1",
+      "level": 58,
+      "done": ["An Earnest Proposition"],
+      "es": "Tier 0.5, etapa 1 (muñecas): An Earnest Proposition con Mokvar (Orgrimmar) o Deliana (Ironforge): las muñecas de The Elements, 15 Silithus Venom Samples (Silithus, con la misión activa) y 20 de oro. Guardá cada pieza de The Elements que te caiga: se entregan después.",
+      "en": "Tier 0.5, stage 1 (wrists): An Earnest Proposition from Mokvar (Orgrimmar) or Deliana (Ironforge): The Elements' wrists, 15 Silithus Venom Samples (Silithus, with the quest active) and 20 gold. Keep every The Elements piece that drops: they're handed in later."
+    },
+    {
+      "id": "mux",
+      "level": 58,
+      "done": ["A Shifty Merchant"],
+      "es": "Cadena de Mux Manascrambler (Gadgetzan), no la abandones: Ectoplasmic Distiller (Delicate Arcanite Converter, 4 Greater Eternal Essence, 10 Stonescale Oil, 25 Volcanic Ash, 40 de oro), 12 ectoplasmas en Silithus, Winterspring y Eastern Plaguelands, Magma Lord Bokk (Burning Steppes) y la Fel Elemental Rod de Vi'el (Darkwhisper Gorge, Winterspring, 40 de oro).",
+      "en": "Mux Manascrambler's chain (Gadgetzan), don't abandon it: Ectoplasmic Distiller (Delicate Arcanite Converter, 4 Greater Eternal Essence, 10 Stonescale Oil, 25 Volcanic Ash, 40 gold), 12 ectoplasms in Silithus, Winterspring and Eastern Plaguelands, Magma Lord Bokk (Burning Steppes) and Vi'el's Fel Elemental Rod (Darkwhisper Gorge, Winterspring, 40 gold)."
+    },
+    {
+      "id": "t05-2",
+      "level": 58,
+      "done": ["Just Compensation"],
+      "es": "Tier 0.5, etapa 2: Just Compensation: cinturón y guantes de The Elements.",
+      "en": "Tier 0.5, stage 2: Just Compensation: The Elements' belt and gloves."
+    },
+    {
+      "id": "anthion",
+      "level": 60,
+      "done": ["The Challenge"],
+      "es": "Anthion: el detector en la entrada de Stratholme; Stratholme no-muerto con el Baron en menos de 45 minutos (Dead Man's Plea: todos con la misión antes de abrir); 3 Dark Iron Bar, 20 Enchanted Leather, 3 Mooncloth, 4 Cured Rugged Hide; Dire Maul (Falrin: 25 Ogre Warbeads; Jeering Spectre's Essence, 4 Dark Rune, 8 Large Brilliant Shard); el estandarte en la Ring of Law de BRD (Theldren).",
+      "en": "Anthion: the revealer at Stratholme's entrance; Undead Stratholme with the Baron in under 45 minutes (Dead Man's Plea: everyone with the quest before opening); 3 Dark Iron Bar, 20 Enchanted Leather, 3 Mooncloth, 4 Cured Rugged Hide; Dire Maul (Falrin: 25 Ogre Warbeads; Jeering Spectre's Essence, 4 Dark Rune, 8 Large Brilliant Shard); the banner in BRD's Ring of Law (Theldren)."
+    },
+    {
+      "id": "t05-3",
+      "level": 60,
+      "done": ["Anthion's Parting Words"],
+      "es": "Tier 0.5, etapa 3: Anthion's Parting Words: botas, piernas y hombros. Con las etapas 1-3 ya podés tener el bonus de 4 piezas.",
+      "en": "Tier 0.5, stage 3: Anthion's Parting Words: boots, legs and shoulders. Stages 1-3 can already give you the 4-piece bonus."
+    },
+    {
+      "id": "argent",
+      "level": 60,
+      "es": "Argent Dawn en Honored: para comprar el Hallowed Brazier de la etapa 4 (120-133 de oro según la guía).",
+      "en": "Argent Dawn Honored: to buy stage 4's Hallowed Brazier (120-133 gold depending on the guide)."
+    },
+    {
+      "id": "bodley",
+      "level": 60,
+      "done": ["Final Preparations"],
+      "es": "Bodley (entrada de Blackrock Spire, con el detector): Incendius (BRD), Emberseer (UBRS) y Executor Asharell (Burning Steppes) con el brasero; dos reliquias; los dos espíritus de tu clase con el Brazier of Beckoning; 20 Bloodkelp (Alcaz Island, Dustwallow); 40 Blackrock Bracers y 1 Flask of Supreme Power (se entrega, no la tomes).",
+      "en": "Bodley (Blackrock Spire's entrance, with the revealer): Incendius (BRD), Emberseer (UBRS) and Executor Asharell (Burning Steppes) with the brazier; two relics; your class's two spirits with the Brazier of Beckoning; 20 Bloodkelp (Alcaz Island, Dustwallow); 40 Blackrock Bracers and 1 Flask of Supreme Power (handed in, don't drink it)."
+    },
+    {
+      "id": "valthalak",
+      "level": 60,
+      "done": ["Mea Culpa, Lord Valthalak"],
+      "es": "Lord Valthalak: invocarlo en Upper Blackrock Spire, en la sala de The Beast (grupo de 10).",
+      "en": "Lord Valthalak: summon him in Upper Blackrock Spire, in The Beast's room (group of 10)."
+    },
+    {
+      "id": "t05-4",
+      "level": 60,
+      "done": ["Saving the Best for Last"],
+      "es": "Tier 0.5, etapa 4: Saving the Best for Last: casco y pechera (el bonus de 6 piezas).",
+      "en": "Tier 0.5, stage 4: Saving the Best for Last: helm and chest (the 6-piece bonus)."
+    }
+  ]
+}

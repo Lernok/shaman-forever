@@ -435,3 +435,19 @@ if os.getenv("GEAR") then
   for _, r in ipairs(rows) do print(string.format("GEAR %-8s %3d%% tengo %.1f esperado %.1f%s", r.slot, math.floor(r.ratio * 100 + 0.5), r.have, r.want, r.best and (" -> " .. r.best.st.i .. " (nivel " .. r.best.st.l .. ")") or "")) end
   SlashCmdList.SHAMANFOREVER("equipo")
 end
+-- The Pre-raid tab (PRE=1): your set, what you're missing and the next step
+-- (OWNED=<item ids> you have; DONE=<quest ids> done).
+if os.getenv("PRE") then
+  local have = {}
+  for id in (os.getenv("OWNED") or ""):gmatch("%d+") do have[tonumber(id)] = true end
+  C_Item = C_Item or {}
+  C_Item.GetItemCount = function(id) return have[id] and 1 or 0 end
+  function UnitAttackPower() return level * 12, 0, 0 end
+  function GetCritChance() return 5 end
+  function GetSpellBonusDamage() return 0 end
+  function UnitStat(_, i) return 0, level * 2 end
+  for _, t in ipairs(SF.preTips()) do
+    print(string.format("PRE %s | %s | %s", t.head, (t.src or ""):sub(1, 90), t.gain or ""))
+  end
+  SlashCmdList.SHAMANFOREVER("prerraid")
+end

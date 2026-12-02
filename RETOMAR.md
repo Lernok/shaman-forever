@@ -2,6 +2,12 @@
 
 Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (plan de fases y sesiones).
 
+## 2026-12-03: plan de pre-raid (página y addon 0.37.0)
+
+- **Pedido del usuario:** el orden de los prebis y de lo que hay que hacer (cadena del 0.5, Reals...) anotado, y el addon al día.
+- **Página (Equipo › Pre-raid):** tarjeta "Tu plan de pre-raid": "Dónde ir primero" = las piezas del set que te faltan agrupadas por lugar (`placeOf`: Tier 0.5, vendedor, zona/dungeon, profesión, campo de batalla), por la suma de lo que pierde el set sin cada una (`list().byPlace`; `list().all` = todas las piezas con su ganancia). Pasos para tildar desde `data/prebis-plan.json` (Reals con Pix, las 4 etapas del 0.5, Mux, Anthion, Argent Dawn Honored, Bodley, Valthalak; textos es/en con las fuentes citadas) → `GEAR_DATA.plan`; lo tildado en `shaman.pbSteps`.
+- **Addon 0.37.0:** pestaña "Pre-raid" y `/sf prerraid`. `scripts/lib/prebis-sets.js` corre prebis en node para cada spec × raza (Orco/Dwarf; Resto una) × profesiones de crafteo (ninguna, una o dos): 64 sets (los iguales como alias, string), sin drops del mundo ni mazos, PvP sí. `D.pre = {sets, src (Horda), srcA (lo que cambia para Alianza), plan (pasos con ids de misión de QuestieDB por nombre)}`. La pestaña: "tenés X de N piezas" (GetItemCount), el siguiente paso (hecho si alguna misión del paso está completa; Argent Dawn por reputación 529 ≥ Honored o un paso posterior hecho), y las piezas que faltan con su fuente y "+x%". El código va en un bloque `do` (Core.lua ya estaba en el límite de 200 locales de Lua 5.1). Data.lua: se empalmó solo `pre` y los nombres nuevos sobre el publicado (el build local mete ruido de coordenadas del QuestieDB local). Prueba: `PRE=1 OWNED=... DONE=... lua5.1 scripts/test-addon.lua Orc Enhancement 60`.
+
 ## 2026-12-02: trinkets simulados (comparado con Wowhead)
 
 - **Pedido del usuario:** comparar con la guía BiS de Wowhead (Yebb, 29-11, hecha con WoWSims). Sus trinkets: Blackhand's Breadth, Heart of Wyrmthalak, Hand of Justice, ACA. Los nuestros eran ACA + Behemoth Bones porque los de efecto se valuaban por ilvl.

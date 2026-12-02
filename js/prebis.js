@@ -73,6 +73,18 @@
     if (s.type === 'crafted' && !myProfs().includes(s.profession) && !(state.craft && item.bind === 'equip')) return false;
     return ['quest', 'boss', 'crafted', 'vendor', 'drop', 'trash'].includes(s.type);
   }
+  // The place a source sends you to: its dungeon or zone, its vendor, the
+  // Tier 0.5 chain, its profession, its battleground.
+  function placeOf(s) {
+    const tg = tag(s);
+    if (tg === 't05') return { key: 't05', kind: 't05', name: 'Tier 0.5' };
+    if (tg === 'pvp') return { key: 'pvp:' + (s.zone || ''), kind: 'pvp', name: s.zone || 'PvP' };
+    if (s.type === 'crafted') return { key: 'craft:' + s.profession, kind: 'craft', name: s.profession };
+    if (s.type === 'vendor') return { key: 'vendor:' + s.npc, kind: 'vendor', name: s.npc, zone: s.zone };
+    if (s.type === 'trash') return { key: 'zone:' + (s.zones || []).join('/'), kind: 'zone', name: (s.zones || []).join(', ') };
+    const zone = s.dungeonZone || s.zone || '?';
+    return { key: 'zone:' + zone, kind: 'zone', name: zone };
+  }
   const sources = item => (item.pre || item.sources || []).filter(s => usable(item, s));
   const tag = s => (s.pvp || BG.test(s.zone || '') ? 'pvp' : s.type === 'drop' || s.type === 'trash' || deck(s) ? 'boe' : /Five Thunders/.test(s.note || '') || /Tier 0\.5/.test(s.note || '') ? 't05'
     : s.type === 'crafted' ? (myProfs().includes(s.profession) ? 'craft' : 'buy') : null);
@@ -372,6 +384,18 @@
       chase.push({ x, gain, alt: alt ? alt.entries.find(e => slotOf(e.item) === slotOf(x.item) && !g.pick.entries.some(p => p.item.id === e.item.id)) : null });
     }));
     chase.sort((a, b) => b.gain - a.gain);
+    // Where to go first: the pieces you're missing by the place you get them
+    // (a dungeon, a vendor, the Tier 0.5 chain, a profession, a battleground),
+    // places by what their pieces add together.
+    const places = new Map();
+    chase.forEach(c => {
+      const pl = placeOf(c.x.src[0] || {});
+      const e = places.get(pl.key) || Object.assign(pl, { gain: 0, items: [] });
+      e.gain += c.gain;
+      e.items.push(c);
+      places.set(pl.key, e);
+    });
+    const byPlace = Array.from(places.values()).filter(p => p.gain >= MIN_GAIN).sort((a, b) => b.gain - a.gain);
     // Tidal Focus: under the cap, the points that fill it; past it, the
     // points you can take out. What the points would do elsewhere is not
     // simulated per set, so the page gives the hit, not a verdict.
@@ -386,7 +410,7 @@
         tfTip = { kind: 'down', from: hm.tf, to, over: -gap };
       }
     }
-    return { bySlot: out, hit: res.hit, hm, total: res.total, sets: res.sets, models: res.models, chase: chase.filter(c => c.gain >= MIN_GAIN).slice(0, CHASE), tfTip, my };
+    return { bySlot: out, hit: res.hit, hm, total: res.total, sets: res.sets, models: res.models, chase: chase.filter(c => c.gain >= MIN_GAIN).slice(0, CHASE), all: chase, byPlace, tfTip, my };
   }
 
   // Pin a piece: it replaces what you had pinned in its slot (two for rings
@@ -467,6 +491,34 @@
     return html + '</section>';
   }
 
+  // Your plan: where to go first (the pieces you're missing, by place), and
+  // the steps that aren't a piece (Reals, the Tier 0.5 chain) to tick.
+  const stepsDone = () => new Set(UI.store.get('pbSteps', []) || []);
+  function placeName(p) {
+    if (p.kind === 'vendor') return t('pb.place.vendor', { npc: p.name, zone: p.zone || '?' });
+    if (p.kind === 'craft') return window.I18N.term ? window.I18N.term(p.name) : p.name;
+    return p.name;
+  }
+  function planCard(res) {
+    const steps = (window.GEAR_DATA && window.GEAR_DATA.plan) || [];
+    if (!res.byPlace.length && !steps.length) return '';
+    const lang = window.I18N.lang === 'en' ? 'en' : 'es';
+    let html = '<section class="pb-plan"><h3 class="block-title">' + t('pb.plan.title') + '</h3>';
+    if (res.byPlace.length) {
+      html += '<p class="pb-chase-h">' + t('pb.plan.places') + '</p><ol class="pb-places">' + res.byPlace.map(p =>
+        '<li><b>' + esc(placeName(p)) + '</b> <span class="pb-val">+' + pct(p.gain) + '%</span> <span class="dim">' +
+        p.items.map(c => esc(c.x.item.name)).join(', ') + '</span></li>').join('') + '</ol>';
+    }
+    if (steps.length) {
+      const done = stepsDone();
+      html += '<p class="pb-chase-h">' + t('pb.plan.steps') + '</p><ul class="pb-steps">' + steps.map(s =>
+        '<li><label><input type="checkbox" data-step="' + esc(s.id) + '"' + (done.has(s.id) ? ' checked' : '') + '> <span class="dim">' +
+        t('pb.plan.level', { n: s.level }) + '</span> ' + esc(s[lang] || s.es) + '</label></li>').join('') + '</ul>' +
+        '<p class="note-text dim">' + t('pb.plan.addon') + '</p>';
+    }
+    return html + '</section>';
+  }
+
   function render(container, tabs, ui) {
     const res = list();
     const bySlot = res.bySlot;
@@ -485,6 +537,7 @@
     html += '<p class="note-text dim">' + t('pb.how.' + Site.spec) + '</p>';
     html += '<p class="note-text">' + (profs.length ? t('pb.profs', { profs: profs.map(p => (window.I18N.term ? window.I18N.term(p) : p)).join(', ') }) : t('pb.noProfs')) + '</p>';
     html += mineCard(res);
+    html += planCard(res);
     html += '<div class="pb-list">';
     GP().SLOTS.forEach(slot => {
       const l = bySlot[slot];
@@ -528,6 +581,14 @@
       else if (b.dataset.act === 'showSkipped') state.showSkipped = !state.showSkipped;
       else return;
       again();
+    });
+    const plan = container.querySelector('.pb-plan');
+    if (plan) plan.addEventListener('change', e => {
+      const id = e.target.dataset.step;
+      if (!id) return;
+      const done = stepsDone();
+      if (e.target.checked) done.add(id); else done.delete(id);
+      UI.store.set('pbSteps', Array.from(done));
     });
     container.querySelector('.pb-list').addEventListener('click', e => {
       const b = e.target.closest('button');

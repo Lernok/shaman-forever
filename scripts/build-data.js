@@ -268,7 +268,9 @@ if (fs.existsSync(path.join(root, 'data/gear.json'))) {
   // The sets of those pre-raid pieces: what each bonus takes and gives.
   const sets = {};
   gear.forEach(i => { if (i.set && (g.sets || {})[i.set]) sets[i.set] = g.sets[i.set]; });
-  write('data/gear.js', 'GEAR_DATA', { build: g.build, gear, sets });
+  // The pre-raid steps that aren't a piece (Reals, the Tier 0.5 chain).
+  const plan = fs.existsSync(path.join(root, 'data/prebis-plan.json')) ? read('data/prebis-plan.json').steps.map(s => ({ id: s.id, level: s.level, auto: !!(s.done || []).length, es: s.es, en: s.en })) : [];
+  write('data/gear.js', 'GEAR_DATA', { build: g.build, gear, sets, plan });
   outputs.push('data/gear.js');
 }
 if (fs.existsSync(path.join(root, 'data/zones.json'))) {
