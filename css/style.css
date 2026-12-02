@@ -1805,6 +1805,8 @@ h1, h2, h3, .block-title, .spec-summary h2, .home-hero h2, .setup-head h2, .gp-h
 .pb-src { grid-column: 1 / -1; color: var(--text-dim); font-size: 12px; overflow-wrap: anywhere; }
 .pb-tag { display: inline-block; font-size: 10.5px; padding: 0 5px; border-radius: 4px; border: 1px solid var(--border); color: var(--text-dim); margin-left: 4px; }
 .pb-t05 { border-color: var(--spec-color); color: var(--spec-color); }
+.pb-set { border-style: dashed; }
+.pb-sets { font-size: 0.92em; }
 .pb-item.own { background: color-mix(in srgb, var(--spec-color) 10%, transparent); border-radius: 6px; padding: 3px 5px; margin: 0 -5px; }
 .pb-acts { grid-column: 1 / -1; display: flex; gap: 6px; }
 .pb-act { font: inherit; font-size: 11.5px; padding: 3px 9px; min-height: 26px; border-radius: 12px; border: 1px solid var(--border); background: transparent; color: var(--text-dim); cursor: pointer; }

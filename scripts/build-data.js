@@ -261,11 +261,14 @@ if (fs.existsSync(path.join(root, 'data/gear.json'))) {
     if (i.phase === 1 && Math.max(i.req || 0, i.obtain || 0, i.ilvl >= 55 ? 50 : 0, ...i.sources.map(s => s.obtainLevel || 0)) >= 50) {
       const pre = i.sources.filter(s => !s.raid && ['quest', 'crafted', 'vendor', 'boss', 'drop', 'trash'].includes(s.type))
         .map(s => Object.assign(source(s), pick(s, ['pvp', 'endgame', 'obtainLevel', 'zones', 'note', 'level', 'requiredLevel', 'dungeonLevels'])));
-      if (pre.length) { out.phase = 1; out.pre = pre; }
+      if (pre.length) { out.phase = 1; out.pre = pre; if (i.set) out.set = i.set; }
     }
     return out;
   }).filter(i => i.sources.length || i.pre);
-  write('data/gear.js', 'GEAR_DATA', { build: g.build, gear });
+  // The sets of those pre-raid pieces: what each bonus takes and gives.
+  const sets = {};
+  gear.forEach(i => { if (i.set && (g.sets || {})[i.set]) sets[i.set] = g.sets[i.set]; });
+  write('data/gear.js', 'GEAR_DATA', { build: g.build, gear, sets });
   outputs.push('data/gear.js');
 }
 if (fs.existsSync(path.join(root, 'data/zones.json'))) {

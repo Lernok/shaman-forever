@@ -8,6 +8,9 @@
 // racial), so two pieces with hit can be worth less together than one of
 // them and a piece with Strength. Each alternative of a slot shows what the
 // set loses with it instead (the rest of the set re-chosen around it).
+// Set bonuses count (GEAR_DATA.sets, from the tooltips): the knapsack also
+// counts the pieces of up to two sets at once, and takes a set when its
+// bonus pays for what its pieces lose.
 // Your own set: pin the pieces you have or will wear ("La uso") and drop the
 // ones you won't get ("No la consigo"); the other slots are re-chosen around
 // them, and the page says what to chase first and whether Tidal Focus should
@@ -19,6 +22,7 @@
   const UI = window.UI;
   const Site = window.Site;
   const GP = () => window.GearPlan;
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const RAID = /^(Naxxramas|Molten Core|Blackwing Lair|Zul'Gurub|Onyxia's Lair|Ruins of Ahn'Qiraj|Ahn'Qiraj|Temple of Ahn'Qiraj)$/;
   const BG = /^(Alterac Valley|Warsong Gulch|Arathi Basin)$/;
   const RACE_BIT = { Orc: 2, Dwarf: 4, Tauren: 32, Troll: 128 };
@@ -164,49 +168,176 @@
     return gs;
   }
 
+  // Set bonuses. Procs at their average: The Furious Storm (450626, the Tier
+  // 0.5's 4 pieces, The Elements' 5): 65 spell power for 10 s at one proc a
+  // minute (WoWSims' rate), up 1 - e^(-1/6) = 15% of the time, ~10. Other
+  // procs, and bonuses against one kind of enemy, count nothing.
+  const SET_PROCS = { 450626: { spellPower: 10 } };
+  // Sets the knapsack counts pieces of at once (the others still add their
+  // bonus to the set's worth when it ends up wearing them).
+  const MAX_ACTIVE = 2;
+
+  // What each set gives with n of its pieces on: every bonus up to n, its hit
+  // apart (it goes against the cap like the pieces'). cap = the fewest pieces
+  // for all it's worth to you; sets worth nothing to the spec are left out.
+  function setModels(spec, W, hm) {
+    const sets = (window.GEAR_DATA && window.GEAR_DATA.sets) || {};
+    const out = {};
+    Object.entries(sets).forEach(([id, s]) => {
+      const val = [{ base: 0, hit: 0, worth: 0, got: [] }];
+      for (let n = 1; n <= s.size; n++) {
+        const sum = {};
+        const got = s.bonuses.filter(b => b.n <= n);
+        got.forEach(b => Object.entries(Object.assign({}, b.bonus, SET_PROCS[b.spell] || {})).forEach(([k, v]) => { sum[k] = (sum[k] || 0) + v; }));
+        const item = { stats: {}, bonus: sum };
+        const hit = hitOf(item, W);
+        const worth = GP().points(item, spec, W).useful;
+        // The bonuses that add something to the spec, for the page.
+        const counts = got.filter(b => GP().points({ stats: {}, bonus: Object.assign({}, b.bonus, SET_PROCS[b.spell] || {}) }, spec, W).useful > 0.05);
+        val.push({ base: worth - hm.drop * hit, hit, worth, got: counts });
+      }
+      const best = Math.max(...val.map(v => v.worth));
+      if (!(best > 0.05)) return;
+      out[id] = { id: Number(id), name: s.name, size: s.size, cap: val.findIndex(v => v.worth >= best - 1e-9), val };
+    });
+    return out;
+  }
+  const countOf = (entries, id) => entries.reduce((n, x) => n + (x.item.set === id ? 1 : 0), 0);
+
   // The best set: a knapsack over the hit under the cap (past it a point is
-  // worth the same everywhere, so the hit dimension stops at the cap).
-  // F[g][h] = best value of groups before g with h hit (capped); B the same
-  // from the end. An option's best set = F before + it + B after.
-  function solve(gs, hm) {
+  // worth the same everywhere, so the hit dimension stops at the cap) and,
+  // for the active sets, how many of their pieces it wears (up to the most
+  // that still adds). A state = hit + (C + 1) * (pieces of each active set).
+  // F[g][state] = best value of groups before g; B the same from the end.
+  // An option's best set = F before + it + B after + the active sets' bonuses.
+  function knapsack(gs, hm, active, full) {
     const C = hm.cap;
     const NEG = -Infinity;
-    const empty = () => { const a = new Array(C + 1).fill(NEG); a[0] = 0; return a; };
-    const step = (prev, g) => {
-      const next = new Array(C + 1).fill(NEG);
-      for (let h = 0; h <= C; h++) {
-        if (prev[h] === NEG) continue;
-        g.options.forEach(o => { const k = Math.min(C, h + o.hit); const v = prev[h] + o.base; if (v > next[k]) next[k] = v; });
+    const dims = active.map(s => s.cap + 1);
+    const S = (C + 1) * dims.reduce((p, d) => p * d, 1);
+    const decode = st => { let r = Math.floor(st / (C + 1)); const cs = dims.map(d => { const c = r % d; r = Math.floor(r / d); return c; }); return { h: st % (C + 1), cs }; };
+    const encode = (h, cs) => { let r = 0; for (let j = cs.length - 1; j >= 0; j--) r = r * dims[j] + cs[j]; return h + (C + 1) * r; };
+    const info = Array.from({ length: S }, (_, st) => decode(st));
+    // Each option's move: its hit and its pieces of each active set.
+    gs.forEach(g => g.options.forEach(o => { o.cnt = active.map(s => countOf(o.entries, s.id)); }));
+    const add = (st, o) => { const { h, cs } = info[st]; return encode(Math.min(C, h + o.hit), cs.map((c, j) => Math.min(active[j].cap, c + o.cnt[j]))); };
+    const join = (a, b) => { const x = info[a]; const y = info[b]; return encode(Math.min(C, x.h + y.h), x.cs.map((c, j) => Math.min(active[j].cap, c + y.cs[j]))); };
+    const fin = st => { const { h, cs } = info[st]; let v = 0; let sh = 0; cs.forEach((c, j) => { v += active[j].val[c].base; sh += active[j].val[c].hit; }); return v + hm.drop * Math.min(C, h + sh); };
+    const empty = () => { const a = new Float64Array(S).fill(NEG); a[0] = 0; return a; };
+    const back = [];
+    const step = (prev, g, keep) => {
+      const next = new Float64Array(S).fill(NEG);
+      const arg = keep ? new Int32Array(S).fill(-1) : null;
+      const from = keep ? new Int32Array(S).fill(-1) : null;
+      for (let st = 0; st < S; st++) {
+        if (prev[st] === NEG) continue;
+        g.options.forEach((o, oi) => { const k = add(st, o); const v = prev[st] + o.base; if (v > next[k]) { next[k] = v; if (keep) { arg[k] = oi; from[k] = st; } } });
       }
+      if (keep) back.push({ arg, from });
       return next;
     };
     const F = [empty()];
-    gs.forEach(g => F.push(step(F[F.length - 1], g)));
+    gs.forEach(g => F.push(step(F[F.length - 1], g, !full)));
+    let total = NEG;
+    let end = 0;
+    F[gs.length].forEach((v, st) => { if (v === NEG) return; const s = v + fin(st); if (s > total) { total = s; end = st; } });
+    if (!full) {
+      // The picks, walked back from the best end.
+      const picks = new Array(gs.length);
+      for (let i = gs.length - 1, st = end; i >= 0; i--) { picks[i] = gs[i].options[back[i].arg[st]]; st = back[i].from[st]; }
+      return { total, picks };
+    }
     const B = new Array(gs.length + 1);
     B[gs.length] = empty();
-    for (let i = gs.length - 1; i >= 0; i--) B[i] = step(B[i + 1], gs[i]);
-    const score = (arr, extra) => { let best = NEG; for (let h = 0; h <= C; h++) if (arr[h] !== NEG) best = Math.max(best, arr[h] + hm.drop * Math.min(C, h + (extra || 0))); return best; };
-    const total = score(F[gs.length]);
-    // Per group: the best value of all the other groups for each hit, then
+    for (let i = gs.length - 1; i >= 0; i--) B[i] = step(B[i + 1], gs[i], false);
+    // Per group: the best value of all the other groups for each state, then
     // each option's best set with it.
     gs.forEach((g, i) => {
-      const G = new Array(C + 1).fill(NEG);
-      for (let a = 0; a <= C; a++) {
+      const G = new Float64Array(S).fill(NEG);
+      for (let a = 0; a < S; a++) {
         if (F[i][a] === NEG) continue;
-        for (let b = 0; b <= C; b++) { if (B[i + 1][b] === NEG) continue; const k = Math.min(C, a + b); const v = F[i][a] + B[i + 1][b]; if (v > G[k]) G[k] = v; }
+        for (let b = 0; b < S; b++) { if (B[i + 1][b] === NEG) continue; const k = join(a, b); const v = F[i][a] + B[i + 1][b]; if (v > G[k]) G[k] = v; }
       }
-      g.options.forEach(o => { o.score = score(G, o.hit) + o.base; });
+      const best = new Float64Array(g.options.length).fill(NEG);
+      for (let st = 0; st < S; st++) {
+        if (G[st] === NEG) continue;
+        g.options.forEach((o, oi) => { const v = G[st] + o.base + fin(add(st, o)); if (v > best[oi]) best[oi] = v; });
+      }
+      g.options.forEach((o, oi) => { o.score = best[oi]; });
       g.options.sort((x, y) => y.score - x.score);
       g.pick = g.options[0];
     });
-    const hit = gs.reduce((s, g) => s + (g.pick ? g.pick.hit : 0), 0);
-    return { total, hit };
+    return { total };
+  }
+
+  // The set's real worth, every set's bonus counted (the knapsack counts the
+  // active sets only).
+  function worth(picks, hm, models) {
+    const entries = picks.flatMap(o => o.entries);
+    let v = entries.reduce((s, x) => s + x.base, 0);
+    let hit = entries.reduce((s, x) => s + x.hit, 0);
+    const sets = [];
+    Object.values(models).forEach(m => {
+      const n = countOf(entries, m.id);
+      if (!n) return;
+      const k = Math.min(n, m.size);
+      v += m.val[k].base;
+      hit += m.val[k].hit;
+      sets.push({ id: m.id, name: m.name, size: m.size, n, got: m.val[k].got, worth: m.val[k].worth });
+    });
+    return { total: v + hm.drop * Math.min(hm.cap, hit), hit, sets };
+  }
+
+  // Which sets to count: none, each set with pieces enough among the options
+  // for a bonus worth something, each pair of them; the knapsack whose set
+  // is worth the most, every bonus counted, gives the set.
+  // A set is tried only if its bonus can pay for what its pieces lose: for
+  // k pieces, the least they can lose against each slot's best (the best by
+  // its value with hit at the low weight, the set's piece with all its hit
+  // at the full one) must stay under the bonus of k.
+  function promising(m, gs, hm) {
+    const NEG = -Infinity;
+    let least = [0];
+    gs.forEach(g => {
+      const top = Math.max(...g.options.map(o => o.base));
+      const by = {};
+      g.options.forEach(o => { const c = countOf(o.entries, m.id); if (c) by[c] = Math.max(by[c] == null ? NEG : by[c], o.base + hm.drop * o.hit); });
+      const next = least.slice();
+      Object.entries(by).forEach(([c, v]) => least.forEach((d, k) => {
+        const n = Math.min(m.size, k + Number(c));
+        const cost = d + Math.max(0, top - v);
+        if (!(next[n] <= cost)) next[n] = cost;
+      }));
+      least = next;
+    });
+    return least.some((d, k) => k > 0 && d != null && m.val[k].worth - d > 0.05);
+  }
+
+  function solve(gs, hm, models) {
+    const avail = Object.values(models).filter(m => promising(m, gs, hm));
+    const tries = [[]];
+    avail.forEach((m, i) => { tries.push([m]); if (MAX_ACTIVE > 1) avail.slice(i + 1).forEach(o => tries.push([m, o])); });
+    let best = null;
+    tries.forEach(active => {
+      const r = knapsack(gs, hm, active, false);
+      if (!r.picks.every(Boolean)) return;
+      const w = worth(r.picks, hm, models);
+      if (!best || w.total > best.w.total + 1e-9) best = { active, w };
+    });
+    // The final pass counts the sets the best set wears (what each option
+    // loses, with their bonuses in).
+    const worn = best ? best.w.sets.filter(s => s.worth > 0.05).sort((a, b) => b.worth - a.worth).slice(0, MAX_ACTIVE).map(s => models[s.id]) : [];
+    const active = worn.length ? worn : best ? best.active : [];
+    const r = knapsack(gs, hm, active, true);
+    const w = worth(gs.map(g => g.pick), hm, models);
+    return { total: r.total, real: w.total, hit: w.hit, sets: w.sets, active: active.map(m => m.id) };
   }
 
   function compute(my, tf) {
     const { bySlot, hm, spec } = candidates(my, tf);
     const gs = groups(bySlot, spec);
-    return Object.assign({ gs, hm }, solve(gs, hm));
+    const models = setModels(spec, GP().WEIGHTS_RAID[spec], hm);
+    return Object.assign({ gs, hm, models }, solve(gs, hm, models));
   }
 
   // The set for your pins and drops, each slot's pieces with what they
@@ -251,7 +382,7 @@
         tfTip = { kind: 'down', from: hm.tf, to, over: -gap };
       }
     }
-    return { bySlot: out, hit: res.hit, hm, total: res.total, chase: chase.filter(c => c.gain >= MIN_GAIN).slice(0, CHASE), tfTip, my };
+    return { bySlot: out, hit: res.hit, hm, total: res.total, sets: res.sets, models: res.models, chase: chase.filter(c => c.gain >= MIN_GAIN).slice(0, CHASE), tfTip, my };
   }
 
   // Pin a piece: it replaces what you had pinned in its slot (two for rings
@@ -305,6 +436,12 @@
         '<button type="button" class="pb-tf-n' + (n === hm.tf ? ' on' : '') + '" data-tf="' + n + '"' + (n === hm.tfBuild ? ' title="' + t('pb.tfBuild') + '"' : '') + '>' + n + (n === hm.tfBuild ? '*' : '') + '</button>').join('') +
         '<span class="dim">' + t('pb.tfNote', { n: hm.tfBuild }) + '</span></div>';
     }
+    // The set bonuses it wears, with the ones that count.
+    const sets = (res.sets || []).filter(x => x.worth > 0.05);
+    if (sets.length) {
+      html += '<p class="pb-sets"><b>' + t('pb.sets') + '</b> ' + sets.map(x => t('pb.setLine', { name: x.name, n: Math.min(x.n, x.size), size: x.size }) +
+        ' <span class="dim">— ' + x.got.map(b => '(' + b.n + ') ' + esc(b.text)).join(' · ') + '</span>').join('; ') + '</p>';
+    }
     if (res.tfTip && res.tfTip.kind === 'up') html += '<p class="pb-tip">' + t('pb.tip.up.' + (Site.spec === 'Enhancement' ? 'enh' : 'caster'), { gap: Math.round(res.tfTip.gap), from: res.tfTip.from, to: res.tfTip.to }) + '</p>';
     if (res.tfTip && res.tfTip.kind === 'down') html += '<p class="pb-tip">' + t('pb.tip.down', { over: Math.round(res.tfTip.over), from: res.tfTip.from, to: res.tfTip.to }) + '</p>';
     if (res.chase.length) {
@@ -332,6 +469,8 @@
     const color = ((ui && ui.specColors) || {})[Site.spec] || 'inherit';
     const profs = myProfs().filter(p => CRAFTING.includes(p));
     const own = new Set(res.my.own);
+    // Sets with a bonus worth something to the spec: their pieces get a tag.
+    const sets = res.models || {};
     let html = '<div class="spec-summary" style="--spec-color:' + color + '">' +
       '<div class="role">' + t('pb.role') + ' · ' + t('wp.faction.' + Site.faction) + ' · ' + Site.spec + '</div><h2>' + t('pb.title') + '</h2><p>' + t('pb.intro') + '</p></div>';
     html += tabs;
@@ -349,9 +488,11 @@
       html += '<section class="pb-slot"><h3 class="block-title">' + t('pb.slot.' + slot) + (l.some(x => x.effect) ? ' <span class="dim pb-effect" title="' + t('pb.effectTitle') + '">' + t('pb.effect') + '</span>' : '') + '</h3><ol class="pb-items">' +
         l.slice(0, (SHOW[slot] || 3) + l.filter(x => x.own).length).map(x => {
           const tags = Array.from(new Set(x.src.map(tag).filter(Boolean)));
+          const set = x.item.set && sets[x.item.set];
           const mineNow = own.has(x.item.id);
           return '<li class="pb-item' + (x.pick ? ' best' : '') + (mineNow ? ' own' : '') + '"><span class="pb-name">' + UI.itemLink(x.item) +
-            tags.map(k => ' <span class="pb-tag pb-' + k + '">' + t('pb.tag.' + k) + '</span>').join('') + '</span>' +
+            tags.map(k => ' <span class="pb-tag pb-' + k + '">' + t('pb.tag.' + k) + '</span>').join('') +
+            (set ? ' <span class="pb-tag pb-set" title="' + esc(set.name) + '">' + t('pb.tag.set') + '</span>' : '') + '</span>' +
             '<span class="pb-val">' + (mineNow ? t('pb.yours') : x.pick ? t('pb.best') : x.loss < 0.0005 ? t('pb.same') : '−' + pct(x.loss) + '%') + '</span>' +
             '<span class="pb-src">' + x.src.slice(0, 2).map(srcText).join(' / ') + '</span>' +
             '<span class="pb-acts"><button type="button" class="pb-act' + (mineNow ? ' on' : '') + '" data-pin="' + x.item.id + '" aria-pressed="' + mineNow + '">' + t(mineNow ? 'pb.unpin' : 'pb.pin') + '</button>' +

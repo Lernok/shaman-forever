@@ -160,6 +160,48 @@ function fillFromTooltip(item, json) {
 
 // ---------- Wowhead tooltips (exact numbers) ----------
 
+// Common equip lines turned into numbers (an item's Equip: lines, or a set
+// bonus). Percentages can carry decimals (Forever writes "by 0.5%").
+// "Spells and attacks" counts for both kinds. With stats, "+20 Strength" too
+// (a set bonus; an item's own stats come from the tooltip's stat tags).
+function bonusOf(eq, stats) {
+  const bonus = {};
+  const grab = (key, re) => { const m = eq.match(re); if (m) bonus[key] = (bonus[key] || 0) + Number(m[1]); };
+  grab('spellPower', /damage and healing done by magical spells and effects by up to (\d+)/);
+  grab('healing', /healing done by spells and effects by up to (\d+)/);
+  grab('healing', /Increases healing done by magical spells and effects by up to (\d+)/);
+  // "Increases healing done by up to 22 and damage done by up to 8 for all magical spells and effects."
+  const heal = eq.match(/healing done by up to (\d+) and damage done by up to (\d+)/);
+  if (heal) { bonus.healing = (bonus.healing || 0) + Number(heal[1]); bonus.spellDamage = (bonus.spellDamage || 0) + Number(heal[2]); }
+  grab('spellDamage', /Increases damage done by magical spells and effects by up to (\d+)/);
+  // Schools a Shaman doesn't cast still spend the item's budget.
+  ['Shadow', 'Arcane', 'Holy'].forEach(school => grab('otherDamage', new RegExp('damage done by ' + school + ' spells and effects by up to (\\d+)')));
+  ['Nature', 'Fire', 'Frost'].forEach(school => grab(school.toLowerCase() + 'Damage', new RegExp('damage done by ' + school + ' spells and effects by up to (\\d+)')));
+  // Not the conditional kind ("+18 Attack Power against Mechanical units").
+  grab('attackPower', /\+(\d+) Attack Power(?! against)/);
+  grab('crit', /critical strike by ([\d.]+)%/);
+  grab('crit', /critical strike with melee attacks by ([\d.]+)%/);
+  grab('spellCrit', /critical strike with spells by ([\d.]+)%/);
+  grab('crit', /critical strike with all spells and attacks by ([\d.]+)%/);
+  grab('spellCrit', /critical strike with all spells and attacks by ([\d.]+)%/);
+  grab('hit', /chance to hit by ([\d.]+)%/);
+  grab('spellHit', /chance to hit with spells by ([\d.]+)%/);
+  grab('hit', /chance to hit with all spells and attacks by ([\d.]+)%/);
+  grab('spellHit', /chance to hit with all spells and attacks by ([\d.]+)%/);
+  grab('mp5', /Restores (\d+) mana per 5 sec/);
+  grab('defense', /Increased Defense \+(\d+)/);
+  grab('dodge', /chance to [Dd]odge an attack by ([\d.]+)%/);
+  // 1% haste = 10 haste rating at 60 (WoWSims' HasteRatingPerHastePercent).
+  const haste = eq.match(/attack speed and casting speed by ([\d.]+)%/);
+  if (haste) bonus.hasteRating = (bonus.hasteRating || 0) + Number(haste[1]) * 10;
+  if (stats) {
+    const add = (k, v) => { bonus[k.toLowerCase()] = (bonus[k.toLowerCase()] || 0) + Number(v); };
+    for (const m of eq.matchAll(/\+(\d+) (Strength|Agility|Stamina|Intellect|Spirit)\b/g)) add(m[2], m[1]);
+    for (const m of eq.matchAll(/Increased (Strength|Agility|Stamina|Intellect|Spirit) \+(\d+)/g)) add(m[1], m[2]);
+  }
+  return bonus;
+}
+
 function parseTooltip(html) {
   const text = html.replace(/<br\s*\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
   const num = re => { const m = html.match(re); return m ? Number(m[1]) : null; };
@@ -176,35 +218,17 @@ function parseTooltip(html) {
   out.equip = (text.match(/Equip: [^\n]+/g) || []).map(s => s.trim());
   out.use = (text.match(/Use: [^\n]+/g) || []).map(s => s.trim());
   out.chance = (text.match(/Chance on hit: [^\n]+/g) || []).map(s => s.trim());
-  // Common equip lines turned into numbers. Percentages can carry decimals
-  // (Forever writes "by 0.5%"). "Spells and attacks" counts for both kinds.
-  const bonus = {};
-  const eq = out.equip.join(' ');
-  const grab = (key, re) => { const m = eq.match(re); if (m) bonus[key] = (bonus[key] || 0) + Number(m[1]); };
-  grab('spellPower', /damage and healing done by magical spells and effects by up to (\d+)/);
-  grab('healing', /healing done by spells and effects by up to (\d+)/);
-  grab('healing', /Increases healing done by magical spells and effects by up to (\d+)/);
-  // "Increases healing done by up to 22 and damage done by up to 8 for all magical spells and effects."
-  const heal = eq.match(/healing done by up to (\d+) and damage done by up to (\d+)/);
-  if (heal) { bonus.healing = (bonus.healing || 0) + Number(heal[1]); bonus.spellDamage = (bonus.spellDamage || 0) + Number(heal[2]); }
-  grab('spellDamage', /Increases damage done by magical spells and effects by up to (\d+)/);
-  // Schools a Shaman doesn't cast still spend the item's budget.
-  ['Shadow', 'Arcane', 'Holy'].forEach(school => grab('otherDamage', new RegExp('damage done by ' + school + ' spells and effects by up to (\\d+)')));
-  ['Nature', 'Fire', 'Frost'].forEach(school => grab(school.toLowerCase() + 'Damage', new RegExp('damage done by ' + school + ' spells and effects by up to (\\d+)')));
-  // Not the conditional kind ("+18 Attack Power against Mechanical units").
-  grab('attackPower', /\+(\d+) Attack Power(?! against)/);
-  grab('crit', /critical strike by ([\d.]+)%/);
-  grab('spellCrit', /critical strike with spells by ([\d.]+)%/);
-  grab('crit', /critical strike with all spells and attacks by ([\d.]+)%/);
-  grab('spellCrit', /critical strike with all spells and attacks by ([\d.]+)%/);
-  grab('hit', /chance to hit by ([\d.]+)%/);
-  grab('spellHit', /chance to hit with spells by ([\d.]+)%/);
-  grab('hit', /chance to hit with all spells and attacks by ([\d.]+)%/);
-  grab('spellHit', /chance to hit with all spells and attacks by ([\d.]+)%/);
-  grab('mp5', /Restores (\d+) mana per 5 sec/);
-  grab('defense', /Increased Defense \+(\d+)/);
-  grab('dodge', /chance to [Dd]odge an attack by ([\d.]+)%/);
-  out.bonus = bonus;
+  out.bonus = bonusOf(out.equip.join(' '));
+  // Its set (Wowhead: "The Five Thunders (0/8)") and the set's bonuses, each
+  // with the pieces it takes. A proc ("Chance on melee autoattack ... by up
+  // to 65 for 10 sec") isn't a flat stat: no numbers (js/prebis.js prices
+  // the ones it knows by their spell).
+  const PROC = /^(Chance on|When )|% chance|Proc chance/i;
+  const set = html.match(/item-set=(\d+)[^"]*" class="q">([^<]+)<\/a> \(0\/(\d+)\)/);
+  if (set) {
+    out.set = { id: Number(set[1]), name: set[2], size: Number(set[3]),
+      bonuses: [...html.matchAll(/\((\d+)\) Set : (?:<a href="\/\w+\/spell=(\d+)[^"]*">)?([^<]+)/g)].map(m => ({ n: Number(m[1]), spell: m[2] ? Number(m[2]) : null, text: m[3].trim(), bonus: PROC.test(m[3]) ? {} : bonusOf(m[3], true) })) };
+  }
   Object.keys(out).forEach(k => (out[k] == null ? delete out[k] : null));
   return out;
 }
@@ -342,9 +366,13 @@ function diffItems(prev, next) {
   let ids = Object.keys(items).map(Number).sort((a, b) => a - b);
   console.log('Candidatos: ' + ids.length + ' (trayendo números de Wowhead, con caché)');
   const { result, raw } = await tooltips(ids);
+  // Sets: each item names its set's id, the set (name, pieces, bonuses) once.
+  const sets = {};
   ids.forEach(id => {
     if (!raw[id] || !fillFromTooltip(items[id], raw[id])) { delete items[id]; return; }
-    Object.assign(items[id], result[id]);
+    const { set, ...rest } = result[id];
+    Object.assign(items[id], rest);
+    if (set) { const { id: setId, ...info } = set; sets[setId] = info; items[id].set = setId; }
   });
   // The client's own numbers over Wowhead's (scripts/client-items.js).
   const clientItems = require('./client-items');
@@ -362,7 +390,7 @@ function diffItems(prev, next) {
   ids = Object.keys(items).map(Number).sort((a, b) => a - b);
   console.log('Ítems usables por Shaman (calidad verde o mejor, nivel ≤ 60): ' + ids.length);
   const itemLines = diffItems(prevItems, items);
-  writeJSON('data/items.json', { build, eraBuild, items });
+  writeJSON('data/items.json', { build, eraBuild, items, sets });
 
   const prevMeta = JSON.parse(JSON.stringify(meta));
   meta.talents = { source: 'talentsforever.com', generated: shaman.generated, build: (shaman.talents.source.match(/build (\d+\.\d+\.\d+\.\d+)/) || [])[1] || null };

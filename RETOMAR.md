@@ -2,6 +2,13 @@
 
 Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (plan de fases y sesiones).
 
+## 2026-12-02: bonus de set en Pre-raid
+
+- **Pedido del usuario:** Pre-raid no contaba los bonus de set. Ahora sí.
+- **Datos:** `sync.js` lee del tooltip de Wowhead el set de cada pieza ("item-set=1679 ... (0/8)") y sus bonus (`bonusOf`, el mismo parser de las líneas Equip, más "+20 Strength", "Increased Spirit +10", 1% velocidad = 10 haste rating, crítico "with melee attacks"). Los procs ("Chance on…", "% chance") quedan sin números. `items.json` → `sets` + `item.set`; build-gear y build-data los pasan (`GEAR_DATA.sets`, 31 sets entre las piezas de pre-raid). Las variantes por spec del Tier 0.5 (Impact/Eruption/Relief) cuentan para el mismo set 1679. Parche dirigido sobre los datos commiteados (no build local entero); el próximo sync los regenera igual.
+- **Motor (js/prebis.js):** la mochila suma una dimensión por set activo (piezas hasta el mínimo que da todo su valor); prueba ningún set, cada set "prometedor" (cota: el bonus de k piezas tiene que poder pagar lo mínimo que pierden) y cada par; gana el set de mayor valor real (todos los bonus contados). The Furious Storm (450626) vale su promedio: 65 SP 10 s a 1 PPM (tasa de WoWSims) ≈ 10 SP. Resultado: Enh y Ele llevan Five Thunders 6/8 (Enh +21,8 unidades ≈ 1,8%; Ele +47). ~0,3 s por cálculo.
+- **Página:** línea "Bonus de set que lleva" en "Armá tu set" con los bonus que suman; etiqueta "set" en cada pieza de un set que vale algo; la nota ya no dice que no se cuentan.
+
 ## 2026-11-28: chequeo general, addon 0.36.1
 
 - **Chequeo:** build, reglas, check-site, smoke (142 vistas), celular, syncs 25→27 OK (tamaños de datos estables). Sin reportes nuevos; visitas en baja (~15/día).
