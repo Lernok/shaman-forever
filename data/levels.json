@@ -8724,11 +8724,12 @@
    "faction": "conflict",
    "instance": null,
    "hardest": {
-    "id": 253360,
-    "name": "Nascent Undead Ravager",
-    "level": 41,
+    "id": 5398,
+    "name": "Warug",
+    "level": 44,
     "rank": "normal",
-    "from": "wowhead"
+    "from": "wowhead",
+    "step": 92847
    },
    "steps": 9
   },
@@ -8820,15 +8821,15 @@
   "93196": {
    "classes": null,
    "minLevel": 35,
-   "faction": "alliance",
+   "faction": null,
    "instance": null,
    "hardest": {
-    "id": 253524,
-    "name": "Bristleback Nomad",
-    "level": 43,
+    "id": 5398,
+    "name": "Warug",
+    "level": 44,
     "rank": "normal",
     "from": "wowhead",
-    "step": 93066
+    "step": 92847
    },
    "steps": 9
   },
@@ -8882,8 +8883,15 @@
    "minLevel": 35,
    "faction": null,
    "instance": null,
-   "hardest": null,
-   "steps": 3
+   "hardest": {
+    "id": 253471,
+    "name": "Mordent Evenshade",
+    "level": 60,
+    "rank": "elite",
+    "from": "wowhead",
+    "step": 93016
+   },
+   "steps": 7
   },
   "93444": {
    "classes": null,
@@ -9082,7 +9090,7 @@
     "rank": "elite",
     "from": "wowhead"
    },
-   "steps": 1
+   "steps": 9
   },
   "94861": {
    "classes": null,
@@ -9119,24 +9127,45 @@
    "minLevel": 40,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
-   "steps": 1
+   "hardest": {
+    "id": 256881,
+    "name": "Overlord Kilgar",
+    "level": 46,
+    "rank": "elite",
+    "from": "wowhead",
+    "step": 94768
+   },
+   "steps": 9
   },
   "94972": {
    "classes": null,
    "minLevel": 39,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
-   "steps": 1
+   "hardest": {
+    "id": 256881,
+    "name": "Overlord Kilgar",
+    "level": 46,
+    "rank": "elite",
+    "from": "wowhead",
+    "step": 94768
+   },
+   "steps": 9
   },
   "94975": {
    "classes": null,
    "minLevel": 38,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
-   "steps": 1
+   "hardest": {
+    "id": 256881,
+    "name": "Overlord Kilgar",
+    "level": 46,
+    "rank": "elite",
+    "from": "wowhead",
+    "step": 94768
+   },
+   "steps": 9
   },
   "94982": {
    "classes": null,
@@ -9336,7 +9365,7 @@
     "rank": "elite",
     "from": "wowhead"
    },
-   "steps": 1
+   "steps": 8
   },
   "95483": {
    "classes": null,
@@ -9692,13 +9721,14 @@
    "faction": null,
    "instance": null,
    "hardest": {
-    "id": 255207,
-    "name": "Prowler",
-    "level": 43,
-    "rank": "normal",
-    "from": "wowhead"
+    "id": 253471,
+    "name": "Mordent Evenshade",
+    "level": 60,
+    "rank": "elite",
+    "from": "wowhead",
+    "step": 93016
    },
-   "steps": 4
+   "steps": 7
   },
   "96077": {
    "classes": null,
@@ -10151,7 +10181,13 @@
    "minLevel": 45,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 269057,
+    "name": "Mirrorscale",
+    "level": 48,
+    "rank": "normal",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "97386": {
@@ -15552,6 +15588,12 @@
    "rank": "elite",
    "from": "wowhead"
   },
+  "5398": {
+   "name": "Warug",
+   "level": 44,
+   "rank": "normal",
+   "from": "wowhead"
+  },
   "5402": {
    "name": "Khan Hratha",
    "level": 42,
@@ -20388,6 +20430,12 @@
    "rank": "rare",
    "from": "wowhead"
   },
+  "211965": {
+   "name": "Carrodin",
+   "level": 25,
+   "rank": "rare",
+   "from": "wowhead"
+  },
   "212252": {
    "name": "Harvest Golem V000-A",
    "level": 60,
@@ -20796,6 +20844,12 @@
    "rank": "normal",
    "from": "wowhead"
   },
+  "253471": {
+   "name": "Mordent Evenshade",
+   "level": 60,
+   "rank": "elite",
+   "from": "wowhead"
+  },
   "253511": {
    "name": "Al'Aketh Pillager",
    "level": 9,
@@ -20842,6 +20896,12 @@
    "name": "Al'Aketh Healer",
    "level": 10,
    "rank": "normal",
+   "from": "wowhead"
+  },
+  "254674": {
+   "name": "Woodwyrd",
+   "level": 60,
+   "rank": "elite",
    "from": "wowhead"
   },
   "254825": {
@@ -20943,6 +21003,24 @@
   "256749": {
    "name": "Rog'mar Trainee",
    "level": 39,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "256795": {
+   "name": "Twilight Fanatic",
+   "level": 43,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "256797": {
+   "name": "Twilight Corrupter",
+   "level": 43,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "256799": {
+   "name": "Twilight Champion",
+   "level": 44,
    "rank": "normal",
    "from": "wowhead"
   },
@@ -21216,6 +21294,18 @@
    "rank": "elite",
    "from": "wowhead"
   },
+  "260968": {
+   "name": "Twilight Mauler",
+   "level": 42,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "260973": {
+   "name": "Klunk",
+   "level": 42,
+   "rank": "normal",
+   "from": "wowhead"
+  },
   "260995": {
    "name": "Ogre Miner",
    "level": 43,
@@ -21251,6 +21341,12 @@
    "level": null,
    "rank": "elite",
    "from": null
+  },
+  "261497": {
+   "name": "Twilight Firecaller",
+   "level": 41,
+   "rank": "normal",
+   "from": "wowhead"
   },
   "261786": {
    "name": "Ironhide Ravasaur",
@@ -21360,6 +21456,12 @@
    "rank": "elite",
    "from": "wowhead"
   },
+  "264149": {
+   "name": "Unstable Mana Rift",
+   "level": 40,
+   "rank": "normal",
+   "from": "wowhead"
+  },
   "264172": {
    "name": "Umbra",
    "level": null,
@@ -21430,6 +21532,12 @@
    "name": "Outraged Pillager",
    "level": 23,
    "rank": "elite",
+   "from": "wowhead"
+  },
+  "269057": {
+   "name": "Mirrorscale",
+   "level": 48,
+   "rank": "normal",
    "from": "wowhead"
   },
   "269104": {

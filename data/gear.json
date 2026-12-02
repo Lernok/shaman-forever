@@ -62519,42 +62519,6 @@
    ]
   },
   {
-   "id": 282642,
-   "name": "Feather-Stitched Moccasins",
-   "kind": "Leather",
-   "slot": "Feet",
-   "quality": 2,
-   "req": 22,
-   "obtain": 22,
-   "ilvl": 27,
-   "bind": "equip",
-   "armor": 61,
-   "stats": {
-    "intellect": 5
-   },
-   "bonus": {
-    "spellDamage": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_boots_04",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 22,
-     "rec": 22
-    }
-   ]
-  },
-  {
    "id": 273647,
    "name": "Worgpelt Leggings",
    "kind": "Leather",
@@ -69845,6 +69809,53 @@
      },
      "asap": 22,
      "rec": 24
+    }
+   ]
+  },
+  {
+   "id": 282642,
+   "name": "Feather-Stitched Moccasins",
+   "kind": "Leather",
+   "slot": "Feet",
+   "quality": 2,
+   "req": 22,
+   "obtain": 24,
+   "ilvl": 27,
+   "bind": "equip",
+   "armor": 61,
+   "stats": {
+    "intellect": 5
+   },
+   "bonus": {
+    "spellDamage": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_boots_04",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Carrodin",
+     "npcId": 211965,
+     "zone": "Wetlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 22,
+     "rec": 24,
+     "basis": {
+      "name": "Carrodin",
+      "level": 25,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -144430,63 +144441,6 @@
    ]
   },
   {
-   "id": 271798,
-   "name": "Desperate Barrier",
-   "kind": "Shield",
-   "slot": "Shield",
-   "quality": 2,
-   "req": 35,
-   "obtain": 40,
-   "ilvl": 38,
-   "bind": "pickup",
-   "armor": 1257,
-   "block": 15,
-   "stats": {
-    "strength": 4,
-    "stamina": 6
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shield_05",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Proof of Concept",
-     "questId": 92873,
-     "level": 41,
-     "requiredLevel": 35,
-     "zone": "Shen'dralas",
-     "bands": {
-      "red": 35,
-      "orange": 37,
-      "yellow": 39,
-      "green": 44,
-      "grey": 52
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/92873",
-     "basis": {
-      "name": "Nascent Undead Ravager",
-      "level": 41,
-      "rank": "normal",
-      "from": "wowhead",
-      "group": false,
-      "steps": 9
-     },
-     "asap": 38,
-     "rec": 40
-    }
-   ]
-  },
-  {
    "id": 18585,
    "name": "Band of Allegiance",
    "kind": "Ring",
@@ -147362,57 +147316,6 @@
    ]
   },
   {
-   "id": 267090,
-   "name": "Semblance of Twilight",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 0,
-   "obtain": 41,
-   "ilvl": 44,
-   "bind": "pickup",
-   "block": 8,
-   "stats": {
-    "stamina": 8
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_ear_human_01",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "A Token of Vengeance",
-     "questId": 94975,
-     "level": 42,
-     "requiredLevel": 38,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "orange": 38,
-      "yellow": 40,
-      "green": 45,
-      "grey": 53
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94975",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 38,
-     "rec": 41
-    }
-   ]
-  },
-  {
    "id": 277980,
    "name": "Ogre Bone",
    "kind": "Off-hand",
@@ -148124,6 +148027,64 @@
       "group": false
      },
      "asap": 37,
+     "rec": 41
+    }
+   ]
+  },
+  {
+   "id": 271798,
+   "name": "Desperate Barrier",
+   "kind": "Shield",
+   "slot": "Shield",
+   "quality": 2,
+   "req": 35,
+   "obtain": 41,
+   "ilvl": 38,
+   "bind": "pickup",
+   "armor": 1257,
+   "block": 15,
+   "stats": {
+    "strength": 4,
+    "stamina": 6
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shield_05",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Proof of Concept",
+     "questId": 92873,
+     "level": 41,
+     "requiredLevel": 35,
+     "zone": "Shen'dralas",
+     "bands": {
+      "red": 35,
+      "orange": 37,
+      "yellow": 39,
+      "green": 44,
+      "grey": 52
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/92873",
+     "basis": {
+      "name": "Warug",
+      "level": 44,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "step": 92847,
+      "steps": 9
+     },
+     "asap": 41,
      "rec": 41
     }
    ]
@@ -152438,6 +152399,62 @@
    ]
   },
   {
+   "id": 267090,
+   "name": "Semblance of Twilight",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 0,
+   "obtain": 42,
+   "ilvl": 44,
+   "bind": "pickup",
+   "block": 8,
+   "stats": {
+    "stamina": 8
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_ear_human_01",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "A Token of Vengeance",
+     "questId": 94975,
+     "level": 42,
+     "requiredLevel": 38,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "orange": 38,
+      "yellow": 40,
+      "green": 45,
+      "grey": 53
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94975",
+     "basis": {
+      "name": "Overlord Kilgar",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 94768,
+      "steps": 9
+     },
+     "asap": 41,
+     "rec": 42
+    }
+   ]
+  },
+  {
    "id": 270090,
    "name": "Beggar's Leggings",
    "kind": "Cloth",
@@ -156186,7 +156203,7 @@
       "rank": "elite",
       "from": "wowhead",
       "group": true,
-      "steps": 1
+      "steps": 9
      },
      "asap": 41,
      "rec": 43
@@ -156243,7 +156260,7 @@
       "rank": "elite",
       "from": "wowhead",
       "group": true,
-      "steps": 1
+      "steps": 9
      },
      "asap": 41,
      "rec": 43
@@ -156296,10 +156313,15 @@
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/94972",
      "basis": {
-      "from": "quest-level",
-      "group": false
+      "name": "Overlord Kilgar",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 94768,
+      "steps": 9
      },
-     "asap": 39,
+     "asap": 41,
      "rec": 43
     }
    ]
@@ -156351,10 +156373,15 @@
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/94972",
      "basis": {
-      "from": "quest-level",
-      "group": false
+      "name": "Overlord Kilgar",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 94768,
+      "steps": 9
      },
-     "asap": 39,
+     "asap": 41,
      "rec": 43
     }
    ]
@@ -172319,6 +172346,174 @@
    ]
   },
   {
+   "id": 281275,
+   "name": "Mantle of Scaleslaying",
+   "kind": "Cloth",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 0,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "pickup",
+   "armor": 49,
+   "stats": {
+    "stamina": 11,
+    "spirit": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_05",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Mirrorscale",
+     "questId": 97378,
+     "level": 50,
+     "requiredLevel": 45,
+     "zone": "Feralas",
+     "bands": {
+      "red": 45,
+      "orange": 46,
+      "yellow": 48,
+      "green": 53,
+      "grey": 60
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/97378",
+     "basis": {
+      "name": "Mirrorscale",
+      "level": 48,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 45,
+     "rec": 47
+    }
+   ]
+  },
+  {
+   "id": 281276,
+   "name": "Pauldrons of Scaleslaying",
+   "kind": "Leather",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 0,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "pickup",
+   "armor": 99,
+   "stats": {
+    "agility": 11,
+    "stamina": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_06",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Mirrorscale",
+     "questId": 97378,
+     "level": 50,
+     "requiredLevel": 45,
+     "zone": "Feralas",
+     "bands": {
+      "red": 45,
+      "orange": 46,
+      "yellow": 48,
+      "green": 53,
+      "grey": 60
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/97378",
+     "basis": {
+      "name": "Mirrorscale",
+      "level": 48,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 45,
+     "rec": 47
+    }
+   ]
+  },
+  {
+   "id": 281277,
+   "name": "Shoulders of Scaleslaying",
+   "kind": "Mail",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 0,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "pickup",
+   "armor": 205,
+   "stats": {
+    "stamina": 11,
+    "intellect": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_27",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Mirrorscale",
+     "questId": 97378,
+     "level": 50,
+     "requiredLevel": 45,
+     "zone": "Feralas",
+     "bands": {
+      "red": 45,
+      "orange": 46,
+      "yellow": 48,
+      "green": 53,
+      "grey": 60
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/97378",
+     "basis": {
+      "name": "Mirrorscale",
+      "level": 48,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 45,
+     "rec": 47
+    }
+   ]
+  },
+  {
    "id": 284061,
    "name": "Berserker's Wraps",
    "kind": "Leather",
@@ -178508,61 +178703,6 @@
    ]
   },
   {
-   "id": 272186,
-   "name": "Overgrown Cuffs",
-   "kind": "Leather",
-   "slot": "Wrist",
-   "quality": 3,
-   "req": 1,
-   "obtain": 48,
-   "ilvl": 43,
-   "bind": "pickup",
-   "armor": 56,
-   "stats": {
-    "agility": 7,
-    "stamina": 7
-   },
-   "bonus": {
-    "attackPower": 14
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_bracer_02",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Rot and Regret",
-     "questId": 93404,
-     "level": 49,
-     "requiredLevel": 35,
-     "zone": "Maraudon",
-     "dungeon": true,
-     "bands": {
-      "red": 35,
-      "orange": 45,
-      "yellow": 47,
-      "green": 52,
-      "grey": 60
-     },
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/93404",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 35,
-     "rec": 48
-    }
-   ]
-  },
-  {
    "id": 3075,
    "name": "Eye of Flame",
    "kind": "Cloth",
@@ -181980,162 +182120,6 @@
    ]
   },
   {
-   "id": 281275,
-   "name": "Mantle of Scaleslaying",
-   "kind": "Cloth",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 0,
-   "obtain": 49,
-   "ilvl": 50,
-   "bind": "pickup",
-   "armor": 49,
-   "stats": {
-    "stamina": 11,
-    "spirit": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Mirrorscale",
-     "questId": 97378,
-     "level": 50,
-     "requiredLevel": 45,
-     "zone": "Feralas",
-     "bands": {
-      "red": 45,
-      "orange": 46,
-      "yellow": 48,
-      "green": 53,
-      "grey": 60
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/97378",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 45,
-     "rec": 49
-    }
-   ]
-  },
-  {
-   "id": 281276,
-   "name": "Pauldrons of Scaleslaying",
-   "kind": "Leather",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 0,
-   "obtain": 49,
-   "ilvl": 50,
-   "bind": "pickup",
-   "armor": 99,
-   "stats": {
-    "agility": 11,
-    "stamina": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_06",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Mirrorscale",
-     "questId": 97378,
-     "level": 50,
-     "requiredLevel": 45,
-     "zone": "Feralas",
-     "bands": {
-      "red": 45,
-      "orange": 46,
-      "yellow": 48,
-      "green": 53,
-      "grey": 60
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/97378",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 45,
-     "rec": 49
-    }
-   ]
-  },
-  {
-   "id": 281277,
-   "name": "Shoulders of Scaleslaying",
-   "kind": "Mail",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 0,
-   "obtain": 49,
-   "ilvl": 50,
-   "bind": "pickup",
-   "armor": 205,
-   "stats": {
-    "stamina": 11,
-    "intellect": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_27",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Mirrorscale",
-     "questId": 97378,
-     "level": 50,
-     "requiredLevel": 45,
-     "zone": "Feralas",
-     "bands": {
-      "red": 45,
-      "orange": 46,
-      "yellow": 48,
-      "green": 53,
-      "grey": 60
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/97378",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 45,
-     "rec": 49
-    }
-   ]
-  },
-  {
    "id": 10462,
    "name": "Shadowy Belt",
    "kind": "Cloth",
@@ -182247,6 +182231,66 @@
       "steps": 1
      },
      "asap": 47,
+     "rec": 49
+    }
+   ]
+  },
+  {
+   "id": 272186,
+   "name": "Overgrown Cuffs",
+   "kind": "Leather",
+   "slot": "Wrist",
+   "quality": 3,
+   "req": 1,
+   "obtain": 49,
+   "ilvl": 43,
+   "bind": "pickup",
+   "armor": 56,
+   "stats": {
+    "agility": 7,
+    "stamina": 7
+   },
+   "bonus": {
+    "attackPower": 14
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_bracer_02",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Rot and Regret",
+     "questId": 93404,
+     "level": 49,
+     "requiredLevel": 35,
+     "zone": "Maraudon",
+     "dungeon": true,
+     "bands": {
+      "red": 35,
+      "orange": 45,
+      "yellow": 47,
+      "green": 52,
+      "grey": 60
+     },
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/93404",
+     "basis": {
+      "name": "Mordent Evenshade",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 93016,
+      "steps": 7
+     },
+     "asap": 49,
      "rec": 49
     }
    ]
@@ -298197,138 +298241,22 @@
   "81": {
    "name": "The Postmaster",
    "size": 5,
-   "bonuses": [
-    {
-     "n": 2,
-     "spell": 1302376,
-     "text": "Increases run speed by 8%.",
-     "bonus": {}
-    },
-    {
-     "n": 3,
-     "spell": 14047,
-     "text": "Increases damage and healing done by magical spells and effects by up to 23.",
-     "bonus": {
-      "spellPower": 23
-     }
-    },
-    {
-     "n": 4,
-     "spell": 1302380,
-     "text": "Falling below 25% health grants Return to Sender, reflecting the next spell cast on you within 6 sec. Can only occur once every 3 min. (3m cooldown)",
-     "bonus": {}
-    },
-    {
-     "n": 5,
-     "spell": 432639,
-     "text": "Improves your chance to hit by 1.0%.",
-     "bonus": {
-      "hit": 1
-     }
-    }
-   ]
+   "bonuses": []
   },
   "121": {
    "name": "Cadaverous Garb",
    "size": 5,
-   "bonuses": [
-    {
-     "n": 3,
-     "spell": 9140,
-     "text": "+10 Attack Power.",
-     "bonus": {
-      "attackPower": 10
-     }
-    },
-    {
-     "n": 3,
-     "spell": 1292546,
-     "text": "Reduces the duration of all movement impairing effects on you by 10%.",
-     "bonus": {}
-    },
-    {
-     "n": 4,
-     "spell": 18676,
-     "text": "+5 All Resistances.",
-     "bonus": {}
-    },
-    {
-     "n": 5,
-     "spell": 460230,
-     "text": "Improves your chance to hit by 2.0%.",
-     "bonus": {
-      "hit": 2
-     }
-    }
-   ]
+   "bonuses": []
   },
   "122": {
    "name": "Necropile Raiment",
    "size": 5,
-   "bonuses": [
-    {
-     "n": 2,
-     "spell": 1299734,
-     "text": "Improves your chance to hit by 0.5%.",
-     "bonus": {
-      "hit": 0.5
-     }
-    },
-    {
-     "n": 3,
-     "spell": 1299737,
-     "text": "Harmful spell casts have a chance to steal 28 life from the target enemy. (10ms cooldown)",
-     "bonus": {}
-    },
-    {
-     "n": 4,
-     "spell": 18676,
-     "text": "+5 All Resistances.",
-     "bonus": {}
-    },
-    {
-     "n": 5,
-     "spell": 14047,
-     "text": "Increases damage and healing done by magical spells and effects by up to 23.",
-     "bonus": {
-      "spellPower": 23
-     }
-    }
-   ]
+   "bonuses": []
   },
   "123": {
    "name": "Bloodmail Regalia",
    "size": 5,
-   "bonuses": [
-    {
-     "n": 2,
-     "spell": 9140,
-     "text": "+10 Attack Power.",
-     "bonus": {
-      "attackPower": 10
-     }
-    },
-    {
-     "n": 3,
-     "spell": 1299740,
-     "text": "Grants your melee attacks a chance to wound the target, causing them to Bleed for 70 damage over 10 sec.",
-     "bonus": {}
-    },
-    {
-     "n": 4,
-     "spell": 18676,
-     "text": "+5 All Resistances.",
-     "bonus": {}
-    },
-    {
-     "n": 5,
-     "spell": 1299738,
-     "text": "Improves your chance to get a critical strike by 1.5%.",
-     "bonus": {
-      "crit": 1.5
-     }
-    }
-   ]
+   "bonuses": []
   },
   "141": {
    "name": "Volcanic Armor",
@@ -300577,58 +300505,12 @@
   "2136": {
    "name": "Defias Enforcer's Garb",
    "size": 5,
-   "bonuses": [
-    {
-     "n": 2,
-     "spell": 1324673,
-     "text": "+10 Fire Resistance.",
-     "bonus": {}
-    },
-    {
-     "n": 3,
-     "spell": 1324674,
-     "text": "+15 Stamina.",
-     "bonus": {
-      "stamina": 15
-     }
-    },
-    {
-     "n": 4,
-     "spell": 1324675,
-     "text": "Increased Swords +1.",
-     "bonus": {}
-    },
-    {
-     "n": 5,
-     "spell": 1324684,
-     "text": "Melee attacks have a chance to increase your Critical Strike chance by 2% for 20 sec. This effect is doubled in swamps.",
-     "bonus": {}
-    }
-   ]
+   "bonuses": []
   },
   "2143": {
    "name": "The Earthfury",
    "size": 8,
-   "bonuses": [
-    {
-     "n": 3,
-     "spell": 21895,
-     "text": "The radius of your totems that affect friendly targets is increased to 30 yd.",
-     "bonus": {}
-    },
-    {
-     "n": 5,
-     "spell": 23572,
-     "text": "After casting your Healing Wave or Lesser Healing Wave spell, gives you a 25% chance to gain Mana equal to 35% of the base cost of the spell. (Proc chance: 25%, 1s cooldown)",
-     "bonus": {}
-    },
-    {
-     "n": 8,
-     "spell": 23573,
-     "text": "Your Healing Wave will now jump to additional nearby targets. Each jump reduces the effectiveness of the heal by 80%, and the spell will jump to up to two additional targets.",
-     "bonus": {}
-    }
-   ]
+   "bonuses": []
   }
  }
 }

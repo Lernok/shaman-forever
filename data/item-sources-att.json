@@ -3167,7 +3167,7 @@
      "questId": 92873,
      "quest": "Proof of Concept",
      "minLevel": 35,
-     "faction": "alliance",
+     "faction": "both",
      "zone": "Shendralas"
     }
    ]
@@ -3180,7 +3180,7 @@
      "questId": 92873,
      "quest": "Proof of Concept",
      "minLevel": 35,
-     "faction": "alliance",
+     "faction": "both",
      "zone": "Shendralas"
     }
    ]
@@ -9772,6 +9772,18 @@
      "npcId": 14267,
      "npc": "Emogg the Crusher",
      "zone": "Loch Modan",
+     "rare": true
+    }
+   ]
+  },
+  "282642": {
+   "name": "Feather-Stitched Moccasins",
+   "sources": [
+    {
+     "type": "drop",
+     "npcId": 211965,
+     "npc": "Carrodin",
+     "zone": "Wetlands",
      "rare": true
     }
    ]

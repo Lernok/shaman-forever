@@ -25076,62 +25076,6 @@
    ]
   },
   {
-   "id": 271797,
-   "name": "Staff of Revelations",
-   "kind": "Staff",
-   "quality": 2,
-   "req": 35,
-   "obtain": 40,
-   "ilvl": 38,
-   "bind": "pickup",
-   "dps": 26.7,
-   "speed": 3,
-   "dmgMin": 64,
-   "dmgMax": 96,
-   "stats": {
-    "intellect": 8,
-    "spirit": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_staff_08",
-   "raceMask": -1,
-   "phase": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Proof of Concept",
-     "questId": 92873,
-     "level": 41,
-     "requiredLevel": 35,
-     "zone": "Shen'dralas",
-     "bands": {
-      "red": 35,
-      "orange": 37,
-      "yellow": 39,
-      "green": 44,
-      "grey": 52
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/92873",
-     "basis": {
-      "name": "Nascent Undead Ravager",
-      "level": 41,
-      "rank": "normal",
-      "from": "wowhead",
-      "group": false,
-      "steps": 9
-     },
-     "asap": 38,
-     "rec": 40
-    }
-   ]
-  },
-  {
    "id": 19808,
    "name": "Rockhide Strongfish",
    "kind": "1H Mace",
@@ -25666,6 +25610,63 @@
    ]
   },
   {
+   "id": 271797,
+   "name": "Staff of Revelations",
+   "kind": "Staff",
+   "quality": 2,
+   "req": 35,
+   "obtain": 41,
+   "ilvl": 38,
+   "bind": "pickup",
+   "dps": 26.7,
+   "speed": 3,
+   "dmgMin": 64,
+   "dmgMax": 96,
+   "stats": {
+    "intellect": 8,
+    "spirit": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_staff_08",
+   "raceMask": -1,
+   "phase": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Proof of Concept",
+     "questId": 92873,
+     "level": 41,
+     "requiredLevel": 35,
+     "zone": "Shen'dralas",
+     "bands": {
+      "red": 35,
+      "orange": 37,
+      "yellow": 39,
+      "green": 44,
+      "grey": 52
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/92873",
+     "basis": {
+      "name": "Warug",
+      "level": 44,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "step": 92847,
+      "steps": 9
+     },
+     "asap": 41,
+     "rec": 41
+    }
+   ]
+  },
+  {
    "id": 277979,
    "name": "Mauler's Mutton",
    "kind": "1H Mace",
@@ -26022,15 +26023,15 @@
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/93196",
      "basis": {
-      "name": "Bristleback Nomad",
-      "level": 43,
+      "name": "Warug",
+      "level": 44,
       "rank": "normal",
       "from": "wowhead",
       "group": false,
-      "step": 93066,
+      "step": 92847,
       "steps": 9
      },
-     "asap": 40,
+     "asap": 41,
      "rec": 42
     }
    ]
@@ -26504,15 +26505,15 @@
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/93196",
      "basis": {
-      "name": "Bristleback Nomad",
-      "level": 43,
+      "name": "Warug",
+      "level": 44,
       "rank": "normal",
       "from": "wowhead",
       "group": false,
-      "step": 93066,
+      "step": 92847,
       "steps": 9
      },
-     "asap": 40,
+     "asap": 41,
      "rec": 42
     }
    ]
@@ -26805,14 +26806,15 @@
      "confidence": "community-untested",
      "ref": "https://foreverchanges.pro/quest/96060",
      "basis": {
-      "name": "Prowler",
-      "level": 43,
-      "rank": "normal",
+      "name": "Mordent Evenshade",
+      "level": 60,
+      "rank": "elite",
       "from": "wowhead",
-      "group": false,
-      "steps": 4
+      "group": true,
+      "step": 93016,
+      "steps": 7
      },
-     "asap": 40,
+     "asap": 42,
      "rec": 42
     }
    ]
@@ -26986,6 +26988,176 @@
       "from": "wowhead",
       "group": true
      }
+    }
+   ]
+  },
+  {
+   "id": 279480,
+   "name": "Bigger Rock on Bigger Stick",
+   "kind": "2H Mace",
+   "quality": 3,
+   "req": 1,
+   "obtain": 43,
+   "ilvl": 47,
+   "bind": "pickup",
+   "dps": 41.18,
+   "speed": 3.4,
+   "dmgMin": 112,
+   "dmgMax": 168,
+   "stats": {
+    "strength": 14
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [
+    "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec."
+   ],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_mace_04",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Eye of Mugg (Horde)",
+     "questId": 94968,
+     "level": 45,
+     "requiredLevel": 40,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "red": 40,
+      "orange": 41,
+      "yellow": 43,
+      "green": 48,
+      "grey": 57
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94968",
+     "basis": {
+      "name": "Overlord Kilgar",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 94768,
+      "steps": 9
+     },
+     "asap": 41,
+     "rec": 43
+    },
+    {
+     "type": "quest",
+     "quest": "Eye of Mugg (Alliance)",
+     "questId": 94982,
+     "level": 45,
+     "requiredLevel": 40,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "red": 40,
+      "orange": 41,
+      "yellow": 43,
+      "green": 48,
+      "grey": 57
+     },
+     "faction": "alliance",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94982",
+     "basis": {
+      "from": "quest-level",
+      "group": false
+     },
+     "asap": 40,
+     "rec": 44
+    }
+   ]
+  },
+  {
+   "id": 279853,
+   "name": "Stick No Rock",
+   "kind": "Staff",
+   "quality": 3,
+   "req": 1,
+   "obtain": 43,
+   "ilvl": 47,
+   "bind": "pickup",
+   "dps": 41.1,
+   "speed": 3.3,
+   "dmgMin": 108,
+   "dmgMax": 163,
+   "stats": {
+    "strength": 10,
+    "spirit": 18
+   },
+   "bonus": {
+    "spellDamage": 33,
+    "healing": 101
+   },
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_staff_22",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Eye of Mugg (Horde)",
+     "questId": 94968,
+     "level": 45,
+     "requiredLevel": 40,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "red": 40,
+      "orange": 41,
+      "yellow": 43,
+      "green": 48,
+      "grey": 57
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94968",
+     "basis": {
+      "name": "Overlord Kilgar",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 94768,
+      "steps": 9
+     },
+     "asap": 41,
+     "rec": 43
+    },
+    {
+     "type": "quest",
+     "quest": "Eye of Mugg (Alliance)",
+     "questId": 94982,
+     "level": 45,
+     "requiredLevel": 40,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "red": 40,
+      "orange": 41,
+      "yellow": 43,
+      "green": 48,
+      "grey": 57
+     },
+     "faction": "alliance",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94982",
+     "basis": {
+      "from": "quest-level",
+      "group": false
+     },
+     "asap": 40,
+     "rec": 44
     }
    ]
   },
@@ -27209,7 +27381,7 @@
       "rank": "elite",
       "from": "wowhead",
       "group": true,
-      "steps": 1
+      "steps": 8
      },
      "asap": 41,
      "rec": 43
@@ -27415,6 +27587,90 @@
      "confidence": "classic-assumed",
      "asap": 43,
      "rec": 43
+    }
+   ]
+  },
+  {
+   "id": 279852,
+   "name": "Rock on Stick",
+   "kind": "1H Mace",
+   "quality": 3,
+   "req": 1,
+   "obtain": 43,
+   "ilvl": 47,
+   "bind": "pickup",
+   "dps": 31.54,
+   "speed": 2.6,
+   "dmgMin": 57,
+   "dmgMax": 107,
+   "stats": {
+    "strength": 4
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [
+    "Chance on hit: Bash the target in the face, causing 7 Physical damage every 2 sec for 20 sec."
+   ],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_hammer_09",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Eye of Mugg (Horde)",
+     "questId": 94968,
+     "level": 45,
+     "requiredLevel": 40,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "red": 40,
+      "orange": 41,
+      "yellow": 43,
+      "green": 48,
+      "grey": 57
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94968",
+     "basis": {
+      "name": "Overlord Kilgar",
+      "level": 46,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "step": 94768,
+      "steps": 9
+     },
+     "asap": 41,
+     "rec": 43
+    },
+    {
+     "type": "quest",
+     "quest": "Eye of Mugg (Alliance)",
+     "questId": 94982,
+     "level": 45,
+     "requiredLevel": 40,
+     "zone": "Krol'dok Stronghold",
+     "dungeon": true,
+     "bands": {
+      "red": 40,
+      "orange": 41,
+      "yellow": 43,
+      "green": 48,
+      "grey": 57
+     },
+     "faction": "alliance",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/94982",
+     "basis": {
+      "from": "quest-level",
+      "group": false
+     },
+     "asap": 40,
+     "rec": 44
     }
    ]
   },
@@ -27824,166 +28080,6 @@
    ]
   },
   {
-   "id": 279480,
-   "name": "Bigger Rock on Bigger Stick",
-   "kind": "2H Mace",
-   "quality": 3,
-   "req": 1,
-   "obtain": 44,
-   "ilvl": 47,
-   "bind": "pickup",
-   "dps": 41.18,
-   "speed": 3.4,
-   "dmgMin": 112,
-   "dmgMax": 168,
-   "stats": {
-    "strength": 14
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [
-    "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec."
-   ],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_mace_04",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Eye of Mugg (Horde)",
-     "questId": 94968,
-     "level": 45,
-     "requiredLevel": 40,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "red": 40,
-      "orange": 41,
-      "yellow": 43,
-      "green": 48,
-      "grey": 57
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94968",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 40,
-     "rec": 44
-    },
-    {
-     "type": "quest",
-     "quest": "Eye of Mugg (Alliance)",
-     "questId": 94982,
-     "level": 45,
-     "requiredLevel": 40,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "red": 40,
-      "orange": 41,
-      "yellow": 43,
-      "green": 48,
-      "grey": 57
-     },
-     "faction": "alliance",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94982",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 40,
-     "rec": 44
-    }
-   ]
-  },
-  {
-   "id": 279853,
-   "name": "Stick No Rock",
-   "kind": "Staff",
-   "quality": 3,
-   "req": 1,
-   "obtain": 44,
-   "ilvl": 47,
-   "bind": "pickup",
-   "dps": 41.1,
-   "speed": 3.3,
-   "dmgMin": 108,
-   "dmgMax": 163,
-   "stats": {
-    "strength": 10,
-    "spirit": 18
-   },
-   "bonus": {
-    "spellDamage": 33,
-    "healing": 101
-   },
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_staff_22",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Eye of Mugg (Horde)",
-     "questId": 94968,
-     "level": 45,
-     "requiredLevel": 40,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "red": 40,
-      "orange": 41,
-      "yellow": 43,
-      "green": 48,
-      "grey": 57
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94968",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 40,
-     "rec": 44
-    },
-    {
-     "type": "quest",
-     "quest": "Eye of Mugg (Alliance)",
-     "questId": 94982,
-     "level": 45,
-     "requiredLevel": 40,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "red": 40,
-      "orange": 41,
-      "yellow": 43,
-      "green": 48,
-      "grey": 57
-     },
-     "faction": "alliance",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94982",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 40,
-     "rec": 44
-    }
-   ]
-  },
-  {
    "id": 1639,
    "name": "Grinning Axe",
    "kind": "2H Axe",
@@ -28108,85 +28204,6 @@
      "faction": "both",
      "confidence": "classic-assumed",
      "asap": 44,
-     "rec": 44
-    }
-   ]
-  },
-  {
-   "id": 279852,
-   "name": "Rock on Stick",
-   "kind": "1H Mace",
-   "quality": 3,
-   "req": 1,
-   "obtain": 44,
-   "ilvl": 47,
-   "bind": "pickup",
-   "dps": 31.54,
-   "speed": 2.6,
-   "dmgMin": 57,
-   "dmgMax": 107,
-   "stats": {
-    "strength": 4
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [
-    "Chance on hit: Bash the target in the face, causing 7 Physical damage every 2 sec for 20 sec."
-   ],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_hammer_09",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Eye of Mugg (Horde)",
-     "questId": 94968,
-     "level": 45,
-     "requiredLevel": 40,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "red": 40,
-      "orange": 41,
-      "yellow": 43,
-      "green": 48,
-      "grey": 57
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94968",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 40,
-     "rec": 44
-    },
-    {
-     "type": "quest",
-     "quest": "Eye of Mugg (Alliance)",
-     "questId": 94982,
-     "level": 45,
-     "requiredLevel": 40,
-     "zone": "Krol'dok Stronghold",
-     "dungeon": true,
-     "bands": {
-      "red": 40,
-      "orange": 41,
-      "yellow": 43,
-      "green": 48,
-      "grey": 57
-     },
-     "faction": "alliance",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/94982",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 40,
      "rec": 44
     }
    ]
