@@ -2,6 +2,14 @@
 
 Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (plan de fases y sesiones).
 
+## 2026-12-02: trinkets simulados (comparado con Wowhead)
+
+- **Pedido del usuario:** comparar con la guía BiS de Wowhead (Yebb, 29-11, hecha con WoWSims). Sus trinkets: Blackhand's Breadth, Heart of Wyrmthalak, Hand of Justice, ACA. Los nuestros eran ACA + Behemoth Bones porque los de efecto se valuaban por ilvl.
+- **Sim (`enhsim2/trinkets.js`):** cada trinket solo contra los dos huecos vacíos, en la raid por defecto, precio con +40 AP. AP: Heart 72, DMC Maelstrom 64, Blackhand 58, ACA 57, HoJ 47, Behemoth 34, Weakness Analyzer 31. Van en `GearPlan.TRINKET_RAID.Enhancement` (unidades = AP/2) y prebis los usa en vez de `value()`. Elemental sin simular todavía.
+- **Parser:** "Critical Strike with Melee and Ranged attacks" (Blackhand) no se leía (mayúsculas); arreglado en sync.js y client-items.js; dato parcheado.
+- **Mazos de la Feria (Darkmoon … Deck):** cuentan como BoE (cartas del mundo, caras): etiqueta BoE y salen con el filtro apagado.
+- **Pendiente: fuentes faltantes.** Piezas buenas de fase 1 que la página no ve porque su fuente es "unrecorded": Bloodmail (set, Scholomance, jefes 0,3-3%; Bloodmail Boots es la BiS de botas de Wowhead), Death's Clutch (Ras Frostwhisper), Scarlet Executioner's Guise, Furbolg Rib Protector, Moonshadow Hood, Helm of Latent Power. Cargarlas en `data/item-sources.json` (Wowhead "Dropped by" + segunda fuente).
+
 ## 2026-12-02: bonus de set en Pre-raid
 
 - **Pedido del usuario:** Pre-raid no contaba los bonus de set. Ahora sí.

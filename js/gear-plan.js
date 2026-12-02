@@ -92,6 +92,14 @@
   };
   // Enhancement's two-hander: a point of weapon DPS in these units (14.4 AP).
   const DPS_WEIGHT = 7.2;
+  // Trinkets whose worth is an effect (procs, extra attacks, an aura's
+  // crit) measured one by one in WoWSims' raid setup (.cache/tools/enhsim2
+  // trinkets.js, Dec 2: the trinket alone against both slots empty, priced
+  // in AP by +40 AP), in these units (AP / 2). Pieces with hit aren't here:
+  // their hit counts against the cap.
+  const TRINKET_RAID = {
+    Enhancement: { 22321: 36, 19289: 32.2, 13965: 28.9, 272437: 28.7, 11815: 23.3, 280065: 17, 272438: 15.4, 280060: 14.1, 280074: 13.3, 249470: 6.5, 13382: 4.9, 11832: 1.4, 19287: 0.5 }
+  };
   // Your whole power, roughly, for the addon's "+3% damage" and its gear
   // level: unit = attack power (Enhancement) or spell power / healing
   // (casters) per point of these weights; base = what your spells and weapon
@@ -474,5 +482,5 @@
   }
   // Quest gold of a level (data/crafts.js, from Classic's quest rewards).
 
-  root.GearPlan = { plan, value, fit, points, candidates, access, favorCost, favorFirst, SLOTS, WEIGHTS, WEIGHTS_RAID, RAID_HIT, DPS_WEIGHT, POWER, COST, MIN_LEVELS, UPGRADE };
+  root.GearPlan = { plan, value, fit, points, candidates, access, favorCost, favorFirst, SLOTS, WEIGHTS, WEIGHTS_RAID, RAID_HIT, TRINKET_RAID, DPS_WEIGHT, POWER, COST, MIN_LEVELS, UPGRADE };
 })(typeof window !== 'undefined' ? window : globalThis);

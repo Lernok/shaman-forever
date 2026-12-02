@@ -62,17 +62,19 @@
   // A source you can use at 60 for your faction: no raid, no other faction;
   // world drops and PvP only when asked; crafts of your professions, and
   // other professions' only when they are BoE (bought) and asked for.
+  // A Darkmoon deck: its cards are world drops (bought, dear), like a BoE.
+  const deck = s => s.type === 'quest' && /^Darkmoon .* Deck$/.test(s.quest || '');
   function usable(item, s) {
     if (s.faction && s.faction !== 'both' && s.faction !== Site.faction) return false;
     if (s.raid || RAID.test(s.zone || '') || RAID.test(s.dungeonZone || '')) return false;
     if (s.type === 'unknown' || s.type === 'unrecorded') return false;
     if ((s.pvp || BG.test(s.zone || '')) && !state.pvp) return false;
-    if ((s.type === 'drop' || s.type === 'trash') && !state.boe) return false;
+    if ((s.type === 'drop' || s.type === 'trash' || deck(s)) && !state.boe) return false;
     if (s.type === 'crafted' && !myProfs().includes(s.profession) && !(state.craft && item.bind === 'equip')) return false;
     return ['quest', 'boss', 'crafted', 'vendor', 'drop', 'trash'].includes(s.type);
   }
   const sources = item => (item.pre || item.sources || []).filter(s => usable(item, s));
-  const tag = s => (s.pvp || BG.test(s.zone || '') ? 'pvp' : s.type === 'drop' || s.type === 'trash' ? 'boe' : /Five Thunders/.test(s.note || '') || /Tier 0\.5/.test(s.note || '') ? 't05'
+  const tag = s => (s.pvp || BG.test(s.zone || '') ? 'pvp' : s.type === 'drop' || s.type === 'trash' || deck(s) ? 'boe' : /Five Thunders/.test(s.note || '') || /Tier 0\.5/.test(s.note || '') ? 't05'
     : s.type === 'crafted' ? (myProfs().includes(s.profession) ? 'craft' : 'buy') : null);
 
   // Hit of a piece in rating (10 = 1%), only the kinds the spec's weights use.
@@ -113,7 +115,9 @@
       const slot = slotOf(item);
       if (!GP().SLOTS.includes(slot)) return;
       if (spec === 'Enhancement' && slot === 'Off Hand') return;
-      const v = GP().value(item, spec, W);
+      // A trinket measured in the sim counts what the sim says.
+      const sim = ((GP().TRINKET_RAID || {})[spec] || {})[item.id];
+      const v = sim != null ? sim : GP().value(item, spec, W);
       if (!(v > 0)) return;
       let src = sources(item);
       if (!src.length && own.has(item.id)) src = (item.pre || item.sources || []).slice(0, 2);
@@ -123,7 +127,7 @@
       // Its value with every point of hit at the past-the-cap weight: the
       // set adds back what its hit under the cap is worth.
       (bySlot[slot] = bySlot[slot] || []).push({ item, v, hit, base: v - hm.drop * hit - dear, src, own: own.has(item.id),
-        effect: !isWeapon(item) && !Object.keys(item.stats || {}).length && !Object.keys(item.bonus || {}).length });
+        effect: sim == null && !isWeapon(item) && !Object.keys(item.stats || {}).length && !Object.keys(item.bonus || {}).length });
     });
     // Pinned pieces first, so the top cuts below always keep them.
     Object.values(bySlot).forEach(l => l.sort((a, b) => (b.own - a.own) || (b.v - a.v)));

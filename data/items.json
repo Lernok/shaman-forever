@@ -73811,7 +73811,9 @@
     "Use: Marks your target, increasing your Critical Strike chance against them by 5% for 20 sec. This effect is doubled against Orcs and Ogres. (5 Min Cooldown)"
    ],
    "chance": [],
-   "bonus": {},
+   "bonus": {
+    "crit": 1
+   },
    "numbers": "client",
    "icon": "inv_misc_armorkit_09",
    "phase": 1

@@ -85,6 +85,10 @@ function apply(items, cards) {
     for (const e of it.equip) {
       const m = e.match(/^Equip: \+(\d+) Attack Power\.(?! against)/);
       if (m && !it.bonus.attackPower) it.bonus.attackPower = Number(m[1]);
+      // Melee crit from an aura, not on the card (Blackhand's Breadth: "a
+      // Critical Strike with Melee and Ranged attacks by 1.0%").
+      const c2 = e.match(/critical strike with melee (?:and ranged )?attacks by ([\d.]+)%/i);
+      if (c2 && !it.bonus.crit && !it.bonus.critRating) it.bonus.crit = Number(c2[1]);
     }
     it.numbers = 'client';
     if (JSON.stringify([it.stats, it.bonus, it.req, it.ilvl, it.dmgMin, it.dmgMax, it.speed]) !== before) changed++;

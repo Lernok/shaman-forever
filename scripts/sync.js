@@ -180,7 +180,8 @@ function bonusOf(eq, stats) {
   // Not the conditional kind ("+18 Attack Power against Mechanical units").
   grab('attackPower', /\+(\d+) Attack Power(?! against)/);
   grab('crit', /critical strike by ([\d.]+)%/);
-  grab('crit', /critical strike with melee attacks by ([\d.]+)%/);
+  // Blackhand's Breadth: "a Critical Strike with Melee and Ranged attacks".
+  grab('crit', /critical strike with melee (?:and ranged )?attacks by ([\d.]+)%/i);
   grab('spellCrit', /critical strike with spells by ([\d.]+)%/);
   grab('crit', /critical strike with all spells and attacks by ([\d.]+)%/);
   grab('spellCrit', /critical strike with all spells and attacks by ([\d.]+)%/);
