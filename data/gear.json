@@ -183201,7 +183201,14 @@
      "ref": "https://www.wowhead.com/forever/item=12462",
      "note": "Drop registrado en Wowhead Forever (Dropped by: Shade of Hakkar, 2%); en Classic lo daba el Avatar of Hakkar del mismo dungeon (cmangos classicdb).",
      "asap": 50,
-     "rec": 50
+     "rec": 50,
+     "basis": {
+      "name": "Shade of Hakkar",
+      "level": 50,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -220610,696 +220617,6 @@
    ]
   },
   {
-   "id": 14611,
-   "name": "Bloodmail Hauberk",
-   "kind": "Mail",
-   "slot": "Chest",
-   "quality": 3,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "pickup",
-   "armor": 360,
-   "stats": {
-    "strength": 11,
-    "stamina": 15,
-    "intellect": 15
-   },
-   "bonus": {
-    "mp5": 4,
-    "dodgeRating": 12
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "classic",
-   "numbers": "client",
-   "icon": "inv_chest_leather_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": 123,
-   "sources": [
-    {
-     "type": "boss",
-     "npc": "Doctor Theolen Krastinov",
-     "npcId": 11261,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14611",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Doctor Theolen Krastinov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lord Alexei Barov",
-     "npcId": 10504,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14611",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 56
-    },
-    {
-     "type": "boss",
-     "npc": "Lady Illucia Barov",
-     "npcId": 10502,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14611",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lady Illucia Barov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Instructor Malicia",
-     "npcId": 10505,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14611",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Instructor Malicia",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "The Ravenian",
-     "npcId": 10507,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14611",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "The Ravenian",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lorekeeper Polkelt",
-     "npcId": 10901,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14611",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lorekeeper Polkelt",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    }
-   ]
-  },
-  {
-   "id": 14612,
-   "name": "Bloodmail Legguards",
-   "kind": "Mail",
-   "slot": "Legs",
-   "quality": 3,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "pickup",
-   "armor": 315,
-   "stats": {
-    "strength": 15,
-    "agility": 12,
-    "stamina": 16,
-    "intellect": 15
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "classic",
-   "numbers": "client",
-   "icon": "inv_pants_06",
-   "raceMask": -1,
-   "phase": 1,
-   "set": 123,
-   "sources": [
-    {
-     "type": "boss",
-     "npc": "Doctor Theolen Krastinov",
-     "npcId": 11261,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14612",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Doctor Theolen Krastinov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lord Alexei Barov",
-     "npcId": 10504,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14612",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 56
-    },
-    {
-     "type": "boss",
-     "npc": "Lady Illucia Barov",
-     "npcId": 10502,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14612",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lady Illucia Barov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Instructor Malicia",
-     "npcId": 10505,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14612",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Instructor Malicia",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "The Ravenian",
-     "npcId": 10507,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14612",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "The Ravenian",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lorekeeper Polkelt",
-     "npcId": 10901,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14612",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lorekeeper Polkelt",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    }
-   ]
-  },
-  {
-   "id": 14614,
-   "name": "Bloodmail Belt",
-   "kind": "Mail",
-   "slot": "Waist",
-   "quality": 3,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "pickup",
-   "armor": 202,
-   "stats": {
-    "strength": 12,
-    "agility": 12,
-    "stamina": 11,
-    "intellect": 9
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "classic",
-   "numbers": "client",
-   "icon": "inv_belt_23",
-   "raceMask": -1,
-   "phase": 1,
-   "set": 123,
-   "sources": [
-    {
-     "type": "boss",
-     "npc": "Doctor Theolen Krastinov",
-     "npcId": 11261,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14614",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Doctor Theolen Krastinov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lord Alexei Barov",
-     "npcId": 10504,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14614",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 56
-    },
-    {
-     "type": "boss",
-     "npc": "Lady Illucia Barov",
-     "npcId": 10502,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14614",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lady Illucia Barov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Instructor Malicia",
-     "npcId": 10505,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14614",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Instructor Malicia",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "The Ravenian",
-     "npcId": 10507,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14614",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "The Ravenian",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lorekeeper Polkelt",
-     "npcId": 10901,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14614",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lorekeeper Polkelt",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    }
-   ]
-  },
-  {
-   "id": 14615,
-   "name": "Bloodmail Gauntlets",
-   "kind": "Mail",
-   "slot": "Hands",
-   "quality": 3,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "pickup",
-   "armor": 225,
-   "stats": {
-    "strength": 11,
-    "stamina": 10,
-    "intellect": 10
-   },
-   "bonus": {
-    "critRating": 14
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "classic",
-   "numbers": "client",
-   "icon": "inv_gauntlets_26",
-   "raceMask": -1,
-   "phase": 1,
-   "set": 123,
-   "sources": [
-    {
-     "type": "boss",
-     "npc": "Doctor Theolen Krastinov",
-     "npcId": 11261,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14615",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Doctor Theolen Krastinov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lord Alexei Barov",
-     "npcId": 10504,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14615",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 56
-    },
-    {
-     "type": "boss",
-     "npc": "Lady Illucia Barov",
-     "npcId": 10502,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14615",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lady Illucia Barov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Instructor Malicia",
-     "npcId": 10505,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14615",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Instructor Malicia",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "The Ravenian",
-     "npcId": 10507,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14615",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "The Ravenian",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lorekeeper Polkelt",
-     "npcId": 10901,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14615",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lorekeeper Polkelt",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    }
-   ]
-  },
-  {
-   "id": 14616,
-   "name": "Bloodmail Boots",
-   "kind": "Mail",
-   "slot": "Feet",
-   "quality": 3,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "pickup",
-   "armor": 247,
-   "stats": {
-    "strength": 9,
-    "agility": 8,
-    "stamina": 10,
-    "intellect": 10
-   },
-   "bonus": {
-    "hitRating": 10
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "classic",
-   "numbers": "client",
-   "icon": "inv_boots_01",
-   "raceMask": -1,
-   "phase": 1,
-   "set": 123,
-   "sources": [
-    {
-     "type": "boss",
-     "npc": "Doctor Theolen Krastinov",
-     "npcId": 11261,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14616",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Doctor Theolen Krastinov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lord Alexei Barov",
-     "npcId": 10504,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14616",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 56
-    },
-    {
-     "type": "boss",
-     "npc": "Lady Illucia Barov",
-     "npcId": 10502,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14616",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lady Illucia Barov",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Instructor Malicia",
-     "npcId": 10505,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14616",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Instructor Malicia",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "The Ravenian",
-     "npcId": 10507,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14616",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "The Ravenian",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    },
-    {
-     "type": "boss",
-     "npc": "Lorekeeper Polkelt",
-     "npcId": 10901,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14616",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
-     "asap": 56,
-     "rec": 57,
-     "basis": {
-      "name": "Lorekeeper Polkelt",
-      "level": 60,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    }
-   ]
-  },
-  {
    "id": 14626,
    "name": "Necropile Robe",
    "kind": "Cloth",
@@ -229772,57 +229089,6 @@
    ]
   },
   {
-   "id": 14503,
-   "name": "Death's Clutch",
-   "kind": "Leather",
-   "slot": "Shoulder",
-   "quality": 3,
-   "req": 57,
-   "obtain": 59,
-   "ilvl": 62,
-   "bind": "pickup",
-   "armor": 131,
-   "stats": {
-    "strength": 10,
-    "agility": 10,
-    "stamina": 10,
-    "intellect": 10
-   },
-   "bonus": {
-    "hitRating": 6
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "classic",
-   "numbers": "client",
-   "icon": "inv_shoulder_25",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "boss",
-     "npc": "Ras Frostwhisper",
-     "npcId": 10508,
-     "zone": "Scholomance",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/item=14503",
-     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). 14%.",
-     "asap": 57,
-     "rec": 59,
-     "basis": {
-      "name": "Ras Frostwhisper",
-      "level": 62,
-      "rank": "elite",
-      "from": "wowhead",
-      "group": true
-     }
-    }
-   ]
-  },
-  {
    "id": 14522,
    "name": "Maelstrom Leggings",
    "kind": "Mail",
@@ -232705,7 +231971,14 @@
      "note": "Drop registrado en Wowhead Forever (Dropped by: Scarlet Executioner, élite raro de Western Plaguelands, 9 de 38). Ítem nuevo de Forever: sin segunda fuente todavía.",
      "rank": "rare-elite",
      "asap": 57,
-     "rec": 57
+     "rec": 57,
+     "basis": {
+      "name": "Scarlet Executioner",
+      "level": 60,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -234582,6 +233855,731 @@
      "rec": 57,
      "basis": {
       "name": "Vectus",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 14611,
+   "name": "Bloodmail Hauberk",
+   "kind": "Mail",
+   "slot": "Chest",
+   "quality": 3,
+   "req": 56,
+   "obtain": 57,
+   "ilvl": 61,
+   "bind": "pickup",
+   "armor": 360,
+   "stats": {
+    "strength": 11,
+    "stamina": 15,
+    "intellect": 15
+   },
+   "bonus": {
+    "mp5": 4,
+    "dodgeRating": 12
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "classic",
+   "numbers": "client",
+   "icon": "inv_chest_leather_05",
+   "raceMask": -1,
+   "phase": 1,
+   "set": 123,
+   "sources": [
+    {
+     "type": "boss",
+     "npc": "Doctor Theolen Krastinov",
+     "npcId": 11261,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14611",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Doctor Theolen Krastinov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lord Alexei Barov",
+     "npcId": 10504,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14611",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lord Alexei Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lady Illucia Barov",
+     "npcId": 10502,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14611",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lady Illucia Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Instructor Malicia",
+     "npcId": 10505,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14611",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Instructor Malicia",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "The Ravenian",
+     "npcId": 10507,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14611",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "The Ravenian",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lorekeeper Polkelt",
+     "npcId": 10901,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14611",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lorekeeper Polkelt",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 14612,
+   "name": "Bloodmail Legguards",
+   "kind": "Mail",
+   "slot": "Legs",
+   "quality": 3,
+   "req": 56,
+   "obtain": 57,
+   "ilvl": 61,
+   "bind": "pickup",
+   "armor": 315,
+   "stats": {
+    "strength": 15,
+    "agility": 12,
+    "stamina": 16,
+    "intellect": 15
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "classic",
+   "numbers": "client",
+   "icon": "inv_pants_06",
+   "raceMask": -1,
+   "phase": 1,
+   "set": 123,
+   "sources": [
+    {
+     "type": "boss",
+     "npc": "Doctor Theolen Krastinov",
+     "npcId": 11261,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14612",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Doctor Theolen Krastinov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lord Alexei Barov",
+     "npcId": 10504,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14612",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lord Alexei Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lady Illucia Barov",
+     "npcId": 10502,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14612",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lady Illucia Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Instructor Malicia",
+     "npcId": 10505,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14612",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Instructor Malicia",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "The Ravenian",
+     "npcId": 10507,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14612",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "The Ravenian",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lorekeeper Polkelt",
+     "npcId": 10901,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14612",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lorekeeper Polkelt",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 14614,
+   "name": "Bloodmail Belt",
+   "kind": "Mail",
+   "slot": "Waist",
+   "quality": 3,
+   "req": 56,
+   "obtain": 57,
+   "ilvl": 61,
+   "bind": "pickup",
+   "armor": 202,
+   "stats": {
+    "strength": 12,
+    "agility": 12,
+    "stamina": 11,
+    "intellect": 9
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "classic",
+   "numbers": "client",
+   "icon": "inv_belt_23",
+   "raceMask": -1,
+   "phase": 1,
+   "set": 123,
+   "sources": [
+    {
+     "type": "boss",
+     "npc": "Doctor Theolen Krastinov",
+     "npcId": 11261,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14614",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Doctor Theolen Krastinov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lord Alexei Barov",
+     "npcId": 10504,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14614",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lord Alexei Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lady Illucia Barov",
+     "npcId": 10502,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14614",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lady Illucia Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Instructor Malicia",
+     "npcId": 10505,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14614",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Instructor Malicia",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "The Ravenian",
+     "npcId": 10507,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14614",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "The Ravenian",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lorekeeper Polkelt",
+     "npcId": 10901,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14614",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lorekeeper Polkelt",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 14615,
+   "name": "Bloodmail Gauntlets",
+   "kind": "Mail",
+   "slot": "Hands",
+   "quality": 3,
+   "req": 56,
+   "obtain": 57,
+   "ilvl": 61,
+   "bind": "pickup",
+   "armor": 225,
+   "stats": {
+    "strength": 11,
+    "stamina": 10,
+    "intellect": 10
+   },
+   "bonus": {
+    "critRating": 14
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "classic",
+   "numbers": "client",
+   "icon": "inv_gauntlets_26",
+   "raceMask": -1,
+   "phase": 1,
+   "set": 123,
+   "sources": [
+    {
+     "type": "boss",
+     "npc": "Doctor Theolen Krastinov",
+     "npcId": 11261,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14615",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Doctor Theolen Krastinov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lord Alexei Barov",
+     "npcId": 10504,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14615",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lord Alexei Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lady Illucia Barov",
+     "npcId": 10502,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14615",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lady Illucia Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Instructor Malicia",
+     "npcId": 10505,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14615",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Instructor Malicia",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "The Ravenian",
+     "npcId": 10507,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14615",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "The Ravenian",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lorekeeper Polkelt",
+     "npcId": 10901,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14615",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lorekeeper Polkelt",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 14616,
+   "name": "Bloodmail Boots",
+   "kind": "Mail",
+   "slot": "Feet",
+   "quality": 3,
+   "req": 56,
+   "obtain": 57,
+   "ilvl": 61,
+   "bind": "pickup",
+   "armor": 247,
+   "stats": {
+    "strength": 9,
+    "agility": 8,
+    "stamina": 10,
+    "intellect": 10
+   },
+   "bonus": {
+    "hitRating": 10
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "classic",
+   "numbers": "client",
+   "icon": "inv_boots_01",
+   "raceMask": -1,
+   "phase": 1,
+   "set": 123,
+   "sources": [
+    {
+     "type": "boss",
+     "npc": "Doctor Theolen Krastinov",
+     "npcId": 11261,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14616",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Doctor Theolen Krastinov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lord Alexei Barov",
+     "npcId": 10504,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14616",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lord Alexei Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lady Illucia Barov",
+     "npcId": 10502,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14616",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lady Illucia Barov",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Instructor Malicia",
+     "npcId": 10505,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14616",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Instructor Malicia",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "The Ravenian",
+     "npcId": 10507,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14616",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "The Ravenian",
+      "level": 60,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    },
+    {
+     "type": "boss",
+     "npc": "Lorekeeper Polkelt",
+     "npcId": 10901,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14616",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). Entre 0,3% y 3% por jefe.",
+     "asap": 56,
+     "rec": 57,
+     "basis": {
+      "name": "Lorekeeper Polkelt",
       "level": 60,
       "rank": "elite",
       "from": "wowhead",
@@ -253365,6 +253363,57 @@
      "raid": false,
      "faction": "both",
      "confidence": "classic-assumed",
+     "asap": 57,
+     "rec": 59,
+     "basis": {
+      "name": "Ras Frostwhisper",
+      "level": 62,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 14503,
+   "name": "Death's Clutch",
+   "kind": "Leather",
+   "slot": "Shoulder",
+   "quality": 3,
+   "req": 57,
+   "obtain": 59,
+   "ilvl": 62,
+   "bind": "pickup",
+   "armor": 131,
+   "stats": {
+    "strength": 10,
+    "agility": 10,
+    "stamina": 10,
+    "intellect": 10
+   },
+   "bonus": {
+    "hitRating": 6
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "classic",
+   "numbers": "client",
+   "icon": "inv_shoulder_25",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "boss",
+     "npc": "Ras Frostwhisper",
+     "npcId": 10508,
+     "zone": "Scholomance",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=14503",
+     "note": "Drop registrado en Wowhead Forever (Dropped by); el mismo drop está en la base de Classic (cmangos classicdb, tabla de loot del jefe). 14%.",
      "asap": 57,
      "rec": 59,
      "basis": {
