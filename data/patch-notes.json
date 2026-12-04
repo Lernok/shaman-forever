@@ -358,9 +358,18 @@
   "1.60.1.71139/hotfix-112414+6340",
   "1.60.1.71139/hotfix-112709+1",
   "1.60.1.71139/hotfix-112709+2",
+  "1.60.1.71139/hotfix-112709+4",
   "1.60.1.71139/hotfix-112709+94",
+  "1.60.1.71139/hotfix-112820+2",
   "1.60.1.71139/hotfix-113006+11",
   "1.60.1.71139/hotfix-113081+23",
+  "1.60.1.71139/hotfix-113188+2",
+  "1.60.1.71139/hotfix-113188+2-195307",
+  "1.60.1.71139/hotfix-113978+3",
+  "1.60.1.71139/hotfix-114145+1",
+  "1.60.1.71139/hotfix-114274+3",
+  "1.60.1.71139/hotfix-114274+3-231302",
+  "1.60.1.71139/hotfix-114316+1",
   "1.60.1.71139/hotfix-114398",
   "1.60.1.71139/hotfix-114450",
   "1.60.1.71139/hotfix-114455",
@@ -372,11 +381,45 @@
   "1.60.1.71139/hotfix-114480",
   "1.60.1.71139/hotfix-114482",
   "1.60.1.71139/hotfix-114497",
+  "1.60.1.71139/hotfix-114499+2",
   "1.60.1.71139/hotfix-114504",
   "1.60.1.71139/hotfix-114592+1",
+  "1.60.1.71139/hotfix-114596+4",
   "1.60.1.71139/patch"
  ],
  "updates": [
+  {
+   "id": "1.60.1.71139/hotfix-112820+2",
+   "version": "1.60.1.71139",
+   "hotfix": true,
+   "date": "2026-12-04",
+   "spells": [
+    {
+     "name": "1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery",
+     "spec": "other",
+     "status": "changed",
+     "lines": [
+      {
+       "k": "effect 1",
+       "from": "cooldown -1 s",
+       "to": "cooldown -30 s"
+      }
+     ]
+    },
+    {
+     "name": "1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals",
+     "spec": "other",
+     "status": "changed",
+     "lines": []
+    },
+    {
+     "name": "1.60.0 - Item - Tier 1 - Shaman - Restoration 2P Bonus - Spirit",
+     "spec": "other",
+     "status": "changed",
+     "lines": []
+    }
+   ]
+  },
   {
    "id": "1.60.1.71139/patch",
    "version": "1.60.1.71139",

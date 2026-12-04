@@ -19648,41 +19648,6 @@
    ]
   },
   {
-   "id": 281750,
-   "name": "Murloc Oracle's Dagger",
-   "kind": "Dagger",
-   "quality": 2,
-   "req": 32,
-   "obtain": 32,
-   "ilvl": 37,
-   "bind": "equip",
-   "dps": 19.4,
-   "speed": 1.8,
-   "dmgMin": 24,
-   "dmgMax": 46,
-   "stats": {
-    "stamina": 3,
-    "spirit": 5
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_weapon_shortblade_04",
-   "raceMask": -1,
-   "phase": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 32,
-     "rec": 32
-    }
-   ]
-  },
-  {
    "id": 284717,
    "name": "Royal Satyr Slicer",
    "kind": "1H Axe",
@@ -20170,40 +20135,6 @@
       "steps": 7
      },
      "asap": 31,
-     "rec": 33
-    }
-   ]
-  },
-  {
-   "id": 282551,
-   "name": "Golem Fist",
-   "kind": "Fist",
-   "quality": 2,
-   "req": 33,
-   "obtain": 33,
-   "ilvl": 38,
-   "bind": "equip",
-   "dps": 20.42,
-   "speed": 2.4,
-   "dmgMin": 34,
-   "dmgMax": 64,
-   "stats": {},
-   "bonus": {},
-   "equip": [],
-   "chance": [
-    "Chance on hit: Smash the target for 85 damage."
-   ],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_11",
-   "raceMask": -1,
-   "phase": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 33,
      "rec": 33
     }
    ]
@@ -21076,7 +21007,11 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "\"Pyromancer\" Braxton",
+     "npcId": 260468,
+     "zone": "The Drowned City",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 35,
@@ -21286,6 +21221,51 @@
      "confidence": "classic-assumed",
      "asap": 35,
      "rec": 35
+    }
+   ]
+  },
+  {
+   "id": 282551,
+   "name": "Golem Fist",
+   "kind": "Fist",
+   "quality": 2,
+   "req": 33,
+   "obtain": 35,
+   "ilvl": 38,
+   "bind": "equip",
+   "dps": 20.42,
+   "speed": 2.4,
+   "dmgMin": 34,
+   "dmgMax": 64,
+   "stats": {},
+   "bonus": {},
+   "equip": [],
+   "chance": [
+    "Chance on hit: Smash the target for 85 damage."
+   ],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_11",
+   "raceMask": -1,
+   "phase": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "War Golem",
+     "npcId": 2751,
+     "zone": "Badlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 33,
+     "rec": 35,
+     "basis": {
+      "name": "War Golem",
+      "level": 36,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -21509,40 +21489,6 @@
    ]
   },
   {
-   "id": 282702,
-   "name": "Molok's Masher",
-   "kind": "2H Mace",
-   "quality": 2,
-   "req": 36,
-   "obtain": 36,
-   "ilvl": 41,
-   "bind": "equip",
-   "dps": 30.14,
-   "speed": 3.7,
-   "dmgMin": 89,
-   "dmgMax": 134,
-   "stats": {
-    "stamina": 17
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_hammer_09",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 36,
-     "rec": 36
-    }
-   ]
-  },
-  {
    "id": 250607,
    "name": "Mithril Shortsword",
    "kind": "Dagger",
@@ -21580,6 +21526,52 @@
      "confidence": "client-data",
      "asap": 36,
      "rec": 36
+    }
+   ]
+  },
+  {
+   "id": 281750,
+   "name": "Murloc Oracle's Dagger",
+   "kind": "Dagger",
+   "quality": 2,
+   "req": 32,
+   "obtain": 36,
+   "ilvl": 37,
+   "bind": "equip",
+   "dps": 19.4,
+   "speed": 1.8,
+   "dmgMin": 24,
+   "dmgMax": 46,
+   "stats": {
+    "stamina": 3,
+    "spirit": 5
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_weapon_shortblade_04",
+   "raceMask": -1,
+   "phase": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Gluggl",
+     "npcId": 14487,
+     "zone": "Stranglethorn Vale",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 34,
+     "rec": 36,
+     "basis": {
+      "name": "Gluggl",
+      "level": 37,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -22510,44 +22502,6 @@
    ]
   },
   {
-   "id": 285102,
-   "name": "Darkmist Dirk",
-   "kind": "Dagger",
-   "quality": 2,
-   "req": 37,
-   "obtain": 37,
-   "ilvl": 42,
-   "bind": "equip",
-   "dps": 24.06,
-   "speed": 1.6,
-   "dmgMin": 27,
-   "dmgMax": 50,
-   "stats": {
-    "stamina": 5
-   },
-   "bonus": {
-    "attackPower": 8
-   },
-   "equip": [],
-   "chance": [
-    "Chance on hit: Your attacks have a high chance to poison the target for 8 Nature damage every 3 sec for 9 sec."
-   ],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_monsterfang_01",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 37,
-     "rec": 37
-    }
-   ]
-  },
-  {
    "id": 282700,
    "name": "Shadow Scalper",
    "kind": "1H Axe",
@@ -23058,6 +23012,51 @@
    ]
   },
   {
+   "id": 282702,
+   "name": "Molok's Masher",
+   "kind": "2H Mace",
+   "quality": 2,
+   "req": 36,
+   "obtain": 38,
+   "ilvl": 41,
+   "bind": "equip",
+   "dps": 30.14,
+   "speed": 3.7,
+   "dmgMin": 89,
+   "dmgMax": 134,
+   "stats": {
+    "stamina": 17
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_hammer_09",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Molok the Crusher",
+     "npcId": 2604,
+     "zone": "Arathi Highlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 36,
+     "rec": 38,
+     "basis": {
+      "name": "Molok the Crusher",
+      "level": 39,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 271938,
    "name": "Guerrilla's Jagged Mace",
    "kind": "1H Mace",
@@ -23157,7 +23156,11 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Kroog",
+     "npcId": 262716,
+     "zone": "Krol'dok Stronghold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 38,
@@ -24348,6 +24351,55 @@
      "confidence": "classic-assumed",
      "asap": 39,
      "rec": 39
+    }
+   ]
+  },
+  {
+   "id": 285102,
+   "name": "Darkmist Dirk",
+   "kind": "Dagger",
+   "quality": 2,
+   "req": 37,
+   "obtain": 39,
+   "ilvl": 42,
+   "bind": "equip",
+   "dps": 24.06,
+   "speed": 1.6,
+   "dmgMin": 27,
+   "dmgMax": 50,
+   "stats": {
+    "stamina": 5
+   },
+   "bonus": {
+    "attackPower": 8
+   },
+   "equip": [],
+   "chance": [
+    "Chance on hit: Your attacks have a high chance to poison the target for 8 Nature damage every 3 sec for 9 sec."
+   ],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_monsterfang_01",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Darkmist Widow",
+     "npcId": 4380,
+     "zone": "Dustwallow Marsh",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 37,
+     "rec": 39,
+     "basis": {
+      "name": "Darkmist Widow",
+      "level": 40,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -26551,41 +26603,6 @@
    ]
   },
   {
-   "id": 284046,
-   "name": "Witherheart's Stabber",
-   "kind": "Dagger",
-   "quality": 2,
-   "req": 42,
-   "obtain": 42,
-   "ilvl": 47,
-   "bind": "equip",
-   "dps": 28.08,
-   "speed": 1.3,
-   "dmgMin": 25,
-   "dmgMax": 48,
-   "stats": {
-    "agility": 7,
-    "spirit": 2
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_weapon_shortblade_01",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 42,
-     "rec": 42
-    }
-   ]
-  },
-  {
    "id": 250611,
    "name": "Mithril Stiletto",
    "kind": "Dagger",
@@ -27158,43 +27175,6 @@
      },
      "asap": 40,
      "rec": 44
-    }
-   ]
-  },
-  {
-   "id": 284850,
-   "name": "Naga Caster's Staff",
-   "kind": "Staff",
-   "quality": 2,
-   "req": 43,
-   "obtain": 43,
-   "ilvl": 48,
-   "bind": "equip",
-   "dps": 37.3,
-   "speed": 3.1,
-   "dmgMin": 92,
-   "dmgMax": 139,
-   "stats": {
-    "stamina": 15,
-    "intellect": 10
-   },
-   "bonus": {
-    "spellPower": 40
-   },
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_staff_18",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 43,
-     "rec": 43
     }
    ]
   },
@@ -28021,11 +28001,22 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Jade",
+     "npcId": 1063,
+     "zone": null,
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 44,
-     "rec": 44
+     "rec": 44,
+     "basis": {
+      "name": "Jade",
+      "level": 47,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -28280,6 +28271,52 @@
      "confidence": "client-data",
      "asap": 44,
      "rec": 44
+    }
+   ]
+  },
+  {
+   "id": 284046,
+   "name": "Witherheart's Stabber",
+   "kind": "Dagger",
+   "quality": 2,
+   "req": 42,
+   "obtain": 44,
+   "ilvl": 47,
+   "bind": "equip",
+   "dps": 28.08,
+   "speed": 1.3,
+   "dmgMin": 25,
+   "dmgMax": 48,
+   "stats": {
+    "agility": 7,
+    "spirit": 2
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_weapon_shortblade_01",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Witherheart the Stalker",
+     "npcId": 8218,
+     "zone": "The Hinterlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 42,
+     "rec": 44,
+     "basis": {
+      "name": "Witherheart the Stalker",
+      "level": 45,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -28582,42 +28619,6 @@
    ]
   },
   {
-   "id": 282014,
-   "name": "Twisted Shadow Staff",
-   "kind": "Staff",
-   "quality": 2,
-   "req": 45,
-   "obtain": 45,
-   "ilvl": 50,
-   "bind": "equip",
-   "dps": 38.8,
-   "speed": 2,
-   "dmgMin": 62,
-   "dmgMax": 93,
-   "stats": {
-    "stamina": 21
-   },
-   "bonus": {
-    "otherDamage": 52
-   },
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_staff_08",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 45,
-     "rec": 45
-    }
-   ]
-  },
-  {
    "id": 15263,
    "name": "Royal Mallet",
    "kind": "2H Mace",
@@ -28646,6 +28647,54 @@
      "confidence": "classic-assumed",
      "asap": 45,
      "rec": 45
+    }
+   ]
+  },
+  {
+   "id": 284850,
+   "name": "Naga Caster's Staff",
+   "kind": "Staff",
+   "quality": 2,
+   "req": 43,
+   "obtain": 45,
+   "ilvl": 48,
+   "bind": "equip",
+   "dps": 37.3,
+   "speed": 3.1,
+   "dmgMin": 92,
+   "dmgMax": 139,
+   "stats": {
+    "stamina": 15,
+    "intellect": 10
+   },
+   "bonus": {
+    "spellPower": 40
+   },
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_staff_18",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Lady Szallah",
+     "npcId": 5343,
+     "zone": "Feralas",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 43,
+     "rec": 45,
+     "basis": {
+      "name": "Lady Szallah",
+      "level": 46,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -29035,42 +29084,6 @@
       "from": "wowhead",
       "group": true
      }
-    }
-   ]
-  },
-  {
-   "id": 282632,
-   "name": "Scalding Staff",
-   "kind": "Staff",
-   "quality": 2,
-   "req": 46,
-   "obtain": 46,
-   "ilvl": 51,
-   "bind": "equip",
-   "dps": 39.58,
-   "speed": 3.6,
-   "dmgMin": 114,
-   "dmgMax": 171,
-   "stats": {
-    "strength": 14
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [
-    "Chance on hit: Blast the enemy, inflicting 70 Fire damage."
-   ],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_staff_03",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 46,
-     "rec": 46
     }
    ]
   },
@@ -29487,6 +29500,53 @@
    ]
   },
   {
+   "id": 282014,
+   "name": "Twisted Shadow Staff",
+   "kind": "Staff",
+   "quality": 2,
+   "req": 45,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "equip",
+   "dps": 38.8,
+   "speed": 2,
+   "dmgMin": 62,
+   "dmgMax": 93,
+   "stats": {
+    "stamina": 21
+   },
+   "bonus": {
+    "otherDamage": 52
+   },
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_staff_08",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Mojo the Twisted",
+     "npcId": 8296,
+     "zone": "Blasted Lands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 45,
+     "rec": 47,
+     "basis": {
+      "name": "Mojo the Twisted",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 10826,
    "name": "Staff of Lore",
    "kind": "Staff",
@@ -29682,41 +29742,6 @@
    ]
   },
   {
-   "id": 282010,
-   "name": "Tusk of Grunter",
-   "kind": "Dagger",
-   "quality": 2,
-   "req": 47,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "equip",
-   "dps": 31.18,
-   "speed": 1.7,
-   "dmgMin": 37,
-   "dmgMax": 69,
-   "stats": {
-    "strength": 7,
-    "agility": 4
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_bone_06",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
    "id": 16769,
    "name": "Furbolg Medicine Totem",
    "kind": "1H Mace",
@@ -29749,43 +29774,6 @@
      "faction": "both",
      "pvp": false,
      "confidence": "classic-assumed",
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
-   "id": 284283,
-   "name": "Horn of Antilos",
-   "kind": "Dagger",
-   "quality": 2,
-   "req": 47,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "equip",
-   "dps": 31,
-   "speed": 2.6,
-   "dmgMin": 56,
-   "dmgMax": 105,
-   "stats": {
-    "stamina": 5,
-    "intellect": 6
-   },
-   "bonus": {
-    "spellPower": 44
-   },
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_weapon_shortblade_14",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
      "asap": 47,
      "rec": 47
     }
@@ -30216,6 +30204,53 @@
       "rank": "elite",
       "from": "wowhead",
       "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 282632,
+   "name": "Scalding Staff",
+   "kind": "Staff",
+   "quality": 2,
+   "req": 46,
+   "obtain": 48,
+   "ilvl": 51,
+   "bind": "equip",
+   "dps": 39.58,
+   "speed": 3.6,
+   "dmgMin": 114,
+   "dmgMax": 171,
+   "stats": {
+    "strength": 14
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [
+    "Chance on hit: Blast the enemy, inflicting 70 Fire damage."
+   ],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_staff_03",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Scald",
+     "npcId": 8281,
+     "zone": "Searing Gorge",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 46,
+     "rec": 48,
+     "basis": {
+      "name": "Scald",
+      "level": 49,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
      }
     }
    ]
@@ -30704,40 +30739,6 @@
      "type": "unrecorded",
      "faction": "both",
      "confidence": "classic-assumed",
-     "asap": 48,
-     "rec": 48
-    }
-   ]
-  },
-  {
-   "id": 284230,
-   "name": "Rage Paw",
-   "kind": "Fist",
-   "quality": 2,
-   "req": 48,
-   "obtain": 48,
-   "ilvl": 53,
-   "bind": "equip",
-   "dps": 31.54,
-   "speed": 2.6,
-   "dmgMin": 57,
-   "dmgMax": 107,
-   "stats": {
-    "strength": 9
-   },
-   "bonus": {},
-   "equip": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_07",
-   "raceMask": -1,
-   "phase": 1,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
      "asap": 48,
      "rec": 48
     }
@@ -31446,6 +31447,100 @@
    ]
   },
   {
+   "id": 282010,
+   "name": "Tusk of Grunter",
+   "kind": "Dagger",
+   "quality": 2,
+   "req": 47,
+   "obtain": 49,
+   "ilvl": 52,
+   "bind": "equip",
+   "dps": 31.18,
+   "speed": 1.7,
+   "dmgMin": 37,
+   "dmgMax": 69,
+   "stats": {
+    "strength": 7,
+    "agility": 4
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_bone_06",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Grunter",
+     "npcId": 8303,
+     "zone": "Blasted Lands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 47,
+     "rec": 49,
+     "basis": {
+      "name": "Grunter",
+      "level": 50,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284283,
+   "name": "Horn of Antilos",
+   "kind": "Dagger",
+   "quality": 2,
+   "req": 47,
+   "obtain": 49,
+   "ilvl": 52,
+   "bind": "equip",
+   "dps": 31,
+   "speed": 2.6,
+   "dmgMin": 56,
+   "dmgMax": 105,
+   "stats": {
+    "stamina": 5,
+    "intellect": 6
+   },
+   "bonus": {
+    "spellPower": 44
+   },
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_weapon_shortblade_14",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Antilos",
+     "npcId": 6648,
+     "zone": "Azshara",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 47,
+     "rec": 49,
+     "basis": {
+      "name": "Antilos",
+      "level": 50,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 17780,
    "name": "Blade of Eternal Darkness",
    "kind": "Dagger",
@@ -32091,6 +32186,51 @@
      "confidence": "client-data",
      "asap": 50,
      "rec": 50
+    }
+   ]
+  },
+  {
+   "id": 284230,
+   "name": "Rage Paw",
+   "kind": "Fist",
+   "quality": 2,
+   "req": 48,
+   "obtain": 50,
+   "ilvl": 53,
+   "bind": "equip",
+   "dps": 31.54,
+   "speed": 2.6,
+   "dmgMin": 57,
+   "dmgMax": 107,
+   "stats": {
+    "strength": 9
+   },
+   "bonus": {},
+   "equip": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_07",
+   "raceMask": -1,
+   "phase": 1,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Ragepaw",
+     "npcId": 14342,
+     "zone": "Felwood",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 48,
+     "rec": 50,
+     "basis": {
+      "name": "Ragepaw",
+      "level": 51,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -32914,7 +33054,11 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Mopes",
+     "npcId": 247412,
+     "zone": "Blackmaw Hold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 52,
@@ -33265,7 +33409,11 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Gortek the Apprentice",
+     "npcId": 269111,
+     "zone": "Blackmaw Hold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 52,
@@ -33522,7 +33670,11 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Tunnelweb Matriarch",
+     "npcId": 250034,
+     "zone": "Blackmaw Hold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 52,
@@ -34181,11 +34333,22 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "General Colbatann",
+     "npcId": 10196,
+     "zone": "Winterspring",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 54,
-     "rec": 54
+     "rec": 54,
+     "basis": {
+      "name": "General Colbatann",
+      "level": 57,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -38163,11 +38326,22 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "King Mosh",
+     "npcId": 6584,
+     "zone": "Ungoro Crater",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 57,
-     "rec": 57
+     "rec": 57,
+     "basis": {
+      "name": "King Mosh",
+      "level": 60,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },

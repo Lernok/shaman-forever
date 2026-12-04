@@ -62485,40 +62485,6 @@
    ]
   },
   {
-   "id": 281927,
-   "name": "Boulderheart Band",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 2,
-   "req": 22,
-   "obtain": 22,
-   "ilvl": 27,
-   "bind": "equip",
-   "stats": {
-    "strength": 4,
-    "stamina": 2
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_03",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 22,
-     "rec": 22
-    }
-   ]
-  },
-  {
    "id": 273647,
    "name": "Worgpelt Leggings",
    "kind": "Leather",
@@ -68728,11 +68694,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Sentinel Amarassan",
+     "npcId": 5916,
+     "zone": "Stonetalon Mountains",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 24,
-     "rec": 24
+     "rec": 24,
+     "basis": {
+      "name": "Sentinel Amarassan",
+      "level": 27,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -69809,6 +69786,51 @@
      },
      "asap": 22,
      "rec": 24
+    }
+   ]
+  },
+  {
+   "id": 281927,
+   "name": "Boulderheart Band",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 2,
+   "req": 22,
+   "obtain": 24,
+   "ilvl": 27,
+   "bind": "equip",
+   "stats": {
+    "strength": 4,
+    "stamina": 2
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_03",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Boulderheart",
+     "npcId": 14273,
+     "zone": "Redridge Mountains",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 22,
+     "rec": 24,
+     "basis": {
+      "name": "Boulderheart",
+      "level": 25,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -75638,41 +75660,6 @@
       "from": "wowhead",
       "group": true
      }
-    }
-   ]
-  },
-  {
-   "id": 285192,
-   "name": "Kobold Firestarter",
-   "kind": "Off-hand",
-   "slot": "Held In Off-hand",
-   "quality": 2,
-   "req": 25,
-   "obtain": 25,
-   "ilvl": 30,
-   "bind": "equip",
-   "stats": {
-    "stamina": 4
-   },
-   "bonus": {
-    "fireDamage": 6
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_torch_lit",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 25,
-     "rec": 25
     }
    ]
   },
@@ -82907,75 +82894,6 @@
    ]
   },
   {
-   "id": 282653,
-   "name": "Dissolved Locket",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 27,
-   "obtain": 27,
-   "ilvl": 32,
-   "bind": "equip",
-   "stats": {
-    "agility": 6,
-    "spirit": 3
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_necklace_01",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 27,
-     "rec": 27
-    }
-   ]
-  },
-  {
-   "id": 282658,
-   "name": "Dragonmaw Battle Shroud",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 27,
-   "obtain": 27,
-   "ilvl": 32,
-   "bind": "equip",
-   "armor": 22,
-   "stats": {
-    "strength": 7,
-    "spirit": 1
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_cape_08",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 27,
-     "rec": 27
-    }
-   ]
-  },
-  {
    "id": 284383,
    "name": "Faerie Dragon's Skin",
    "kind": "Cloth",
@@ -83571,6 +83489,52 @@
      },
      "asap": 25,
      "rec": 27
+    }
+   ]
+  },
+  {
+   "id": 285192,
+   "name": "Kobold Firestarter",
+   "kind": "Off-hand",
+   "slot": "Held In Off-hand",
+   "quality": 2,
+   "req": 25,
+   "obtain": 27,
+   "ilvl": 30,
+   "bind": "equip",
+   "stats": {
+    "stamina": 4
+   },
+   "bonus": {
+    "fireDamage": 6
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_torch_lit",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Gibblesnik",
+     "npcId": 14427,
+     "zone": "Thousand Needles",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 25,
+     "rec": 27,
+     "basis": {
+      "name": "Gibblesnik",
+      "level": 28,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -88522,41 +88486,6 @@
    "era": "new",
    "numbers": "client",
    "icon": "inv_gauntlets_18",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 28,
-     "rec": 28
-    }
-   ]
-  },
-  {
-   "id": 285191,
-   "name": "Banished Centaur's Pauldrons",
-   "kind": "Mail",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 28,
-   "obtain": 28,
-   "ilvl": 33,
-   "bind": "equip",
-   "armor": 155,
-   "stats": {
-    "stamina": 7,
-    "spirit": 4
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_09",
    "raceMask": -1,
    "phase": null,
    "set": null,
@@ -94498,6 +94427,97 @@
      },
      "asap": 27,
      "rec": 29
+    }
+   ]
+  },
+  {
+   "id": 282653,
+   "name": "Dissolved Locket",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 27,
+   "obtain": 29,
+   "ilvl": 32,
+   "bind": "equip",
+   "stats": {
+    "agility": 6,
+    "spirit": 3
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_necklace_01",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Sludginn",
+     "npcId": 14433,
+     "zone": "Wetlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 27,
+     "rec": 29,
+     "basis": {
+      "name": "Sludginn",
+      "level": 30,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 282658,
+   "name": "Dragonmaw Battle Shroud",
+   "kind": "Cloth",
+   "slot": "Back",
+   "quality": 2,
+   "req": 27,
+   "obtain": 29,
+   "ilvl": 32,
+   "bind": "equip",
+   "armor": 22,
+   "stats": {
+    "strength": 7,
+    "spirit": 1
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_cape_08",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Dragonmaw Battlemaster",
+     "npcId": 1037,
+     "zone": "Wetlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 27,
+     "rec": 29,
+     "basis": {
+      "name": "Dragonmaw Battlemaster",
+      "level": 30,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -100499,6 +100519,52 @@
    ]
   },
   {
+   "id": 285191,
+   "name": "Banished Centaur's Pauldrons",
+   "kind": "Mail",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 28,
+   "obtain": 30,
+   "ilvl": 33,
+   "bind": "equip",
+   "armor": 155,
+   "stats": {
+    "stamina": 7,
+    "spirit": 4
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_09",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Achellios the Banished",
+     "npcId": 5933,
+     "zone": "Thousand Needles",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 28,
+     "rec": 30,
+     "basis": {
+      "name": "Achellios the Banished",
+      "level": 31,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 6748,
    "name": "Monkey Ring",
    "kind": "Ring",
@@ -104989,7 +105055,7 @@
    "numbers": "client",
    "icon": "inv_jewelry_necklace_03",
    "raceMask": -1,
-   "phase": 1,
+   "phase": 2,
    "set": null,
    "sources": [
     {
@@ -107906,11 +107972,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Vile Sting",
+     "npcId": 5937,
+     "zone": "Thousand Needles",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 32,
-     "rec": 32
+     "rec": 32,
+     "basis": {
+      "name": "Vile Sting",
+      "level": 35,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -114125,76 +114202,6 @@
    ]
   },
   {
-   "id": 282557,
-   "name": "Broken Tooth's Flayed Hide",
-   "kind": "Leather",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 34,
-   "obtain": 34,
-   "ilvl": 39,
-   "bind": "equip",
-   "armor": 109,
-   "stats": {
-    "agility": 12,
-    "stamina": 8
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_leather_01",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 34,
-     "rec": 34
-    }
-   ]
-  },
-  {
-   "id": 285089,
-   "name": "Swamp Roamer's Band",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 2,
-   "req": 34,
-   "obtain": 34,
-   "ilvl": 39,
-   "bind": "equip",
-   "stats": {
-    "stamina": 6
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: Increases movement speed by 3% in Dustwallow Marsh and Swamp of Sorrows."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_08",
-   "raceMask": -1,
-   "phase": null,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 34,
-     "rec": 34
-    }
-   ]
-  },
-  {
    "id": 286998,
    "name": "Deep Flora Bindings",
    "kind": "Cloth",
@@ -118658,41 +118665,6 @@
    ]
   },
   {
-   "id": 285095,
-   "name": "Twitching Eye",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 35,
-   "obtain": 35,
-   "ilvl": 40,
-   "bind": "equip",
-   "stats": {
-    "stamina": 6
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: +18 Attack Power against Humanoids."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_eye_01",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 35,
-     "rec": 35
-    }
-   ]
-  },
-  {
    "id": 286646,
    "name": "Gill's Gills",
    "kind": "Trinket",
@@ -118760,7 +118732,11 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "\"Pyromancer\" Braxton",
+     "npcId": 260468,
+     "zone": "The Drowned City",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 35,
@@ -122552,11 +122528,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Darbel Montrose",
+     "npcId": 2598,
+     "zone": "Arathi Highlands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 36,
-     "rec": 36
+     "rec": 36,
+     "basis": {
+      "name": "Darbel Montrose",
+      "level": 39,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -122587,11 +122574,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Ruul Onestone",
+     "npcId": 2602,
+     "zone": "Arathi Highlands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 36,
-     "rec": 36
+     "rec": 36,
+     "basis": {
+      "name": "Ruul Onestone",
+      "level": 39,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -122899,6 +122897,52 @@
    ]
   },
   {
+   "id": 282557,
+   "name": "Broken Tooth's Flayed Hide",
+   "kind": "Leather",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 34,
+   "obtain": 36,
+   "ilvl": 39,
+   "bind": "equip",
+   "armor": 109,
+   "stats": {
+    "agility": 12,
+    "stamina": 8
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_leather_01",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Broken Tooth",
+     "npcId": 2850,
+     "zone": "Badlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 34,
+     "rec": 36,
+     "basis": {
+      "name": "Broken Tooth",
+      "level": 37,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 283254,
    "name": "Heart of Alterac",
    "kind": "Off-hand",
@@ -122982,6 +123026,52 @@
      "rec": 36,
      "basis": {
       "name": "Hissperak",
+      "level": 37,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 285089,
+   "name": "Swamp Roamer's Band",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 2,
+   "req": 34,
+   "obtain": 36,
+   "ilvl": 39,
+   "bind": "equip",
+   "stats": {
+    "stamina": 6
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: Increases movement speed by 3% in Dustwallow Marsh and Swamp of Sorrows."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_08",
+   "raceMask": -1,
+   "phase": null,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Drogoth the Roamer",
+     "npcId": 14231,
+     "zone": "Dustwallow Marsh",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 34,
+     "rec": 36,
+     "basis": {
+      "name": "Drogoth the Roamer",
       "level": 37,
       "rank": "rare",
       "from": "wowhead",
@@ -127018,79 +127108,6 @@
    ]
   },
   {
-   "id": 281746,
-   "name": "Kurmokk's Pelt",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 37,
-   "obtain": 37,
-   "ilvl": 42,
-   "bind": "pickup",
-   "armor": 28,
-   "stats": {
-    "strength": 7
-   },
-   "bonus": {
-    "defense": 4
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_pelt_bear_02",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 37,
-     "rec": 37
-    }
-   ]
-  },
-  {
-   "id": 282555,
-   "name": "Shadowforge Shield",
-   "kind": "Shield",
-   "slot": "Shield",
-   "quality": 2,
-   "req": 37,
-   "obtain": 37,
-   "ilvl": 42,
-   "bind": "equip",
-   "armor": 1148,
-   "block": 18,
-   "stats": {
-    "stamina": 7
-   },
-   "bonus": {
-    "spellPower": 8
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shield_03",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 37,
-     "rec": 37
-    }
-   ]
-  },
-  {
    "id": 4976,
    "name": "Mistspray Kilt",
    "kind": "Leather",
@@ -128686,6 +128703,52 @@
      },
      "asap": 35,
      "rec": 37
+    }
+   ]
+  },
+  {
+   "id": 285095,
+   "name": "Twitching Eye",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 35,
+   "obtain": 37,
+   "ilvl": 40,
+   "bind": "equip",
+   "stats": {
+    "stamina": 6
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: +18 Attack Power against Humanoids."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_eye_01",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Burgle Eye",
+     "npcId": 14230,
+     "zone": "Dustwallow Marsh",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 35,
+     "rec": 37,
+     "basis": {
+      "name": "Burgle Eye",
+      "level": 38,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -133192,7 +133255,11 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Kroog",
+     "npcId": 262716,
+     "zone": "Krol'dok Stronghold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 38,
@@ -137051,42 +137118,6 @@
    ]
   },
   {
-   "id": 281896,
-   "name": "Surveyor's Gloves",
-   "kind": "Leather",
-   "slot": "Hands",
-   "quality": 2,
-   "req": 39,
-   "obtain": 39,
-   "ilvl": 44,
-   "bind": "equip",
-   "armor": 75,
-   "stats": {
-    "stamina": 8
-   },
-   "bonus": {
-    "spellPower": 12
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_27",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 39,
-     "rec": 39
-    }
-   ]
-  },
-  {
    "id": 282706,
    "name": "Rotting Meat",
    "kind": "Off-hand",
@@ -137113,11 +137144,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Foulbelly",
+     "npcId": 2601,
+     "zone": "Arathi Highlands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 39,
-     "rec": 39
+     "rec": 39,
+     "basis": {
+      "name": "Foulbelly",
+      "level": 42,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -137144,41 +137186,6 @@
    "era": "new",
    "numbers": "client",
    "icon": "inv_boots_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 39,
-     "rec": 39
-    }
-   ]
-  },
-  {
-   "id": 285088,
-   "name": "Ooze Dripping Robes",
-   "kind": "Cloth",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 39,
-   "obtain": 39,
-   "ilvl": 44,
-   "bind": "equip",
-   "armor": 58,
-   "stats": {
-    "stamina": 9,
-    "intellect": 12
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_cloth_01",
    "raceMask": -1,
    "phase": 1,
    "set": null,
@@ -138207,6 +138214,54 @@
      },
      "asap": 34,
      "rec": 39
+    }
+   ]
+  },
+  {
+   "id": 282555,
+   "name": "Shadowforge Shield",
+   "kind": "Shield",
+   "slot": "Shield",
+   "quality": 2,
+   "req": 37,
+   "obtain": 39,
+   "ilvl": 42,
+   "bind": "equip",
+   "armor": 1148,
+   "block": 18,
+   "stats": {
+    "stamina": 7
+   },
+   "bonus": {
+    "spellPower": 8
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shield_03",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Shadowforge Commander",
+     "npcId": 2744,
+     "zone": "Badlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 37,
+     "rec": 39,
+     "basis": {
+      "name": "Shadowforge Commander",
+      "level": 40,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -143012,115 +143067,6 @@
    ]
   },
   {
-   "id": 282005,
-   "name": "Saltwater Shawl",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 40,
-   "obtain": 40,
-   "ilvl": 45,
-   "bind": "equip",
-   "armor": 30,
-   "stats": {
-    "intellect": 7,
-    "spirit": 7
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_cape_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 40,
-     "rec": 40
-    }
-   ]
-  },
-  {
-   "id": 284843,
-   "name": "Sturdy Bearhide Legguards",
-   "kind": "Leather",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 40,
-   "obtain": 40,
-   "ilvl": 45,
-   "bind": "equip",
-   "armor": 106,
-   "stats": {
-    "stamina": 15
-   },
-   "bonus": {
-    "expertiseRating": 5
-   },
-   "equip": [
-    "Equip: Reduces chance to be Dodged or Parried by 0.5%."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_12",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 40,
-     "rec": 40
-    }
-   ]
-  },
-  {
-   "id": 285101,
-   "name": "Rot-Fused Greaves",
-   "kind": "Mail",
-   "slot": "Feet",
-   "quality": 2,
-   "req": 40,
-   "obtain": 40,
-   "ilvl": 45,
-   "bind": "equip",
-   "armor": 171,
-   "stats": {
-    "strength": 6,
-    "agility": 5,
-    "stamina": 10
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_boots_01",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 40,
-     "rec": 40
-    }
-   ]
-  },
-  {
    "id": 286428,
    "name": "Band of Bossman",
    "kind": "Ring",
@@ -147209,78 +147155,6 @@
    ]
   },
   {
-   "id": 281666,
-   "name": "Robes of the Blind Cultist",
-   "kind": "Cloth",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 41,
-   "obtain": 41,
-   "ilvl": 46,
-   "bind": "equip",
-   "armor": 60,
-   "stats": {
-    "spirit": 11
-   },
-   "bonus": {
-    "spellDamage": 16
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_cloth_17",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 41,
-     "rec": 41
-    }
-   ]
-  },
-  {
-   "id": 281891,
-   "name": "Fishscale Hauberk",
-   "kind": "Mail",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 41,
-   "obtain": 41,
-   "ilvl": 46,
-   "bind": "equip",
-   "armor": 254,
-   "stats": {
-    "agility": 11,
-    "stamina": 13,
-    "spirit": 5
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_chain",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 41,
-     "rec": 41
-    }
-   ]
-  },
-  {
    "id": 282778,
    "name": "Mark of the Red Flight",
    "kind": "Trinket",
@@ -147307,11 +147181,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Narillasanz",
+     "npcId": 2447,
+     "zone": "Alterac Mountains",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 41,
-     "rec": 41
+     "rec": 41,
+     "basis": {
+      "name": "Narillasanz",
+      "level": 44,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -147531,6 +147416,99 @@
      },
      "asap": 38,
      "rec": 41
+    }
+   ]
+  },
+  {
+   "id": 281896,
+   "name": "Surveyor's Gloves",
+   "kind": "Leather",
+   "slot": "Hands",
+   "quality": 2,
+   "req": 39,
+   "obtain": 41,
+   "ilvl": 44,
+   "bind": "equip",
+   "armor": 75,
+   "stats": {
+    "stamina": 8
+   },
+   "bonus": {
+    "spellPower": 12
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_27",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Verifonix",
+     "npcId": 14492,
+     "zone": "Stranglethorn Vale",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 39,
+     "rec": 41,
+     "basis": {
+      "name": "Verifonix",
+      "level": 42,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 285088,
+   "name": "Ooze Dripping Robes",
+   "kind": "Cloth",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 39,
+   "obtain": 41,
+   "ilvl": 44,
+   "bind": "equip",
+   "armor": 58,
+   "stats": {
+    "stamina": 9,
+    "intellect": 12
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_cloth_01",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Oozeworm",
+     "npcId": 14237,
+     "zone": "Dustwallow Marsh",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 39,
+     "rec": 41,
+     "basis": {
+      "name": "Oozeworm",
+      "level": 42,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -147868,6 +147846,53 @@
      },
      "asap": 36,
      "rec": 41
+    }
+   ]
+  },
+  {
+   "id": 281746,
+   "name": "Kurmokk's Pelt",
+   "kind": "Cloth",
+   "slot": "Back",
+   "quality": 2,
+   "req": 37,
+   "obtain": 41,
+   "ilvl": 42,
+   "bind": "pickup",
+   "armor": 28,
+   "stats": {
+    "strength": 7
+   },
+   "bonus": {
+    "defense": 4
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_pelt_bear_02",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Kurmokk",
+     "npcId": 14491,
+     "zone": "Stranglethorn Vale",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 39,
+     "rec": 41,
+     "basis": {
+      "name": "Kurmokk",
+      "level": 42,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -151631,11 +151656,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Anathemus",
+     "npcId": 2754,
+     "zone": "Badlands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 42,
-     "rec": 42
+     "rec": 42,
+     "basis": {
+      "name": "Anathemus",
+      "level": 45,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -152333,6 +152369,148 @@
      "rec": 42,
      "basis": {
       "name": "Gilmorian",
+      "level": 43,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 282005,
+   "name": "Saltwater Shawl",
+   "kind": "Cloth",
+   "slot": "Back",
+   "quality": 2,
+   "req": 40,
+   "obtain": 42,
+   "ilvl": 45,
+   "bind": "equip",
+   "armor": 30,
+   "stats": {
+    "intellect": 7,
+    "spirit": 7
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_cape_05",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Fingat",
+     "npcId": 14446,
+     "zone": "Swamp of Sorrows",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 40,
+     "rec": 42,
+     "basis": {
+      "name": "Fingat",
+      "level": 43,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284843,
+   "name": "Sturdy Bearhide Legguards",
+   "kind": "Leather",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 40,
+   "obtain": 42,
+   "ilvl": 45,
+   "bind": "equip",
+   "armor": 106,
+   "stats": {
+    "stamina": 15
+   },
+   "bonus": {
+    "expertiseRating": 5
+   },
+   "equip": [
+    "Equip: Reduces chance to be Dodged or Parried by 0.5%."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_12",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Old Grizzlegut",
+     "npcId": 5352,
+     "zone": "Feralas",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 40,
+     "rec": 42,
+     "basis": {
+      "name": "Old Grizzlegut",
+      "level": 43,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 285101,
+   "name": "Rot-Fused Greaves",
+   "kind": "Mail",
+   "slot": "Feet",
+   "quality": 2,
+   "req": 40,
+   "obtain": 42,
+   "ilvl": 45,
+   "bind": "equip",
+   "armor": 171,
+   "stats": {
+    "strength": 6,
+    "agility": 5,
+    "stamina": 10
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_boots_01",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "The Rot",
+     "npcId": 14235,
+     "zone": "Dustwallow Marsh",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 40,
+     "rec": 42,
+     "basis": {
+      "name": "The Rot",
       "level": 43,
       "rank": "rare",
       "from": "wowhead",
@@ -155890,11 +156068,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Jin'Zallah the Sandbringer",
+     "npcId": 8200,
+     "zone": "Tanaris",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 43,
-     "rec": 43
+     "rec": 43,
+     "basis": {
+      "name": "Jin'Zallah the Sandbringer",
+      "level": 46,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -156383,6 +156572,53 @@
      },
      "asap": 41,
      "rec": 43
+    }
+   ]
+  },
+  {
+   "id": 281891,
+   "name": "Fishscale Hauberk",
+   "kind": "Mail",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 41,
+   "obtain": 43,
+   "ilvl": 46,
+   "bind": "equip",
+   "armor": 254,
+   "stats": {
+    "agility": 11,
+    "stamina": 13,
+    "spirit": 5
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_chain",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Rippa",
+     "npcId": 14490,
+     "zone": "Stranglethorn Vale",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 41,
+     "rec": 43,
+     "basis": {
+      "name": "Rippa",
+      "level": 44,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -159213,43 +159449,6 @@
      "type": "unrecorded",
      "faction": "both",
      "confidence": "classic-assumed",
-     "asap": 44,
-     "rec": 44
-    }
-   ]
-  },
-  {
-   "id": 282631,
-   "name": "Xorothian Footwraps",
-   "kind": "Cloth",
-   "slot": "Feet",
-   "quality": 2,
-   "req": 44,
-   "obtain": 44,
-   "ilvl": 49,
-   "bind": "equip",
-   "armor": 44,
-   "stats": {
-    "stamina": 5,
-    "intellect": 8
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: Increases movement speed while mounted by 5%. This effect does not stack with similar effects."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_boots_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
      "asap": 44,
      "rec": 44
     }
@@ -163890,181 +164089,6 @@
    ]
   },
   {
-   "id": 282568,
-   "name": "Fireflare Handwraps",
-   "kind": "Cloth",
-   "slot": "Hands",
-   "quality": 2,
-   "req": 45,
-   "obtain": 45,
-   "ilvl": 50,
-   "bind": "equip",
-   "armor": 41,
-   "stats": {
-    "spirit": 11
-   },
-   "bonus": {
-    "fireDamage": 15
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_19",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 45,
-     "rec": 45
-    }
-   ]
-  },
-  {
-   "id": 284272,
-   "name": "Chimaera Hide Legs",
-   "kind": "Leather",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 45,
-   "obtain": 45,
-   "ilvl": 50,
-   "bind": "equip",
-   "armor": 116,
-   "stats": {},
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_06",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 45,
-     "rec": 45
-    }
-   ]
-  },
-  {
-   "id": 284282,
-   "name": "Queen Guard's Royal Seal",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 3,
-   "req": 45,
-   "obtain": 45,
-   "ilvl": 50,
-   "bind": "equip",
-   "stats": {
-    "strength": 11,
-    "agility": 8,
-    "stamina": 6
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_09",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 45,
-     "rec": 45
-    }
-   ]
-  },
-  {
-   "id": 284847,
-   "name": "Hippogryph Down Leggings",
-   "kind": "Cloth",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 45,
-   "obtain": 45,
-   "ilvl": 50,
-   "bind": "equip",
-   "armor": 57,
-   "stats": {
-    "intellect": 16
-   },
-   "bonus": {
-    "healing": 23,
-    "spellDamage": 7
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_13",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 45,
-     "rec": 45
-    }
-   ]
-  },
-  {
-   "id": 285047,
-   "name": "Yeti Hide Stompers",
-   "kind": "Leather",
-   "slot": "Feet",
-   "quality": 2,
-   "req": 45,
-   "obtain": 45,
-   "ilvl": 50,
-   "bind": "equip",
-   "armor": 91,
-   "stats": {
-    "strength": 15,
-    "stamina": 4
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_boots_06",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 45,
-     "rec": 45
-    }
-   ]
-  },
-  {
    "id": 9479,
    "name": "Embrace of the Lycan",
    "kind": "Leather",
@@ -164216,6 +164240,53 @@
      },
      "asap": 43,
      "rec": 45
+    }
+   ]
+  },
+  {
+   "id": 281666,
+   "name": "Robes of the Blind Cultist",
+   "kind": "Cloth",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 41,
+   "obtain": 45,
+   "ilvl": 46,
+   "bind": "equip",
+   "armor": 60,
+   "stats": {
+    "spirit": 11
+   },
+   "bonus": {
+    "spellDamage": 16
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_cloth_17",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Kargra the Blind",
+     "npcId": 256892,
+     "zone": "Riverglades",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 43,
+     "rec": 45,
+     "basis": {
+      "name": "Kargra the Blind",
+      "level": 46,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -166889,149 +166960,6 @@
    ]
   },
   {
-   "id": 284043,
-   "name": "Dissolved Link Legguards",
-   "kind": "Mail",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 46,
-   "obtain": 46,
-   "ilvl": 51,
-   "bind": "equip",
-   "armor": 243,
-   "stats": {
-    "strength": 17,
-    "intellect": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_03",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 46,
-     "rec": 46
-    }
-   ]
-  },
-  {
-   "id": 284199,
-   "name": "Death Howl's Guise",
-   "kind": "Leather",
-   "slot": "Head",
-   "quality": 2,
-   "req": 46,
-   "obtain": 46,
-   "ilvl": 51,
-   "bind": "equip",
-   "armor": 109,
-   "stats": {
-    "agility": 16
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: +37 Attack Power against Beasts."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_helmet_17",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 46,
-     "rec": 46
-    }
-   ]
-  },
-  {
-   "id": 284866,
-   "name": "Windserpent Scaled Cloak",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 46,
-   "obtain": 46,
-   "ilvl": 51,
-   "bind": "equip",
-   "armor": 33,
-   "stats": {
-    "agility": 10
-   },
-   "bonus": {
-    "hitRating": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_cape_17",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 46,
-     "rec": 46
-    }
-   ]
-  },
-  {
-   "id": 286572,
-   "name": "Ogre Casting Cloak",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 46,
-   "obtain": 46,
-   "ilvl": 51,
-   "bind": "equip",
-   "armor": 33,
-   "stats": {
-    "strength": 10
-   },
-   "bonus": {
-    "spellPower": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_cape_12",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 46,
-     "rec": 46
-    }
-   ]
-  },
-  {
    "id": 19119,
    "name": "Owlbeast Hide Gloves",
    "kind": "Leather",
@@ -167086,6 +167014,54 @@
      },
      "asap": 44,
      "rec": 46
+    }
+   ]
+  },
+  {
+   "id": 282631,
+   "name": "Xorothian Footwraps",
+   "kind": "Cloth",
+   "slot": "Feet",
+   "quality": 2,
+   "req": 44,
+   "obtain": 46,
+   "ilvl": 49,
+   "bind": "equip",
+   "armor": 44,
+   "stats": {
+    "stamina": 5,
+    "intellect": 8
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: Increases movement speed while mounted by 5%. This effect does not stack with similar effects."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_boots_05",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Shleipnarr",
+     "npcId": 8280,
+     "zone": "Searing Gorge",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 44,
+     "rec": 46,
+     "basis": {
+      "name": "Shleipnarr",
+      "level": 47,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -171402,148 +171378,6 @@
    ]
   },
   {
-   "id": 282088,
-   "name": "Heart of Smoldar",
-   "kind": "Off-hand",
-   "slot": "Held In Off-hand",
-   "quality": 2,
-   "req": 47,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "equip",
-   "stats": {
-    "stamina": 8
-   },
-   "bonus": {
-    "healing": 16,
-    "spellDamage": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_orb_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
-   "id": 284197,
-   "name": "Hide of Mongress",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 47,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "equip",
-   "armor": 34,
-   "stats": {
-    "stamina": 8
-   },
-   "bonus": {
-    "defense": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_cape_03",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
-   "id": 286570,
-   "name": "Silithid Flesh Bindings",
-   "kind": "Leather",
-   "slot": "Wrist",
-   "quality": 2,
-   "req": 47,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "equip",
-   "armor": 60,
-   "stats": {
-    "strength": 8,
-    "stamina": 8
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_bracer_04",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
-   "id": 286571,
-   "name": "Silithid Hauberk",
-   "kind": "Mail",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 47,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "equip",
-   "armor": 283,
-   "stats": {
-    "agility": 16,
-    "intellect": 12
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_chain_09",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
    "id": 286616,
    "name": "Matriarch's Prowlers",
    "kind": "Leather",
@@ -171974,6 +171808,53 @@
      },
      "asap": 45,
      "rec": 47
+    }
+   ]
+  },
+  {
+   "id": 286572,
+   "name": "Ogre Casting Cloak",
+   "kind": "Cloth",
+   "slot": "Back",
+   "quality": 2,
+   "req": 46,
+   "obtain": 47,
+   "ilvl": 51,
+   "bind": "equip",
+   "armor": 33,
+   "stats": {
+    "strength": 10
+   },
+   "bonus": {
+    "spellPower": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_cape_12",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Cyclok the Mad",
+     "npcId": 8202,
+     "zone": "Tanaris",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 46,
+     "rec": 47,
+     "basis": {
+      "name": "Cyclok the Mad",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -172514,6 +172395,53 @@
    ]
   },
   {
+   "id": 282568,
+   "name": "Fireflare Handwraps",
+   "kind": "Cloth",
+   "slot": "Hands",
+   "quality": 2,
+   "req": 45,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "equip",
+   "armor": 41,
+   "stats": {
+    "spirit": 11
+   },
+   "bonus": {
+    "fireDamage": 15
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_19",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Rekk'tilac",
+     "npcId": 8277,
+     "zone": "Searing Gorge",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 45,
+     "rec": 47,
+     "basis": {
+      "name": "Rekk'tilac",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 284061,
    "name": "Berserker's Wraps",
    "kind": "Leather",
@@ -172552,6 +172480,189 @@
      "rec": 47,
      "basis": {
       "name": "Retherokk the Berserker",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284272,
+   "name": "Chimaera Hide Legs",
+   "kind": "Leather",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 45,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "equip",
+   "armor": 116,
+   "stats": {},
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_06",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "The Evalcharr",
+     "npcId": 8660,
+     "zone": "Azshara",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 45,
+     "rec": 47,
+     "basis": {
+      "name": "The Evalcharr",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284282,
+   "name": "Queen Guard's Royal Seal",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 3,
+   "req": 45,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "equip",
+   "stats": {
+    "strength": 11,
+    "agility": 8,
+    "stamina": 6
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_09",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Varo'then's Ghost",
+     "npcId": 6118,
+     "zone": "Azshara",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 45,
+     "rec": 47,
+     "basis": {
+      "name": "Varo'then's Ghost",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284847,
+   "name": "Hippogryph Down Leggings",
+   "kind": "Cloth",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 45,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "equip",
+   "armor": 57,
+   "stats": {
+    "intellect": 16
+   },
+   "bonus": {
+    "healing": 23,
+    "spellDamage": 7
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_13",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Antilus the Soarer",
+     "npcId": 5347,
+     "zone": "Feralas",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 45,
+     "rec": 47,
+     "basis": {
+      "name": "Antilus the Soarer",
+      "level": 48,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 285047,
+   "name": "Yeti Hide Stompers",
+   "kind": "Leather",
+   "slot": "Feet",
+   "quality": 2,
+   "req": 45,
+   "obtain": 47,
+   "ilvl": 50,
+   "bind": "equip",
+   "armor": 91,
+   "stats": {
+    "strength": 15,
+    "stamina": 4
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_boots_06",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Bloodroar the Stalker",
+     "npcId": 5346,
+     "zone": "Feralas",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 45,
+     "rec": 47,
+     "basis": {
+      "name": "Bloodroar the Stalker",
       "level": 48,
       "rank": "rare",
       "from": "wowhead",
@@ -176915,41 +177026,6 @@
    ]
   },
   {
-   "id": 282009,
-   "name": "Ravaged Leather Leggings",
-   "kind": "Leather",
-   "slot": "Legs",
-   "quality": 2,
-   "req": 48,
-   "obtain": 48,
-   "ilvl": 53,
-   "bind": "equip",
-   "armor": 122,
-   "stats": {
-    "agility": 17,
-    "stamina": 12
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_pants_07",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 48,
-     "rec": 48
-    }
-   ]
-  },
-  {
    "id": 282633,
    "name": "Mastrogonde's Sinister Gown",
    "kind": "Cloth",
@@ -176979,82 +177055,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Highlord Mastrogonde",
+     "npcId": 8282,
+     "zone": "Searing Gorge",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 48,
-     "rec": 48
-    }
-   ]
-  },
-  {
-   "id": 284041,
-   "name": "Ironback Signet",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 2,
-   "req": 48,
-   "obtain": 48,
-   "ilvl": 53,
-   "bind": "equip",
-   "stats": {
-    "stamina": 10
-   },
-   "bonus": {
-    "defense": 4
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_17",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 48,
-     "rec": 48
-    }
-   ]
-  },
-  {
-   "id": 284218,
-   "name": "Slime-Coated Gloves",
-   "kind": "Cloth",
-   "slot": "Hands",
-   "quality": 2,
-   "req": 48,
-   "obtain": 48,
-   "ilvl": 53,
-   "bind": "equip",
-   "armor": 43,
-   "stats": {
-    "intellect": 13
-   },
-   "bonus": {
-    "spellPower": 6
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_17",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 48,
-     "rec": 48
+     "rec": 48,
+     "basis": {
+      "name": "Highlord Mastrogonde",
+      "level": 51,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -177870,6 +177886,146 @@
      },
      "asap": 46,
      "rec": 48
+    }
+   ]
+  },
+  {
+   "id": 284043,
+   "name": "Dissolved Link Legguards",
+   "kind": "Mail",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 46,
+   "obtain": 48,
+   "ilvl": 51,
+   "bind": "equip",
+   "armor": 243,
+   "stats": {
+    "strength": 17,
+    "intellect": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_03",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "The Reak",
+     "npcId": 8212,
+     "zone": "The Hinterlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 46,
+     "rec": 48,
+     "basis": {
+      "name": "The Reak",
+      "level": 49,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284199,
+   "name": "Death Howl's Guise",
+   "kind": "Leather",
+   "slot": "Head",
+   "quality": 2,
+   "req": 46,
+   "obtain": 48,
+   "ilvl": 51,
+   "bind": "equip",
+   "armor": 109,
+   "stats": {
+    "agility": 16
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: +37 Attack Power against Beasts."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_helmet_17",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Death Howl",
+     "npcId": 14339,
+     "zone": "Felwood",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 46,
+     "rec": 48,
+     "basis": {
+      "name": "Death Howl",
+      "level": 49,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284866,
+   "name": "Windserpent Scaled Cloak",
+   "kind": "Cloth",
+   "slot": "Back",
+   "quality": 2,
+   "req": 46,
+   "obtain": 48,
+   "ilvl": 51,
+   "bind": "equip",
+   "armor": 33,
+   "stats": {
+    "agility": 10
+   },
+   "bonus": {
+    "hitRating": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_cape_17",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Arash-ethis",
+     "npcId": 5349,
+     "zone": "Feralas",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 46,
+     "rec": 48,
+     "basis": {
+      "name": "Arash-ethis",
+      "level": 49,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -181113,41 +181269,6 @@
    ]
   },
   {
-   "id": 284067,
-   "name": "Rusted Family Memento",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 49,
-   "obtain": 49,
-   "ilvl": 54,
-   "bind": "equip",
-   "stats": {
-    "spirit": 10
-   },
-   "bonus": {
-    "critRating": 7
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_necklace_03",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 49,
-     "rec": 49
-    }
-   ]
-  },
-  {
    "id": 284285,
    "name": "Feardred's Gauntlets",
    "kind": "Mail",
@@ -181170,42 +181291,6 @@
    "era": "new",
    "numbers": "client",
    "icon": "inv_gauntlets_29",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 49,
-     "rec": 49
-    }
-   ]
-  },
-  {
-   "id": 286619,
-   "name": "Big Basher's Belt",
-   "kind": "Leather",
-   "slot": "Waist",
-   "quality": 2,
-   "req": 49,
-   "obtain": 49,
-   "ilvl": 54,
-   "bind": "equip",
-   "armor": 80,
-   "stats": {
-    "strength": 9
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: Increased Fist Weapons +1."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_belt_26",
    "raceMask": -1,
    "phase": 1,
    "set": null,
@@ -181717,6 +181802,53 @@
    ]
   },
   {
+   "id": 282088,
+   "name": "Heart of Smoldar",
+   "kind": "Off-hand",
+   "slot": "Held In Off-hand",
+   "quality": 2,
+   "req": 47,
+   "obtain": 49,
+   "ilvl": 52,
+   "bind": "equip",
+   "stats": {
+    "stamina": 8
+   },
+   "bonus": {
+    "healing": 16,
+    "spellDamage": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_orb_05",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Smoldar",
+     "npcId": 8278,
+     "zone": "Searing Gorge",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 47,
+     "rec": 49,
+     "basis": {
+      "name": "Smoldar",
+      "level": 50,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 282094,
    "name": "Blackheart's Vest",
    "kind": "Leather",
@@ -181754,6 +181886,145 @@
      "rec": 49,
      "basis": {
       "name": "Slave Master Blackheart",
+      "level": 50,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284197,
+   "name": "Hide of Mongress",
+   "kind": "Cloth",
+   "slot": "Back",
+   "quality": 2,
+   "req": 47,
+   "obtain": 49,
+   "ilvl": 52,
+   "bind": "equip",
+   "armor": 34,
+   "stats": {
+    "stamina": 8
+   },
+   "bonus": {
+    "defense": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_misc_cape_03",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Mongress",
+     "npcId": 14344,
+     "zone": "Felwood",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 47,
+     "rec": 49,
+     "basis": {
+      "name": "Mongress",
+      "level": 50,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 286570,
+   "name": "Silithid Flesh Bindings",
+   "kind": "Leather",
+   "slot": "Wrist",
+   "quality": 2,
+   "req": 47,
+   "obtain": 49,
+   "ilvl": 52,
+   "bind": "equip",
+   "armor": 60,
+   "stats": {
+    "strength": 8,
+    "stamina": 8
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_bracer_04",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Haarka the Ravenous",
+     "npcId": 8205,
+     "zone": "Tanaris",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 47,
+     "rec": 49,
+     "basis": {
+      "name": "Haarka the Ravenous",
+      "level": 50,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 286571,
+   "name": "Silithid Hauberk",
+   "kind": "Mail",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 47,
+   "obtain": 49,
+   "ilvl": 52,
+   "bind": "equip",
+   "armor": 283,
+   "stats": {
+    "agility": 16,
+    "intellect": 12
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_chain_09",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Soriid the Devourer",
+     "npcId": 8204,
+     "zone": "Tanaris",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 47,
+     "rec": 49,
+     "basis": {
+      "name": "Soriid the Devourer",
       "level": 50,
       "rank": "rare",
       "from": "wowhead",
@@ -187502,43 +187773,6 @@
    ]
   },
   {
-   "id": 282049,
-   "name": "Deathmaw's Guise",
-   "kind": "Leather",
-   "slot": "Head",
-   "quality": 2,
-   "req": 50,
-   "obtain": 50,
-   "ilvl": 55,
-   "bind": "equip",
-   "armor": 117,
-   "stats": {
-    "agility": 16,
-    "stamina": 6
-   },
-   "bonus": {
-    "critRating": 14
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_helmet_17",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 50,
-     "rec": 50
-    }
-   ]
-  },
-  {
    "id": 11634,
    "name": "Silkweb Gloves",
    "kind": "Cloth",
@@ -187915,6 +188149,145 @@
      },
      "asap": 48,
      "rec": 50
+    }
+   ]
+  },
+  {
+   "id": 282009,
+   "name": "Ravaged Leather Leggings",
+   "kind": "Leather",
+   "slot": "Legs",
+   "quality": 2,
+   "req": 48,
+   "obtain": 50,
+   "ilvl": 53,
+   "bind": "equip",
+   "armor": 122,
+   "stats": {
+    "agility": 17,
+    "stamina": 12
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_pants_07",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Ravage",
+     "npcId": 8300,
+     "zone": "Blasted Lands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 48,
+     "rec": 50,
+     "basis": {
+      "name": "Ravage",
+      "level": 51,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284041,
+   "name": "Ironback Signet",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 2,
+   "req": 48,
+   "obtain": 50,
+   "ilvl": 53,
+   "bind": "equip",
+   "stats": {
+    "stamina": 10
+   },
+   "bonus": {
+    "defense": 4
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_17",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Ironback",
+     "npcId": 8213,
+     "zone": "The Hinterlands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 48,
+     "rec": 50,
+     "basis": {
+      "name": "Ironback",
+      "level": 51,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284218,
+   "name": "Slime-Coated Gloves",
+   "kind": "Cloth",
+   "slot": "Hands",
+   "quality": 2,
+   "req": 48,
+   "obtain": 50,
+   "ilvl": 53,
+   "bind": "equip",
+   "armor": 43,
+   "stats": {
+    "intellect": 13
+   },
+   "bonus": {
+    "spellPower": 6
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_17",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "The Ongar",
+     "npcId": 14345,
+     "zone": "Felwood",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 48,
+     "rec": 50,
+     "basis": {
+      "name": "The Ongar",
+      "level": 51,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -190832,113 +191205,6 @@
    ]
   },
   {
-   "id": 282019,
-   "name": "Braided Seer Stones",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 51,
-   "obtain": 51,
-   "ilvl": 56,
-   "bind": "equip",
-   "stats": {
-    "spirit": 10
-   },
-   "bonus": {
-    "spellDamage": 10
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_necklace_19",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 51,
-     "rec": 51
-    }
-   ]
-  },
-  {
-   "id": 282074,
-   "name": "Ogre Sorcerer Belt",
-   "kind": "Cloth",
-   "slot": "Waist",
-   "quality": 2,
-   "req": 51,
-   "obtain": 51,
-   "ilvl": 56,
-   "bind": "equip",
-   "armor": 41,
-   "stats": {
-    "strength": 5,
-    "intellect": 13
-   },
-   "bonus": {
-    "spellPower": 9
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_belt_10",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 51,
-     "rec": 51
-    }
-   ]
-  },
-  {
-   "id": 284228,
-   "name": "Vial of Vile Liquid",
-   "kind": "Off-hand",
-   "slot": "Held In Off-hand",
-   "quality": 2,
-   "req": 51,
-   "obtain": 51,
-   "ilvl": 56,
-   "bind": "equip",
-   "stats": {
-    "intellect": 13
-   },
-   "bonus": {
-    "critRating": 7
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "trade_archaeology_crackedcrystalvial",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 51,
-     "rec": 51
-    }
-   ]
-  },
-  {
    "id": 10806,
    "name": "Vestments of the Atal'ai Prophet",
    "kind": "Cloth",
@@ -192273,6 +192539,52 @@
      },
      "asap": 50,
      "rec": 51
+    }
+   ]
+  },
+  {
+   "id": 284067,
+   "name": "Rusted Family Memento",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 49,
+   "obtain": 51,
+   "ilvl": 54,
+   "bind": "equip",
+   "stats": {
+    "spirit": 10
+   },
+   "bonus": {
+    "critRating": 7
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_necklace_03",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Foulmane",
+     "npcId": 1847,
+     "zone": "Western Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 49,
+     "rec": 51,
+     "basis": {
+      "name": "Foulmane",
+      "level": 52,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -196117,7 +196429,11 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Gortek the Apprentice",
+     "npcId": 269111,
+     "zone": "Blackmaw Hold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 52,
@@ -196194,7 +196510,11 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "boss",
+     "npc": "Mopes",
+     "npcId": 247412,
+     "zone": "Blackmaw Hold",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 52,
@@ -196239,113 +196559,6 @@
      "confidence": "community-untested",
      "ref": "https://www.wowhead.com/forever/item=280084",
      "note": "Drop registrado en Wowhead Forever (Dropped by: Sabella No-Eyes, 69 de 148). Ítem nuevo de Forever: sin segunda fuente todavía (la tabla de botín de wowtbc.gg de Blackmaw Hold está incompleta).",
-     "asap": 52,
-     "rec": 52
-    }
-   ]
-  },
-  {
-   "id": 281598,
-   "name": "Rusthowl's Worn Collar",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 52,
-   "obtain": 52,
-   "ilvl": 57,
-   "bind": "equip",
-   "stats": {
-    "stamina": 12
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: Increases movement speed by 4% in Mount Hyjal."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_belt_12",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 52,
-     "rec": 52
-    }
-   ]
-  },
-  {
-   "id": 282080,
-   "name": "Flame Seared Signet",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 2,
-   "req": 52,
-   "obtain": 52,
-   "ilvl": 57,
-   "bind": "equip",
-   "stats": {
-    "stamina": 8
-   },
-   "bonus": {
-    "spellPower": 6
-   },
-   "equip": [
-    "Equip: When struck in combat, inflicts 2 Fire damage to the attacker."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_04",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 52,
-     "rec": 52
-    }
-   ]
-  },
-  {
-   "id": 284105,
-   "name": "Wildhammer Soldier's Spaulders",
-   "kind": "Leather",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 52,
-   "obtain": 52,
-   "ilvl": 57,
-   "bind": "equip",
-   "armor": 111,
-   "stats": {
-    "strength": 13,
-    "agility": 11
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_08",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
      "asap": 52,
      "rec": 52
     }
@@ -197586,6 +197799,101 @@
      },
      "asap": 48,
      "rec": 52
+    }
+   ]
+  },
+  {
+   "id": 282049,
+   "name": "Deathmaw's Guise",
+   "kind": "Leather",
+   "slot": "Head",
+   "quality": 2,
+   "req": 50,
+   "obtain": 52,
+   "ilvl": 55,
+   "bind": "equip",
+   "armor": 117,
+   "stats": {
+    "agility": 16,
+    "stamina": 6
+   },
+   "bonus": {
+    "critRating": 14
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_helmet_17",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Deathmaw",
+     "npcId": 10077,
+     "zone": "Burning Steppes",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 50,
+     "rec": 52,
+     "basis": {
+      "name": "Deathmaw",
+      "level": 53,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 286619,
+   "name": "Big Basher's Belt",
+   "kind": "Leather",
+   "slot": "Waist",
+   "quality": 2,
+   "req": 49,
+   "obtain": 52,
+   "ilvl": 54,
+   "bind": "equip",
+   "armor": 80,
+   "stats": {
+    "strength": 9
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: Increased Fist Weapons +1."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_belt_26",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Uhk'loc",
+     "npcId": 6585,
+     "zone": "Ungoro Crater",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 50,
+     "rec": 52,
+     "basis": {
+      "name": "Uhk'loc",
+      "level": 53,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -201525,41 +201833,6 @@
    ]
   },
   {
-   "id": 282026,
-   "name": "Unyielding Battle Signet",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 2,
-   "req": 53,
-   "obtain": 53,
-   "ilvl": 58,
-   "bind": "equip",
-   "stats": {
-    "strength": 3,
-    "stamina": 12,
-    "spirit": 3
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_16",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 53,
-     "rec": 53
-    }
-   ]
-  },
-  {
    "id": 282558,
    "name": "Firebird's Cowl",
    "kind": "Cloth",
@@ -201588,83 +201861,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Zaricotl",
+     "npcId": 2931,
+     "zone": "Badlands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 53,
-     "rec": 53
-    }
-   ]
-  },
-  {
-   "id": 284065,
-   "name": "Crown of Maldazzar",
-   "kind": "Cloth",
-   "slot": "Head",
-   "quality": 2,
-   "req": 53,
-   "obtain": 53,
-   "ilvl": 58,
-   "bind": "equip",
-   "armor": 61,
-   "stats": {
-    "stamina": 17
-   },
-   "bonus": {
-    "otherDamage": 24
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_helmet_12",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 53,
-     "rec": 53
-    }
-   ]
-  },
-  {
-   "id": 284104,
-   "name": "Cultist's Cuffs",
-   "kind": "Cloth",
-   "slot": "Wrist",
-   "quality": 2,
-   "req": 53,
-   "obtain": 53,
-   "ilvl": 58,
-   "bind": "equip",
-   "armor": 33,
-   "stats": {
-    "spirit": 8
-   },
-   "bonus": {
-    "spellPower": 12
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_bracer_07",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 53,
-     "rec": 53
+     "rec": 53,
+     "basis": {
+      "name": "Zaricotl",
+      "level": 56,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -201697,11 +201909,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Dessecus",
+     "npcId": 7104,
+     "zone": "Felwood",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 53,
-     "rec": 53
+     "rec": 53,
+     "basis": {
+      "name": "Dessecus",
+      "level": 56,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -202276,6 +202499,146 @@
      },
      "asap": 51,
      "rec": 53
+    }
+   ]
+  },
+  {
+   "id": 282019,
+   "name": "Braided Seer Stones",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 51,
+   "obtain": 53,
+   "ilvl": 56,
+   "bind": "equip",
+   "stats": {
+    "spirit": 10
+   },
+   "bonus": {
+    "spellDamage": 10
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_necklace_19",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Akubar the Seer",
+     "npcId": 8298,
+     "zone": "Blasted Lands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 51,
+     "rec": 53,
+     "basis": {
+      "name": "Akubar the Seer",
+      "level": 54,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 282074,
+   "name": "Ogre Sorcerer Belt",
+   "kind": "Cloth",
+   "slot": "Waist",
+   "quality": 2,
+   "req": 51,
+   "obtain": 53,
+   "ilvl": 56,
+   "bind": "equip",
+   "armor": 41,
+   "stats": {
+    "strength": 5,
+    "intellect": 13
+   },
+   "bonus": {
+    "spellPower": 9
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_belt_10",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Gorgon'och",
+     "npcId": 9604,
+     "zone": "Burning Steppes",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 51,
+     "rec": 53,
+     "basis": {
+      "name": "Gorgon'och",
+      "level": 54,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284228,
+   "name": "Vial of Vile Liquid",
+   "kind": "Off-hand",
+   "slot": "Held In Off-hand",
+   "quality": 2,
+   "req": 51,
+   "obtain": 53,
+   "ilvl": 56,
+   "bind": "equip",
+   "stats": {
+    "intellect": 13
+   },
+   "bonus": {
+    "critRating": 7
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "trade_archaeology_crackedcrystalvial",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Alshirr Banebreath",
+     "npcId": 14340,
+     "zone": "Felwood",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 51,
+     "rec": 53,
+     "basis": {
+      "name": "Alshirr Banebreath",
+      "level": 54,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -206193,112 +206556,6 @@
    ]
   },
   {
-   "id": 282048,
-   "name": "Ragged Dark Iron Cuffs",
-   "kind": "Leather",
-   "slot": "Wrist",
-   "quality": 2,
-   "req": 54,
-   "obtain": 54,
-   "ilvl": 59,
-   "bind": "equip",
-   "armor": 67,
-   "stats": {
-    "agility": 9,
-    "stamina": 7
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_bracer_04",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 54,
-     "rec": 54
-    }
-   ]
-  },
-  {
-   "id": 284161,
-   "name": "Treads of Rotting Flesh",
-   "kind": "Cloth",
-   "slot": "Feet",
-   "quality": 2,
-   "req": 54,
-   "obtain": 54,
-   "ilvl": 59,
-   "bind": "equip",
-   "armor": 52,
-   "stats": {
-    "stamina": 7,
-    "intellect": 14
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_boots_07",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 54,
-     "rec": 54
-    }
-   ]
-  },
-  {
-   "id": 284266,
-   "name": "Wintersaber Hide Lined Gloves",
-   "kind": "Cloth",
-   "slot": "Hands",
-   "quality": 2,
-   "req": 54,
-   "obtain": 54,
-   "ilvl": 59,
-   "bind": "equip",
-   "armor": 48,
-   "stats": {
-    "stamina": 7
-   },
-   "bonus": {},
-   "equip": [
-    "Equip: Increases movement speed while mounted by 6% in Winterspring."
-   ],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_27",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 54,
-     "rec": 54
-    }
-   ]
-  },
-  {
    "id": 285066,
    "name": "Ooze Rummagers",
    "kind": "Cloth",
@@ -206327,11 +206584,23 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Rex Ashil",
+     "npcId": 14475,
+     "zone": "Silithus",
+     "rank": "rare",
+     "raid": true,
      "faction": "both",
      "confidence": "community-untested",
      "asap": 54,
-     "rec": 54
+     "rec": 54,
+     "basis": {
+      "name": "Rex Ashil",
+      "level": 57,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -206399,11 +206668,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Gruff",
+     "npcId": 6583,
+     "zone": "Ungoro Crater",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 54,
-     "rec": 54
+     "rec": 54,
+     "basis": {
+      "name": "Gruff",
+      "level": 57,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -206434,11 +206714,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "High Priestess Hai'watna",
+     "npcId": 11383,
+     "zone": "Stranglethorn Vale",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 54,
-     "rec": 54
+     "rec": 54,
+     "basis": {
+      "name": "High Priestess Hai'watna",
+      "level": 57,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -208436,6 +208727,100 @@
      },
      "asap": 47,
      "rec": 54
+    }
+   ]
+  },
+  {
+   "id": 282080,
+   "name": "Flame Seared Signet",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 2,
+   "req": 52,
+   "obtain": 54,
+   "ilvl": 57,
+   "bind": "equip",
+   "stats": {
+    "stamina": 8
+   },
+   "bonus": {
+    "spellPower": 6
+   },
+   "equip": [
+    "Equip: When struck in combat, inflicts 2 Fire damage to the attacker."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_04",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Terrorspark",
+     "npcId": 10078,
+     "zone": "Burning Steppes",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 52,
+     "rec": 54,
+     "basis": {
+      "name": "Terrorspark",
+      "level": 55,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284105,
+   "name": "Wildhammer Soldier's Spaulders",
+   "kind": "Leather",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 52,
+   "obtain": 54,
+   "ilvl": 57,
+   "bind": "equip",
+   "armor": 111,
+   "stats": {
+    "strength": 13,
+    "agility": 11
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_08",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Duggan Wildhammer",
+     "npcId": 10817,
+     "zone": "Eastern Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 52,
+     "rec": 54,
+     "basis": {
+      "name": "Duggan Wildhammer",
+      "level": 55,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -216593,37 +216978,6 @@
    ]
   },
   {
-   "id": 277558,
-   "name": "Mushgog's Crown of Thorns",
-   "kind": "Trinket",
-   "slot": "Trinket",
-   "quality": 2,
-   "req": 55,
-   "obtain": 55,
-   "ilvl": 60,
-   "bind": "pickup",
-   "stats": {},
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "spell_nature_thorns",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 55,
-     "rec": 55
-    }
-   ]
-  },
-  {
    "id": 277559,
    "name": "Shen'dralar Relic",
    "kind": "Trinket",
@@ -216882,84 +217236,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Putridius",
+     "npcId": 1850,
+     "zone": "Western Plaguelands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 55,
-     "rec": 55
-    }
-   ]
-  },
-  {
-   "id": 284158,
-   "name": "Mossflayer Warlord's Girdle",
-   "kind": "Mail",
-   "slot": "Waist",
-   "quality": 2,
-   "req": 55,
-   "obtain": 55,
-   "ilvl": 60,
-   "bind": "equip",
-   "armor": 181,
-   "stats": {
-    "strength": 14,
-    "agility": 9
-   },
-   "bonus": {
-    "spellPower": 6
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_belt_11",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 55,
-     "rec": 55
-    }
-   ]
-  },
-  {
-   "id": 286597,
-   "name": "Calm Air Band",
-   "kind": "Ring",
-   "slot": "Finger",
-   "quality": 2,
-   "req": 55,
-   "obtain": 55,
-   "ilvl": 60,
-   "bind": "equip",
-   "stats": {
-    "spirit": 11
-   },
-   "bonus": {
-    "healing": 19,
-    "spellDamage": 6
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_ring_28",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 55,
-     "rec": 55
+     "rec": 55,
+     "basis": {
+      "name": "Putridius",
+      "level": 58,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -218422,6 +218714,146 @@
    ]
   },
   {
+   "id": 282026,
+   "name": "Unyielding Battle Signet",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 2,
+   "req": 53,
+   "obtain": 55,
+   "ilvl": 58,
+   "bind": "equip",
+   "stats": {
+    "strength": 3,
+    "stamina": 12,
+    "spirit": 3
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_16",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Magronos the Unyielding",
+     "npcId": 8297,
+     "zone": "Blasted Lands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 53,
+     "rec": 55,
+     "basis": {
+      "name": "Magronos the Unyielding",
+      "level": 56,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284065,
+   "name": "Crown of Maldazzar",
+   "kind": "Cloth",
+   "slot": "Head",
+   "quality": 2,
+   "req": 53,
+   "obtain": 55,
+   "ilvl": 58,
+   "bind": "equip",
+   "armor": 61,
+   "stats": {
+    "stamina": 17
+   },
+   "bonus": {
+    "otherDamage": 24
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_helmet_12",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Lord Maldazzar",
+     "npcId": 1848,
+     "zone": "Western Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 53,
+     "rec": 55,
+     "basis": {
+      "name": "Lord Maldazzar",
+      "level": 56,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284104,
+   "name": "Cultist's Cuffs",
+   "kind": "Cloth",
+   "slot": "Wrist",
+   "quality": 2,
+   "req": 53,
+   "obtain": 55,
+   "ilvl": 58,
+   "bind": "equip",
+   "armor": 33,
+   "stats": {
+    "spirit": 8
+   },
+   "bonus": {
+    "spellPower": 12
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_bracer_07",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Deathspeaker Selendre",
+     "npcId": 10827,
+     "zone": "Eastern Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 53,
+     "rec": 55,
+     "basis": {
+      "name": "Deathspeaker Selendre",
+      "level": 56,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
    "id": 274035,
    "name": "Staghide Drape",
    "kind": "Cloth",
@@ -218469,6 +218901,53 @@
      },
      "asap": 54,
      "rec": 55
+    }
+   ]
+  },
+  {
+   "id": 281598,
+   "name": "Rusthowl's Worn Collar",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 52,
+   "obtain": 55,
+   "ilvl": 57,
+   "bind": "equip",
+   "stats": {
+    "stamina": 12
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: Increases movement speed by 4% in Mount Hyjal."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_belt_12",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Old Rusthowl",
+     "npcId": 263935,
+     "zone": "Mount Hyjal",
+     "rank": "rare",
+     "raid": true,
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 53,
+     "rec": 55,
+     "basis": {
+      "name": "Old Rusthowl",
+      "level": 58,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -223295,78 +223774,6 @@
    ]
   },
   {
-   "id": 284162,
-   "name": "Mossflayer Witchdoctor's Robe",
-   "kind": "Cloth",
-   "slot": "Chest",
-   "quality": 2,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "equip",
-   "armor": 79,
-   "stats": {
-    "intellect": 8
-   },
-   "bonus": {
-    "mp5": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_chest_cloth_01",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 56,
-     "rec": 56
-    }
-   ]
-  },
-  {
-   "id": 284268,
-   "name": "Furbolg Shaman's Girdle",
-   "kind": "Leather",
-   "slot": "Waist",
-   "quality": 2,
-   "req": 56,
-   "obtain": 56,
-   "ilvl": 61,
-   "bind": "equip",
-   "armor": 88,
-   "stats": {
-    "strength": 14
-   },
-   "bonus": {
-    "mp5": 5
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_belt_22",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "unknown",
-     "faction": "both",
-     "confidence": "community-untested",
-     "asap": 56,
-     "rec": 56
-    }
-   ]
-  },
-  {
    "id": 287040,
    "name": "Dinosaur Hide Belt",
    "kind": "Leather",
@@ -226589,6 +226996,145 @@
      },
      "asap": 56,
      "rec": 56
+    }
+   ]
+  },
+  {
+   "id": 282048,
+   "name": "Ragged Dark Iron Cuffs",
+   "kind": "Leather",
+   "slot": "Wrist",
+   "quality": 2,
+   "req": 54,
+   "obtain": 56,
+   "ilvl": 59,
+   "bind": "equip",
+   "armor": 67,
+   "stats": {
+    "agility": 9,
+    "stamina": 7
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_bracer_04",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Thauris Balgarr",
+     "npcId": 8978,
+     "zone": "Burning Steppes",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 54,
+     "rec": 56,
+     "basis": {
+      "name": "Thauris Balgarr",
+      "level": 57,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284161,
+   "name": "Treads of Rotting Flesh",
+   "kind": "Cloth",
+   "slot": "Feet",
+   "quality": 2,
+   "req": 54,
+   "obtain": 56,
+   "ilvl": 59,
+   "bind": "equip",
+   "armor": 52,
+   "stats": {
+    "stamina": 7,
+    "intellect": 14
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_boots_07",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Hed'mush the Rotting",
+     "npcId": 10821,
+     "zone": "Eastern Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 54,
+     "rec": 56,
+     "basis": {
+      "name": "Hed'mush the Rotting",
+      "level": 57,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284266,
+   "name": "Wintersaber Hide Lined Gloves",
+   "kind": "Cloth",
+   "slot": "Hands",
+   "quality": 2,
+   "req": 54,
+   "obtain": 56,
+   "ilvl": 59,
+   "bind": "equip",
+   "armor": 48,
+   "stats": {
+    "stamina": 7
+   },
+   "bonus": {},
+   "equip": [
+    "Equip: Increases movement speed while mounted by 6% in Winterspring."
+   ],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_27",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Rak'shiri",
+     "npcId": 10200,
+     "zone": "Winterspring",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 54,
+     "rec": 56,
+     "basis": {
+      "name": "Rak'shiri",
+      "level": 57,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -232079,11 +232625,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Kashoch the Reaver",
+     "npcId": 10198,
+     "zone": "Winterspring",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 57,
-     "rec": 57
+     "rec": 57,
+     "basis": {
+      "name": "Kashoch the Reaver",
+      "level": 60,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -237206,7 +237763,7 @@
    "numbers": "client",
    "icon": "inv_belt_18",
    "raceMask": -1,
-   "phase": 1,
+   "phase": 2,
    "set": null,
    "sources": [
     {
@@ -237281,6 +237838,144 @@
       "rank": "elite",
       "from": "wowhead",
       "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 277558,
+   "name": "Mushgog's Crown of Thorns",
+   "kind": "Trinket",
+   "slot": "Trinket",
+   "quality": 2,
+   "req": 55,
+   "obtain": 57,
+   "ilvl": 60,
+   "bind": "pickup",
+   "stats": {},
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "spell_nature_thorns",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Mushgog",
+     "npcId": 11447,
+     "zone": null,
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 55,
+     "rec": 57,
+     "basis": {
+      "name": "Mushgog",
+      "level": 60,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
+    }
+   ]
+  },
+  {
+   "id": 284158,
+   "name": "Mossflayer Warlord's Girdle",
+   "kind": "Mail",
+   "slot": "Waist",
+   "quality": 2,
+   "req": 55,
+   "obtain": 57,
+   "ilvl": 60,
+   "bind": "equip",
+   "armor": 181,
+   "stats": {
+    "strength": 14,
+    "agility": 9
+   },
+   "bonus": {
+    "spellPower": 6
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_belt_11",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Warlord Thresh'jin",
+     "npcId": 10822,
+     "zone": "Eastern Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 55,
+     "rec": 57,
+     "basis": {
+      "name": "Warlord Thresh'jin",
+      "level": 58,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 286597,
+   "name": "Calm Air Band",
+   "kind": "Ring",
+   "slot": "Finger",
+   "quality": 2,
+   "req": 55,
+   "obtain": 57,
+   "ilvl": 60,
+   "bind": "equip",
+   "stats": {
+    "spirit": 11
+   },
+   "bonus": {
+    "healing": 19,
+    "spellDamage": 6
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_ring_28",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Huricanian",
+     "npcId": 14478,
+     "zone": "Silithus",
+     "rank": "rare",
+     "raid": true,
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 55,
+     "rec": 57,
+     "basis": {
+      "name": "Huricanian",
+      "level": 58,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
      }
     }
    ]
@@ -244102,11 +244797,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Scarlet Interrogator",
+     "npcId": 1838,
+     "zone": "Western Plaguelands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 58,
-     "rec": 58
+     "rec": 58,
+     "basis": {
+      "name": "Scarlet Interrogator",
+      "level": 61,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -244635,11 +245341,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Lady Hederine",
+     "npcId": 10201,
+     "zone": "Winterspring",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 58,
-     "rec": 58
+     "rec": 58,
+     "basis": {
+      "name": "Lady Hederine",
+      "level": 61,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
@@ -247295,6 +248012,100 @@
      },
      "asap": 56,
      "rec": 58
+    }
+   ]
+  },
+  {
+   "id": 284162,
+   "name": "Mossflayer Witchdoctor's Robe",
+   "kind": "Cloth",
+   "slot": "Chest",
+   "quality": 2,
+   "req": 56,
+   "obtain": 58,
+   "ilvl": 61,
+   "bind": "equip",
+   "armor": 79,
+   "stats": {
+    "intellect": 8
+   },
+   "bonus": {
+    "mp5": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_chest_cloth_01",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Zul'Brin Warpbranch",
+     "npcId": 10823,
+     "zone": "Eastern Plaguelands",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 56,
+     "rec": 58,
+     "basis": {
+      "name": "Zul'Brin Warpbranch",
+      "level": 59,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
+    }
+   ]
+  },
+  {
+   "id": 284268,
+   "name": "Furbolg Shaman's Girdle",
+   "kind": "Leather",
+   "slot": "Waist",
+   "quality": 2,
+   "req": 56,
+   "obtain": 58,
+   "ilvl": 61,
+   "bind": "equip",
+   "armor": 88,
+   "stats": {
+    "strength": 14
+   },
+   "bonus": {
+    "mp5": 5
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_belt_22",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "drop",
+     "npc": "Grizzle Snowpaw",
+     "npcId": 10199,
+     "zone": "Winterspring",
+     "rank": "rare",
+     "faction": "both",
+     "confidence": "community-untested",
+     "asap": 56,
+     "rec": 58,
+     "basis": {
+      "name": "Grizzle Snowpaw",
+      "level": 59,
+      "rank": "rare",
+      "from": "wowhead",
+      "group": false
+     }
     }
    ]
   },
@@ -295224,11 +296035,22 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "drop",
+     "npc": "Scarlet High Clerist",
+     "npcId": 1839,
+     "zone": "Western Plaguelands",
+     "rank": "rare",
      "faction": "both",
      "confidence": "community-untested",
      "asap": 60,
-     "rec": 60
+     "rec": 60,
+     "basis": {
+      "name": "Scarlet High Clerist",
+      "level": 63,
+      "rank": "rare-elite",
+      "from": "wowhead",
+      "group": true
+     }
     }
    ]
   },
