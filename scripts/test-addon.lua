@@ -423,6 +423,14 @@ if tipFn then
     tipFn(GameTooltip, { id = p[1] })
     print("TIP " .. p[6] .. ": " .. (lines[1] or "(nada)"))
   end
+  -- Pieces the site knows: a Tier 0.5 hand-in (The Elements) and another spec's piece.
+  for _, id in ipairs({ 16670, 16671, 227009, 227019 }) do
+    local lines = {}
+    rawset(GameTooltip, "GetItem", function() return "x", "|Hitem:" .. id .. "|h[x]|h" end)
+    rawset(GameTooltip, "AddLine", function(_, t) lines[#lines + 1] = t end)
+    tipFn(GameTooltip, { id = id })
+    print("TIP " .. id .. ": " .. (#lines > 0 and table.concat(lines, " / ") or "(nada)"))
+  end
 end
 -- Your gear against the path (GEAR=1): power, the share and the slots behind.
 if os.getenv("GEAR") then

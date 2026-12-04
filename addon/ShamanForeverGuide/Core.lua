@@ -2850,6 +2850,13 @@ local function unknownSlot(link)
   return slot, class == 4 and sub == 3
 end
 
+-- The Elements (Dungeon Set 1): each piece is handed in for its Tier 0.5
+-- piece, at the quest of its stage.
+SF.T05_HANDIN = {
+  [16671] = "An Earnest Proposition", [16673] = "Just Compensation", [16672] = "Just Compensation",
+  [16670] = "Anthion's Parting Words", [16668] = "Anthion's Parting Words", [16669] = "Anthion's Parting Words",
+  [16667] = "Saving the Best for Last", [16666] = "Saving the Best for Last",
+}
 -- Item tooltips: better or worse than what you wear, for your spec.
 local function onTooltip(tt, id, link)
   if not cdb or not id then return end
@@ -2874,7 +2881,18 @@ local function onTooltip(tt, id, link)
     return
   end
   local v = value(id)
-  if v <= 0 then return end
+  local quest = SF.T05_HANDIN[id]
+  if quest then tt:AddLine("Shaman Forever Guide: " .. string.format(L().tipT05, quest), 1, 0.82, 0) end
+  if v <= 0 then
+    -- Not for your spec: say so (and whose it is), instead of nothing.
+    local best, bv = nil, 0
+    for i, s in ipairs(D.specs) do
+      local x = D.items[id].v[i] or 0
+      if i ~= specIndex() and x > bv then best, bv = s, x end
+    end
+    if best then tt:AddLine("Shaman Forever Guide: " .. string.format(L().tipNotYou, specName(), L().specs[best] or best), 0.6, 0.6, 0.6) end
+    return
+  end
   local cur = wornValue(D.items[id].s)
   local text, r, g, b
   if cur <= 0 then text, r, g, b = string.format(L().tipEmpty, specName()), 0.4, 1, 0.4
