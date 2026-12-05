@@ -190,8 +190,8 @@
       "confidence": "community-untested",
       "source": "https://github.com/wowsims/forever",
       "note": {
-        "es": "Simulado el 25-nov en WoWSims Forever (con todos los hotfixes hasta el 23-nov), solo, sin buffs ni golpe en el equipo, contra un bicho 2 niveles arriba, recibiendo 24 golpes por minuto. Hasta el 40 todo Enhancement: Thundering Strikes, Mental Dexterity, Stormstrike, Flurry, Maelstrom Weapon (5/5 rinde 1,5-2% más que 1/5, y el primer punto te deja llegar a Rage of the Farseer) y Rage of the Farseer. Del 41 al 48, Tidal Focus 5 (golpe) y Mindfulness 3 (el 50% de tu regeneración sigue mientras peleás), como pidió la comunidad: a 60 rinde +1,4% en peleas de 45 s y +7,6% encadenando 2 minutos sin parar, contra −2,2% en peleas cortas de 30 s. La variante con Water Shield (Tidal Focus 5, Mindfulness 3, Totemic Focus 2, Water Shield) solo gana si nunca parás (+14% en 2 minutos seguidos) y pierde 5-11% en peleas sueltas. Improved Ghost Wolf (Ghost Wolf casi instantáneo) cuesta ~2% de daño, pero hasta tener montura ahorra mucho tiempo: después pasá esos 2 puntos a Maelstrom Weapon. Cambiá el nivel para ver el build en cada punto.",
-        "en": "Simulated on Nov 25 in WoWSims Forever (every hotfix up to Nov 23), solo, no buffs or hit on gear, against a mob 2 levels above, taking 24 hits a minute. Up to 40 all Enhancement: Thundering Strikes, Mental Dexterity, Stormstrike, Flurry, Maelstrom Weapon (5/5 does 1.5-2% more than 1/5, and the first point lets you reach Rage of the Farseer) and Rage of the Farseer. From 41 to 48, Tidal Focus 5 (hit) and Mindfulness 3 (50% of your regeneration keeps going while you fight), as the community asked: at 60 it does +1.4% in 45 sec fights and +7.6% chaining 2 minutes nonstop, against −2.2% in short 30 sec fights. The Water Shield variant (Tidal Focus 5, Mindfulness 3, Totemic Focus 2, Water Shield) only wins if you never stop (+14% over 2 minutes in a row) and loses 5-11% in single fights. Improved Ghost Wolf (near-instant Ghost Wolf) costs ~2% damage but saves a lot of time until you have a mount: then move those 2 points to Maelstrom Weapon. Change the level to see the build at each point."
+        "es": "Actualizado el 5-dic con el hotfix de Maelstrom Weapon del 4-dic (Lightning Bolt hasta +75% de daño con 5 cargas y +9% de golpe con hechizos, cargado por nosotros en WoWSims). Simulado solo, sin buffs ni golpe en el equipo, contra un bicho 2 niveles arriba, recibiendo 24 golpes por minuto. Hasta el 41 todo Enhancement: Thundering Strikes, Mental Dexterity, Stormstrike, Improved Ghost Wolf, Flurry, Maelstrom Weapon y Rage of the Farseer. Con el hotfix, Maelstrom Weapon 5/5 rinde +4,7% en peleas de 45 s y +6,3% encadenando 2 minutos frente a 3/5 (antes era 1,5-2%): por eso ahora va completo y sale Elemental Focus. Improved Ghost Wolf 2/2 se queda (Ghost Wolf instantáneo y en interiores, para cuevas y mazmorras; no suma daño): le cedió su lugar a Spirit Weapons, que no suma daño solo (chance de parar y menos amenaza). Del 42 al 49, Tidal Focus 5 (golpe) y Mindfulness 3 (el 50% de tu regeneración sigue mientras peleás): encadenando 2 minutos rinde +6% frente al build de raid, y en peleas sueltas de 45 s queda 1% abajo. Si a 60 vas a hacer misiones o farmear oro con el build de raid, este build (o el de raid cambiando Spirit Weapons por Improved Ghost Wolf) es el que conviene en la segunda especialización. Cambiá el nivel para ver el build en cada punto.",
+        "en": "Updated Dec 5 with the Dec 4 Maelstrom Weapon hotfix (Lightning Bolt up to +75% damage at 5 stacks and +9% spell hit, loaded by us into WoWSims). Simulated solo, no buffs or hit on gear, against a mob 2 levels above, taking 24 hits a minute. Up to 41 all Enhancement: Thundering Strikes, Mental Dexterity, Stormstrike, Improved Ghost Wolf, Flurry, Maelstrom Weapon and Rage of the Farseer. With the hotfix, Maelstrom Weapon 5/5 does +4.7% in 45 sec fights and +6.3% chaining 2 minutes over 3/5 (it was 1.5-2% before), so it now goes full and Elemental Focus comes out. Improved Ghost Wolf 2/2 stays (instant Ghost Wolf that works indoors, for caves and dungeons; it adds no damage): it took Spirit Weapons' place, which adds no damage solo (parry chance and less threat). From 42 to 49, Tidal Focus 5 (hit) and Mindfulness 3 (50% of your regeneration keeps going while you fight): chaining 2 minutes it does +6% over the raid build, and in single 45 sec fights it is 1% behind. If at 60 you'll quest or farm gold on the raid build, this build (or the raid build with Spirit Weapons swapped for Improved Ghost Wolf) is the one for your second spec. Change the level to see the build at each point."
       },
       "points": {
         "Enhancement": {
@@ -205,9 +205,8 @@
           "Flurry": 5,
           "Improved Stormstrike": 1,
           "Mental Quickness": 2,
-          "Maelstrom Weapon": 3,
-          "Rage of the Farseer": 1,
-          "Spirit Weapons": 1
+          "Maelstrom Weapon": 5,
+          "Rage of the Farseer": 1
         },
         "Restoration": {
           "Tidal Focus": 5,
@@ -216,8 +215,7 @@
         "Elemental": {
           "Concussion": 5,
           "Call of Flame": 3,
-          "Elemental Devastation": 3,
-          "Elemental Focus": 1
+          "Elemental Devastation": 3
         }
       },
       "order": [
@@ -293,24 +291,17 @@
         ],
         [
           31,
-          31,
-          "Enhancement",
-          "Spirit Weapons",
-          1
-        ],
-        [
           32,
-          33,
           "Enhancement",
           "Mental Quickness",
           2
         ],
         [
-          34,
+          33,
           34,
           "Enhancement",
           "Flurry",
-          3
+          4
         ],
         [
           35,
@@ -321,17 +312,17 @@
         ],
         [
           36,
-          37,
+          36,
           "Enhancement",
           "Flurry",
           5
         ],
         [
-          38,
+          37,
           39,
           "Enhancement",
           "Maelstrom Weapon",
-          3
+          4
         ],
         [
           40,
@@ -342,45 +333,45 @@
         ],
         [
           41,
-          45,
+          41,
+          "Enhancement",
+          "Maelstrom Weapon",
+          5
+        ],
+        [
+          42,
+          46,
           "Restoration",
           "Tidal Focus",
           5
         ],
         [
-          46,
-          48,
+          47,
+          49,
           "Restoration",
           "Mindfulness",
           3
         ],
         [
-          49,
-          53,
+          50,
+          54,
           "Elemental",
           "Concussion",
           5
         ],
         [
-          54,
-          56,
+          55,
+          57,
           "Elemental",
           "Call of Flame",
           3
         ],
         [
-          57,
-          59,
+          58,
+          60,
           "Elemental",
           "Elemental Devastation",
           3
-        ],
-        [
-          60,
-          60,
-          "Elemental",
-          "Elemental Focus",
-          1
         ]
       ]
     },
@@ -400,8 +391,8 @@
       "confidence": "community-untested",
       "source": "https://github.com/wowsims/forever",
       "note": {
-        "es": "Actualizado el 4-dic con el hotfix de Maelstrom Weapon (Lightning Bolt hasta +75% de daño con 5 cargas y +9% de golpe con hechizos, cargado por nosotros en WoWSims): el Lightning Bolt pasa de 7% a 13% de tu daño y el build sube 11%. Cambia 1 punto: Reverberation 4→3 y Elemental Focus 1 (+1,5%). El mejor build que encontramos para raid después del hotfix del 10-nov: simulamos en WoWSims (con el hotfix cargado por nosotros) un jefe 3 niveles arriba con buffs de raid, y probamos mover cada punto a cualquier otro talento hasta que ningún cambio mejoró. Maelstrom Weapon 5/5 (con WoWSims del 25-nov: 2% más que 1/5 en raid; cada punto extra rinde más que Ancestral Knowledge, Improved Stormstrike o Toughness), Trial by Fire 2/2 (Fire Nova: ~4%), Tidal Focus 3/5 (+3% de golpe) y Reverberation 3/5 (shocks más seguidos; el cuarto punto rinde menos que Elemental Focus). Llevar Tidal Focus a 5 obliga a sacar Trial by Fire o Call of Flame y sale 3-7% peor. Spirit Weapons (−30% de amenaza sin Rockbiter, y chance de parar) no suma daño y la simulación no modela la amenaza, pero en raid sacarle el aggro al tanque cuesta mucho más: lo ponemos sacando 1 punto de Improved Stormstrike, que cuesta 0,5% de daño (simulado el 4-dic). Si tu tanque te aguanta sin problemas, ese punto vuelve a Improved Stormstrike. Con 6% de golpe o menos en el equipo, el golpe sigue siendo lo que más rinde por punto: buscalo en las piezas. Revisado el 25-nov con WoWSims actualizado: con el golpe cubierto en el equipo (8%) sigue siendo el mejor; con poco golpe en el equipo, cambiar Reverberation y Trial by Fire por Tidal Focus 5 + Mindfulness 3 rinde +1%.",
-        "en": "Updated Dec 4 with the Maelstrom Weapon hotfix (Lightning Bolt up to +75% damage at 5 stacks and +9% spell hit, loaded by us into WoWSims): Lightning Bolt goes from 7% to 13% of your damage and the build gains 11%. One point changes: Reverberation 4→3 and Elemental Focus 1 (+1.5%). The best raid build we found after the Nov 10 hotfix: we simmed in WoWSims (with the hotfix loaded by us) a boss 3 levels above with raid buffs, and tried moving each point to any other talent until no change helped. Maelstrom Weapon 5/5 (with WoWSims of Nov 25: 2% more than 1/5 in raid; each extra point does more than Ancestral Knowledge, Improved Stormstrike or Toughness), Trial by Fire 2/2 (Fire Nova: ~4%), Tidal Focus 3/5 (+3% hit) and Reverberation 3/5 (more frequent shocks; the 4th point does less than Elemental Focus). Taking Tidal Focus to 5 means dropping Trial by Fire or Call of Flame and comes out 3-7% worse. Spirit Weapons (−30% threat without Rockbiter, and a chance to parry) adds no damage and the sim doesn't model threat, but in raid pulling aggro off the tank costs far more: we take it from 1 point of Improved Stormstrike, which costs 0.5% damage (simmed Dec 4). If your tank holds threat with no trouble, that point goes back to Improved Stormstrike. With 6% hit or less on your gear, hit is still what pays most per point: look for it on your pieces. Checked again on Nov 25 with updated WoWSims: with hit covered by gear (8%) it is still the best; with little hit on gear, trading Reverberation and Trial by Fire for Tidal Focus 5 + Mindfulness 3 does +1%."
+        "es": "Actualizado el 4-dic con el hotfix de Maelstrom Weapon (Lightning Bolt hasta +75% de daño con 5 cargas y +9% de golpe con hechizos, cargado por nosotros en WoWSims): el Lightning Bolt pasa de 7% a 13% de tu daño y el build sube 11%. Cambia 1 punto: Reverberation 4→3 y Elemental Focus 1 (+1,5%). El mejor build que encontramos para raid después del hotfix del 10-nov: simulamos en WoWSims (con el hotfix cargado por nosotros) un jefe 3 niveles arriba con buffs de raid, y probamos mover cada punto a cualquier otro talento hasta que ningún cambio mejoró. Maelstrom Weapon 5/5 (con WoWSims del 25-nov: 2% más que 1/5 en raid; cada punto extra rinde más que Ancestral Knowledge, Improved Stormstrike o Toughness), Trial by Fire 2/2 (Fire Nova: ~4%), Tidal Focus 3/5 (+3% de golpe) y Reverberation 3/5 (shocks más seguidos; el cuarto punto rinde menos que Elemental Focus). Llevar Tidal Focus a 5 obliga a sacar Trial by Fire o Call of Flame y sale 3-7% peor. Spirit Weapons (−30% de amenaza sin Rockbiter, y chance de parar) no suma daño y la simulación no modela la amenaza, pero en raid sacarle el aggro al tanque cuesta mucho más: lo ponemos sacando 1 punto de Improved Stormstrike, que cuesta 0,5% de daño (simulado el 4-dic). Si tu tanque te aguanta sin problemas, ese punto vuelve a Improved Stormstrike. Con 6% de golpe o menos en el equipo, el golpe sigue siendo lo que más rinde por punto: buscalo en las piezas. Revisado el 25-nov con WoWSims actualizado: con el golpe cubierto en el equipo (8%) sigue siendo el mejor; con poco golpe en el equipo, cambiar Reverberation y Trial by Fire por Tidal Focus 5 + Mindfulness 3 rinde +1%. Peleas de 5 minutos (simulado el 5-dic): el build sigue siendo el mejor; cambiar Reverberation y Trial by Fire por Tidal Focus 5 + Mindfulness 3 rinde −2,8% (−4,7% a 3 minutos): con los buffs de raid el maná alcanza. Para hacer misiones con este build: cambiá Spirit Weapons por Improved Ghost Wolf (Ghost Wolf en interiores, 2 s de lanzamiento): no cambia el daño simulado, solo perdés la reducción de amenaza (en raid volvé a ponerlo). Sacarlo de Trial by Fire cuesta 1,5-1,7%.",
+        "en": "Updated Dec 4 with the Maelstrom Weapon hotfix (Lightning Bolt up to +75% damage at 5 stacks and +9% spell hit, loaded by us into WoWSims): Lightning Bolt goes from 7% to 13% of your damage and the build gains 11%. One point changes: Reverberation 4→3 and Elemental Focus 1 (+1.5%). The best raid build we found after the Nov 10 hotfix: we simmed in WoWSims (with the hotfix loaded by us) a boss 3 levels above with raid buffs, and tried moving each point to any other talent until no change helped. Maelstrom Weapon 5/5 (with WoWSims of Nov 25: 2% more than 1/5 in raid; each extra point does more than Ancestral Knowledge, Improved Stormstrike or Toughness), Trial by Fire 2/2 (Fire Nova: ~4%), Tidal Focus 3/5 (+3% hit) and Reverberation 3/5 (more frequent shocks; the 4th point does less than Elemental Focus). Taking Tidal Focus to 5 means dropping Trial by Fire or Call of Flame and comes out 3-7% worse. Spirit Weapons (−30% threat without Rockbiter, and a chance to parry) adds no damage and the sim doesn't model threat, but in raid pulling aggro off the tank costs far more: we take it from 1 point of Improved Stormstrike, which costs 0.5% damage (simmed Dec 4). If your tank holds threat with no trouble, that point goes back to Improved Stormstrike. With 6% hit or less on your gear, hit is still what pays most per point: look for it on your pieces. Checked again on Nov 25 with updated WoWSims: with hit covered by gear (8%) it is still the best; with little hit on gear, trading Reverberation and Trial by Fire for Tidal Focus 5 + Mindfulness 3 does +1%. 5-minute fights (simulated Dec 5): the build is still the best; swapping Reverberation and Trial by Fire for Tidal Focus 5 + Mindfulness 3 does −2.8% (−4.7% at 3 minutes): with raid buffs the mana lasts. To quest on this build: swap Spirit Weapons for Improved Ghost Wolf (Ghost Wolf indoors, 2 sec cast): simulated damage doesn't change, you only lose the threat reduction (put it back for raids). Taking it from Trial by Fire costs 1.5-1.7%."
       },
       "code": "053303102-053030310051012151-03",
       "recommended": true
