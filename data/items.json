@@ -1,6 +1,6 @@
 {
- "build": "1.60.1.71091",
- "eraBuild": "1.15.9.70576",
+ "build": "1.60.1.71309",
+ "eraBuild": "1.15.9.71313",
  "items": {
   "720": {
    "id": 720,
@@ -130162,7 +130162,7 @@
    },
    "numbers": "client",
    "icon": "inv_weapon_shortblade_20",
-   "phase": 2,
+   "phase": 1,
    "weaponPowerFrom": "wowsims"
   },
   "20648": {
@@ -130215,7 +130215,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_jewelry_necklace_15",
-   "phase": 2
+   "phase": 1
   },
   "20652": {
    "id": 20652,
@@ -130670,7 +130670,7 @@
    },
    "numbers": "client",
    "icon": "inv_jewelry_ring_23",
-   "phase": 1
+   "phase": 2
   },
   "20684": {
    "id": 20684,
@@ -130718,7 +130718,7 @@
    },
    "numbers": "client",
    "icon": "inv_jewelry_necklace_21",
-   "phase": 1
+   "phase": 2
   },
   "20686": {
    "id": 20686,
@@ -131022,7 +131022,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_pants_mail_08",
-   "phase": 2
+   "phase": 1
   },
   "20702": {
    "id": 20702,
@@ -131046,7 +131046,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_pants_mail_08",
-   "phase": 2
+   "phase": 1
   },
   "20703": {
    "id": 20703,
@@ -131071,7 +131071,7 @@
    },
    "numbers": "client",
    "icon": "inv_pants_leather_01",
-   "phase": 2
+   "phase": 1
   },
   "20704": {
    "id": 20704,
@@ -131097,7 +131097,7 @@
    },
    "numbers": "client",
    "icon": "inv_pants_leather_01",
-   "phase": 2
+   "phase": 1
   },
   "20705": {
    "id": 20705,
@@ -131122,7 +131122,7 @@
    },
    "numbers": "client",
    "icon": "inv_pants_cloth_06",
-   "phase": 2
+   "phase": 1
   },
   "20706": {
    "id": 20706,
@@ -131173,7 +131173,7 @@
    },
    "numbers": "client",
    "icon": "inv_pants_cloth_06",
-   "phase": 2
+   "phase": 1
   },
   "20712": {
    "id": 20712,
@@ -131200,7 +131200,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_gauntlets_11",
-   "phase": 2
+   "phase": 1
   },
   "20713": {
    "id": 20713,
@@ -131225,7 +131225,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_gauntlets_11",
-   "phase": 2
+   "phase": 1
   },
   "20714": {
    "id": 20714,
@@ -131252,7 +131252,7 @@
    },
    "numbers": "client",
    "icon": "inv_boots_08",
-   "phase": 2
+   "phase": 1
   },
   "20715": {
    "id": 20715,
@@ -131277,7 +131277,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_boots_08",
-   "phase": 2
+   "phase": 1
   },
   "20716": {
    "id": 20716,
@@ -131303,7 +131303,7 @@
    },
    "numbers": "client",
    "icon": "inv_gauntlets_17",
-   "phase": 2
+   "phase": 1
   },
   "20717": {
    "id": 20717,
@@ -131331,7 +131331,7 @@
    },
    "numbers": "client",
    "icon": "inv_gauntlets_17",
-   "phase": 2
+   "phase": 1
   },
   "20720": {
    "id": 20720,
@@ -131411,7 +131411,7 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_pick_03",
-   "phase": 2
+   "phase": 1
   },
   "20724": {
    "id": 20724,
@@ -131440,7 +131440,7 @@
    },
    "numbers": "client",
    "icon": "inv_staff_07",
-   "phase": 2,
+   "phase": 1,
    "weaponPowerFrom": "wowsims"
   },
   "21115": {
@@ -147344,7 +147344,7 @@
    },
    "numbers": "client",
    "icon": "inv_bracer_25a",
-   "phase": null
+   "phase": 1
   },
   "210794": {
    "id": 210794,
@@ -148670,7 +148670,7 @@
    },
    "numbers": "client",
    "icon": "spell_nature_slow",
-   "phase": null
+   "phase": 1
   },
   "220741": {
    "id": 220741,
@@ -176604,7 +176604,7 @@
   },
   "272432": {
    "id": 272432,
-   "name": "Totem of the Storm",
+   "name": "Totem of the Maelstrom",
    "kind": "Totem",
    "slot": "Relic",
    "quality": 3,
@@ -183322,6 +183322,12 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "new",
+   "crafted": {
+    "profession": "Leatherworking",
+    "spell": 1294289,
+    "yellow": 170,
+    "grey": 180
+   },
    "armor": 76,
    "stats": {
     "agility": 4,

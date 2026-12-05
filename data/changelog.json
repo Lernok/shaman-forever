@@ -2,6 +2,15 @@
  "_readme": "Game data changes found by scripts/sync.js, newest first (one entry per sync day that found changes).",
  "entries": [
   {
+   "date": "2026-12-05",
+   "talents": [
+    "- **Elemental / Call of Thunder**: texto: \"Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.\" → \"Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%, and reduces their Mana cost by 50%.\"",
+    "- **Enhancement / Maelstrom Weapon**: texto: \"When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute.\" → \"When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Each stack also increases that Lightning Bolt's damage by 15%. Stacks up to 5 times. Lasts 30 sec. Activates about 10 times per minute. Also increases your spell hit chance by 9%.\""
+   ],
+   "items": [],
+   "build": "1.60.1.71309"
+  },
+  {
    "date": "2026-11-25",
    "talents": [],
    "items": [

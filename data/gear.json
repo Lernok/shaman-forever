@@ -1,5 +1,5 @@
 {
- "build": "1.60.1.71091",
+ "build": "1.60.1.71309",
  "gear": [
   {
    "id": 20144,
@@ -1905,7 +1905,7 @@
    "numbers": "client",
    "icon": "inv_pants_mail_08",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -1941,7 +1941,7 @@
    "numbers": "client",
    "icon": "inv_pants_leather_01",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -1978,7 +1978,7 @@
    "numbers": "client",
    "icon": "inv_pants_leather_01",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2014,7 +2014,7 @@
    "numbers": "client",
    "icon": "inv_pants_cloth_06",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2087,7 +2087,7 @@
    "numbers": "client",
    "icon": "inv_pants_cloth_06",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2123,7 +2123,7 @@
    "numbers": "client",
    "icon": "inv_gauntlets_11",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2161,7 +2161,7 @@
    "numbers": "client",
    "icon": "inv_boots_08",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2197,7 +2197,7 @@
    "numbers": "client",
    "icon": "inv_boots_08",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2234,7 +2234,7 @@
    "numbers": "client",
    "icon": "inv_gauntlets_17",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -2273,7 +2273,7 @@
    "numbers": "client",
    "icon": "inv_gauntlets_17",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -73372,7 +73372,7 @@
    "numbers": "client",
    "icon": "inv_bracer_25a",
    "raceMask": -1,
-   "phase": null,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -118356,9 +118356,15 @@
    "set": null,
    "sources": [
     {
-     "type": "unknown",
+     "type": "crafted",
+     "profession": "Leatherworking",
+     "yellow": 170,
+     "grey": 180,
+     "learn": {
+      "type": "unknown"
+     },
      "faction": "both",
-     "confidence": "community-untested",
+     "confidence": "client-data",
      "asap": 35,
      "rec": 35
     }
@@ -188482,7 +188488,7 @@
    "numbers": "client",
    "icon": "spell_nature_slow",
    "raceMask": -1,
-   "phase": null,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -290059,7 +290065,7 @@
    "numbers": "client",
    "icon": "inv_jewelry_ring_23",
    "raceMask": -1,
-   "phase": 1,
+   "phase": 2,
    "set": null,
    "sources": [
     {
@@ -290111,7 +290117,7 @@
    "numbers": "client",
    "icon": "inv_jewelry_necklace_21",
    "raceMask": -1,
-   "phase": 1,
+   "phase": 2,
    "set": null,
    "sources": [
     {
@@ -292247,7 +292253,7 @@
   },
   {
    "id": 272432,
-   "name": "Totem of the Storm",
+   "name": "Totem of the Maelstrom",
    "kind": "Totem",
    "slot": "Relic",
    "quality": 3,
@@ -296485,7 +296491,7 @@
    "numbers": "client",
    "icon": "inv_pants_mail_08",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -296545,7 +296551,7 @@
    "numbers": "client",
    "icon": "inv_gauntlets_11",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {
@@ -298344,7 +298350,7 @@
    "numbers": "client",
    "icon": "inv_jewelry_necklace_15",
    "raceMask": -1,
-   "phase": 2,
+   "phase": 1,
    "set": null,
    "sources": [
     {

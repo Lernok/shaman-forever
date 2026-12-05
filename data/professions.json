@@ -1,5 +1,5 @@
 {
- "build": "1.60.1.71091",
+ "build": "1.60.1.71309",
  "recipesSource": "https://classicwowforever.com/professions/",
  "recipesFetched": "2026-10-20",
  "professions": {
@@ -6386,6 +6386,40 @@
      "learnAt": 175
     },
     "isNew": false
+   },
+   {
+    "id": 274490,
+    "name": "Centaur Hoofwarmers",
+    "kind": "Leather",
+    "quality": 2,
+    "req": 35,
+    "ilvl": 40,
+    "bind": "equip",
+    "stats": {
+     "agility": 4,
+     "stamina": 10
+    },
+    "bonus": {},
+    "armor": 76,
+    "dps": null,
+    "speed": null,
+    "era": "new",
+    "numbers": "client",
+    "icon": "inv_boots_05",
+    "equip": [],
+    "role": "melee",
+    "mailFrom40": false,
+    "skill": [
+     170,
+     170,
+     null,
+     180
+    ],
+    "learn": {
+     "type": "unknown",
+     "text": null
+    },
+    "isNew": true
    },
    {
     "id": 8174,
