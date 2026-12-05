@@ -173,12 +173,16 @@
         "en": "Stormstrike whenever it's up (every 8 sec)."
       },
       {
-        "es": "Con Maelstrom Weapon en 5 cargas, Lightning Bolt (sale instantáneo y gratis).",
-        "en": "With Maelstrom Weapon at 5 stacks, Lightning Bolt (instant and free)."
+        "es": "Earth Shock cada vez que salga.",
+        "en": "Earth Shock whenever it's up."
       },
       {
-        "es": "Earth Shock de relleno y Fire Nova cuando esté lista: en Forever pega fuerte y Trial by Fire le baja el tiempo de reutilización.",
-        "en": "Earth Shock as filler and Fire Nova whenever it's ready: in Forever it hits hard and Trial by Fire lowers its cooldown."
+        "es": "Con Maelstrom Weapon en 5 cargas, Lightning Bolt (sale instantáneo y gratis). Desde el hotfix del 4-dic pega mucho más (hasta +75% con 5 cargas) y Maelstrom Weapon 5/5 da +9% de golpe con hechizos: ya es ~13% de tu daño, así que no dejes que las cargas se pierdan. Igual va después de Stormstrike y los shocks: lo simulamos primero en la lista y no suma.",
+        "en": "With Maelstrom Weapon at 5 stacks, Lightning Bolt (instant and free). Since the Dec 4 hotfix it hits much harder (up to +75% at 5 stacks) and Maelstrom Weapon 5/5 gives +9% spell hit: it's now ~13% of your damage, so don't let the stacks go to waste. It still goes after Stormstrike and the shocks: we simmed it first in the list and it adds nothing."
+      },
+      {
+        "es": "Fire Nova cuando esté lista: en Forever pega fuerte y Trial by Fire le baja el tiempo de reutilización.",
+        "en": "Fire Nova whenever it's ready: in Forever it hits hard and Trial by Fire lowers its cooldown."
       },
       {
         "es": "El maná de los totems cuenta: Magma Totem cuesta 650 y dura 20 s (con Fire Nova se llevan más de la mitad del maná de una pelea de 45 s). Windfury, Grace of Air y Strength of Earth (225-275) y Mana Spring (100) duran 5 minutos: no los muevas en cada pull si el próximo bicho está cerca.",
@@ -212,8 +216,8 @@
   ],
   "recommendedBuild": {
     "note": {
-      "es": "Builds simulados en WoWSims Forever del 25-nov (con todos los hotfixes hasta el 23-nov). Leveling 10→60: todo Enhancement hasta el 40, después Tidal Focus 5 + Mindfulness 3 (lo que pedía la comunidad: +1,4% en peleas de 45 s, +7,6% encadenando 2 minutos, −2,2% en peleas cortas de 30 s) y Elemental al final (12/31/8). Raid a 60: 17/31/3 sigue siendo el mejor con el golpe cubierto en el equipo; con poco golpe, Tidal Focus 5 + Mindfulness 3 rinde +1%. La variante con Water Shield (9/31/11) solo conviene si encadenás sin parar nunca (+14% en 2 minutos seguidos, −5 a −11% en peleas sueltas). El de PvP lo armamos con criterio, sin simular. Lo que más importa: Maelstrom Weapon 5/5 (2% más que 1/5) y llegar al tope de golpe.",
-      "en": "Builds simulated in WoWSims Forever of Nov 25 (every hotfix up to Nov 23). Leveling 10→60: all Enhancement up to 40, then Tidal Focus 5 + Mindfulness 3 (what the community asked for: +1.4% in 45 sec fights, +7.6% chaining 2 minutes, −2.2% in short 30 sec fights) and Elemental last (12/31/8). Raid at 60: 17/31/3 is still the best with hit covered by gear; with little hit, Tidal Focus 5 + Mindfulness 3 does +1%. The Water Shield variant (9/31/11) is only worth it if you chain and never stop (+14% over 2 minutes in a row, −5 to −11% in single fights). The PvP one we built by judgment, not simmed. What matters most: Maelstrom Weapon 5/5 (2% more than 1/5) and reaching the hit cap."
+      "es": "Builds simulados en WoWSims Forever del 25-nov (con todos los hotfixes hasta el 23-nov). Leveling 10→60: todo Enhancement hasta el 40, después Tidal Focus 5 + Mindfulness 3 (lo que pedía la comunidad: +1,4% en peleas de 45 s, +7,6% encadenando 2 minutos, −2,2% en peleas cortas de 30 s) y Elemental al final (12/31/8). Raid a 60: 17/31/3 sigue siendo el mejor con el golpe cubierto en el equipo (con el hotfix de Maelstrom Weapon del 4-dic: Reverberation 3 y Elemental Focus 1, +1,5%); con poco golpe, Tidal Focus 5 + Mindfulness 3 rinde +1%. La variante con Water Shield (9/31/11) solo conviene si encadenás sin parar nunca (+14% en 2 minutos seguidos, −5 a −11% en peleas sueltas). El de PvP lo armamos con criterio, sin simular. Lo que más importa: Maelstrom Weapon 5/5 (2% más que 1/5) y llegar al tope de golpe.",
+      "en": "Builds simulated in WoWSims Forever of Nov 25 (every hotfix up to Nov 23). Leveling 10→60: all Enhancement up to 40, then Tidal Focus 5 + Mindfulness 3 (what the community asked for: +1.4% in 45 sec fights, +7.6% chaining 2 minutes, −2.2% in short 30 sec fights) and Elemental last (12/31/8). Raid at 60: 17/31/3 is still the best with hit covered by gear (with the Dec 4 Maelstrom Weapon hotfix: Reverberation 3 and Elemental Focus 1, +1.5%); with little hit, Tidal Focus 5 + Mindfulness 3 does +1%. The Water Shield variant (9/31/11) is only worth it if you chain and never stop (+14% over 2 minutes in a row, −5 to −11% in single fights). The PvP one we built by judgment, not simmed. What matters most: Maelstrom Weapon 5/5 (2% more than 1/5) and reaching the hit cap."
     }
   },
   "sources": [
@@ -233,8 +237,8 @@
     "https://mmonster.co/wow-forever/guides/stats"
   ],
   "caveat": {
-    "es": "WoW: Forever en vivo (tope 60, raids el 9-dic), con los hotfixes hasta el 23-nov. Los números de talentos y stats salen de WoWSims para Forever (versión del 25-nov, que ya trae los cambios de Enhancement del 10-nov y los arreglos de Windfury y Flurry del 16 y 17-nov), corrida por nosotros a nivel 60: solo contra un bicho 2 niveles arriba (peleas de 30-45 s) o un jefe de raid 3 niveles arriba con buffs de raid. Leveando, adaptá la rotación al bicho que tengas enfrente.",
-    "en": "WoW: Forever live (level cap 60, raids on Dec 9), with the hotfixes up to Nov 23. Talent and stat numbers come from WoWSims for Forever (the Nov 25 version, which has the Nov 10 Enhancement changes and the Windfury and Flurry fixes of Nov 16-17), run by us at level 60: alone against a mob 2 levels above (30-45 sec fights) or a raid boss 3 levels above with raid buffs. Leveling, adapt the rotation to whatever you're fighting."
+    "es": "WoW: Forever en vivo (tope 60, raids el 9-dic), con los hotfixes hasta el 23-nov y el de Maelstrom Weapon del 4-dic (cargado por nosotros en la simulación). Los números de talentos y stats salen de WoWSims para Forever (versión del 25-nov, que ya trae los cambios de Enhancement del 10-nov y los arreglos de Windfury y Flurry del 16 y 17-nov), corrida por nosotros a nivel 60: solo contra un bicho 2 niveles arriba (peleas de 30-45 s) o un jefe de raid 3 niveles arriba con buffs de raid. Leveando, adaptá la rotación al bicho que tengas enfrente.",
+    "en": "WoW: Forever live (level cap 60, raids on Dec 9), with the hotfixes up to Nov 23 and the Dec 4 Maelstrom Weapon one (loaded by us into the sim). Talent and stat numbers come from WoWSims for Forever (the Nov 25 version, which has the Nov 10 Enhancement changes and the Windfury and Flurry fixes of Nov 16-17), run by us at level 60: alone against a mob 2 levels above (30-45 sec fights) or a raid boss 3 levels above with raid buffs. Leveling, adapt the rotation to whatever you're fighting."
   },
   "keyTalents": [
     {
