@@ -8,7 +8,7 @@ Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (
 - **Sims** (`enhsim2/batch6.sh` → `r6.txt`, MWDEC4 cargado): raid 3 min / 5 min: 17/31/3 1006,7 / 977,8; con TF5+Mind3 (sin Reverb y TbF) −4,7% / −2,8%; Foreverspec 8/35/8 −8%/−6,5%. Spirit Weapons → Improved Ghost Wolf: daño idéntico (SW no se modela: amenaza/parar); IGW sacado de TbF −1,4/−1,7%. Solo (62, HIT −59, 24 golpes/min) 45 s / 120 s: leveo viejo (MW3, IGW2) 634/497; MW5 sin IGW 664/528; raid 671/499; IGW1+MW5 sin EF 662/519.
 - **Sitio:** leveo `tf-enh-leveling-60` pasa a 11/32/8: MW 5/5 (35, 37-39, 41), IGW 2/2 se queda, salen Spirit Weapons y Elemental Focus; TF 42-46, Mind 47-49, Concussion 50-54, CoF 55-57, ED 58-60. Nota del raid: peleas de 5 min y el cambio SW→IGW para misiones. Resumen en guides/enhancement.json.
 - **Opiniones (foro de Blizzard, hilo del ajuste de clases):** Elemental contento; Enhancement "no alcanza", quejas de maná y de inconsistencia; Mindfulness casi no se menciona. Foreverspec (24-nov) 8/35/8 con TF5+Mind3+IGW2; Method (3-dic) tiene una pestaña "Extra Hit & Mana Regen". Nadie había publicado nada simulado con el hotfix del 4-dic.
-- **Pendiente:** el addon lleva el orden de talentos de leveo (build-addon.js:486): sacar versión nueva para que lo tome.
+- **Addon 0.37.2** (3eb5cca, instalado en _forever_ y _classic_beta_): solo se empalmó el bloque Enhancement de `talents` en Data.lua (el build local mete ruido); probado con test-addon a 26, 27, 37, 41, 42, 50.
 
 ## 2026-12-03: plan de pre-raid (página y addon 0.37.0)
 
