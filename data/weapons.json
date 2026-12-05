@@ -39894,11 +39894,27 @@
    "phase": 1,
    "sources": [
     {
-     "type": "unrecorded",
+     "type": "boss",
+     "npc": "King Gordok",
+     "npcId": 11501,
+     "zone": "Dire Maul",
      "faction": "both",
-     "confidence": "classic-assumed",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/item=18538",
+     "note": "Sale del cofre Gordok Tribute de Dire Maul North (Wowhead Forever: Contained in Gordok Tribute), el que aparece al matar a King Gordok con los guardias vivos (tribute run); la base de WoWSims Forever lo pone en Dire Maul.",
+     "level": 62,
+     "rank": "elite",
+     "zoneId": 2557,
+     "raid": false,
      "asap": 58,
-     "rec": 58
+     "rec": 58,
+     "basis": {
+      "name": "King Gordok",
+      "level": 62,
+      "rank": "elite",
+      "from": "manual",
+      "group": true
+     }
     }
    ]
   },

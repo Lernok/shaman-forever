@@ -24,10 +24,18 @@
   const has = (w, keys) => keys.some(k => (w.stats && w.stats[k]) || (w.bonus && w.bonus[k]));
   const ONE_HAND = ['1H Mace', '1H Axe', 'Dagger', 'Fist'];
   const SPECS = {
-    Enhancement: { kinds: ['2H Axe', '2H Mace'], fits: () => true, value: w => w.dps, metric: 'dps' },
+    // Enhancement: GearPlan's worth of the weapon (DPS, speed, proc and stats;
+    // WEAPON_FIT) told as the DPS of a plain 3.3-speed weapon worth the same.
+    Enhancement: { kinds: ['2H Axe', '2H Mace'], fits: () => true, value: w => eqDps(w), metric: 'eq' },
     Elemental: { kinds: ['Staff'].concat(ONE_HAND), fits: w => has(w, ['intellect', 'spellPower', 'spellDamage', 'natureDamage', 'fireDamage']), value: w => w.ilvl, metric: 'ilvl' },
     Restoration: { kinds: ['Staff'].concat(ONE_HAND), fits: w => has(w, ['intellect', 'spirit', 'healing', 'spellPower', 'mp5']), value: w => w.ilvl, metric: 'ilvl' }
   };
+  function eqDps(w) {
+    const GP = window.GearPlan;
+    if (!GP || !GP.WEAPON_FIT) return w.dps;
+    const f = GP.WEAPON_FIT.leveling;
+    return Math.round(GP.value(w, 'Enhancement') / (f.dps + f.swing * 3.3) * 10) / 10;
+  }
   const spec = () => SPECS[Site.spec];
   const valueOf = w => spec().value(w) || 0;
   // Source groups: three validated categorical slots + neutral gray, each
@@ -134,6 +142,7 @@
   function metricCell(w) {
     const dps = window.I18N.num(w.dps.toFixed(1));
     const speed = window.I18N.num(String(w.speed)) + ' s';
+    if (spec().metric === 'eq') return window.I18N.num(valueOf(w).toFixed(1)) + '<span class="wp-sub">' + dps + ' DPS · ' + speed + '</span>';
     return spec().metric === 'dps'
       ? dps + '<span class="wp-sub">' + speed + '</span>'
       : w.ilvl + '<span class="wp-sub">' + dps + ' DPS</span>';
@@ -262,7 +271,7 @@
     html += '<div class="panel wp-chart-panel">' + legend() + '<div class="wp-chart-wrap">' + chart.svg + '</div></div>';
     html += '<h3 class="block-title" style="margin-top:22px">' + t('wp.byBracket') + '</h3>' + bracketSection(list);
     html += '<details class="panel wp-all"><summary>' + t('wp.allWeapons', { n: all.length }) + '</summary>' + allTable(all) + '</details>';
-    const notes = [t('wp.chartHow'), spec().metric === 'ilvl' ? t('wp.casterHow') : '', t('wp.dataNote', { build: window.WEAPON_DATA.build }), t('wp.sourcesNote')];
+    const notes = [t('wp.chartHow'), spec().metric === 'ilvl' ? t('wp.casterHow') : '', spec().metric === 'eq' ? t('wp.eqHow') : '', t('wp.dataNote', { build: window.WEAPON_DATA.build }), t('wp.sourcesNote')];
     html += ui.renderSources([
       'https://wago.tools — ' + t('wp.srcWago'),
       'https://www.wowhead.com/forever — ' + t('wp.srcWowhead'),
@@ -274,7 +283,7 @@
   }
 
   function bracketSection(list) {
-    const fmt = v => spec().metric === 'dps' ? window.I18N.num(v.toFixed(1)) : String(v);
+    const fmt = v => spec().metric !== 'ilvl' ? window.I18N.num(v.toFixed(1)) : String(v);
     let html = '<p class="note-text dim">' + t('wp.br.intro') + '</p><div class="bracket-list">';
     for (let lo = 5; lo <= 60; lo += 5) {
       const hi = Math.min(lo + 4, 60);
@@ -354,7 +363,7 @@
       const w = progression(candidates().filter(isSafe)).best[level];
       if (!w) return null;
       const s = w.usable.find(x => SAFE.includes(x.type)) || w.usable[0];
-      const value = spec().metric === 'dps' ? window.I18N.num(w.dps.toFixed(1)) + ' DPS' : t('wp.ilvl') + ' ' + w.ilvl;
+      const value = spec().metric !== 'ilvl' ? window.I18N.num(w.dps.toFixed(1)) + ' DPS' : t('wp.ilvl') + ' ' + w.ilvl;
       return { id: w.id, name: w.name, kind: w.kind, quality: w.quality, obtain: w.obtain, value, source: sourceText(s) };
     }
   };

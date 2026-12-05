@@ -90,8 +90,33 @@
     Enhancement: { cap: 80, talent: 30, racial: { Dwarf: 10 }, over: 1.12 },
     Elemental: { cap: 160, talent: 50, racial: { Dwarf: 10 }, over: 0 }
   };
-  // Enhancement's two-hander: a point of weapon DPS in these units (14.4 AP).
+  // Enhancement's two-hander: a point of weapon DPS in these units (14.4 AP),
+  // a flat price kept for the addon's fallback and POWER.
   const DPS_WEIGHT = 7.2;
+  // What a two-hander is worth is its DPS and how hard each swing lands:
+  // Windfury, Stormstrike and Flametongue ride on the swing, so a slow weapon
+  // beats a fast one of the same DPS. Fitted on WoWSims (.cache/tools/enhsim2
+  // wfit.js + wfitcalc.js, Dec 5): 88 two-handers (req 40-60) one by one in
+  // the main hand, minus their stats at these weights; on the 57 with no proc
+  // and no hit, value = DPS × (dps + swing × speed) in these units (residual
+  // 9-10 units against 21-26 pricing DPS alone). Raid: the site's raid build
+  // against a boss; leveling: the leveling build alone at 60, 45 s fights.
+  const WEAPON_FIT = {
+    raid: { dps: 2.65, swing: 1.24 },
+    leveling: { dps: 1.19, swing: 1.56 }
+  };
+  // Procs WoWSims simulates, measured as what the weapon does over its fit
+  // (same scan; procs under the fit's noise left out, and so are the ones
+  // WoWSims doesn't simulate: Treant's Bane's fire, the stuns).
+  const WEAPON_PROC = {
+    raid: { 1263: 54, 2291: 73, 2915: 51, 10626: 76, 11803: 41, 11816: 56, 12969: 35, 13285: 92, 13393: 35, 13983: 32, 14531: 11, 17730: 56, 17766: 78, 18324: 33, 19169: 79 },
+    leveling: { 1263: 46, 2291: 72, 2915: 69, 10626: 71, 11803: 66, 11816: 20, 12969: 52, 13285: 80, 13393: 41, 13983: 26, 14531: 22, 17193: 22, 17730: 53, 17766: 69, 18324: 27, 19169: 72 }
+  };
+  function weaponWorth(item, weights) {
+    const k = weights === WEIGHTS_RAID.Enhancement ? 'raid' : 'leveling';
+    const f = WEAPON_FIT[k];
+    return (item.dps || 0) * (f.dps + f.swing * (item.speed || 3)) + (WEAPON_PROC[k][item.id] || 0);
+  }
   // Trinkets whose worth is an effect (procs, extra attacks, an aura's
   // crit) measured one by one in WoWSims' raid setup (.cache/tools/enhsim2
   // trinkets.js, Dec 2: the trinket alone against both slots empty, priced
@@ -231,9 +256,9 @@
   function value(item, spec, weights) {
     if (isWeapon(item)) {
       if (!WEAPON_KINDS[spec].includes(item.kind)) return 0;
-      // Enhancement's two-hander: its DPS at what a point of weapon DPS is
-      // worth, plus its stats (Rage of the Storm's 16 Strength).
-      if (spec === 'Enhancement') return Math.round(((item.dps || 0) * DPS_WEIGHT + points(item, spec, weights).useful) * 10) / 10;
+      // Enhancement's two-hander: its DPS and speed (WEAPON_FIT), its proc
+      // (WEAPON_PROC), plus its stats (Rage of the Storm's 16 Strength).
+      if (spec === 'Enhancement') return Math.round((weaponWorth(item, weights) + points(item, spec, weights).useful) * 10) / 10;
     }
     const p = points(item, spec, weights);
     let v;
@@ -482,5 +507,5 @@
   }
   // Quest gold of a level (data/crafts.js, from Classic's quest rewards).
 
-  root.GearPlan = { plan, value, fit, points, candidates, access, favorCost, favorFirst, SLOTS, WEIGHTS, WEIGHTS_RAID, RAID_HIT, TRINKET_RAID, DPS_WEIGHT, POWER, COST, MIN_LEVELS, UPGRADE };
+  root.GearPlan = { plan, value, fit, points, candidates, access, favorCost, favorFirst, SLOTS, WEIGHTS, WEIGHTS_RAID, RAID_HIT, TRINKET_RAID, DPS_WEIGHT, WEAPON_FIT, WEAPON_PROC, POWER, COST, MIN_LEVELS, UPGRADE };
 })(typeof window !== 'undefined' ? window : globalThis);

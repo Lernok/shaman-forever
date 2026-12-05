@@ -873,6 +873,9 @@
       'wp.axis.dps': 'DPS del arma',
       'wp.axis.ilvl': 'Nivel de ítem',
       'wp.col.dps': 'DPS',
+      'wp.axis.eq': 'Valor para Enhancement (en DPS de arma)',
+      'wp.col.eq': 'Valor',
+      'wp.eqHow': 'Para Enhancement el valor no es solo el DPS: cuenta también la velocidad (Windfury, Stormstrike y Flametongue pegan con cada golpe, así que un arma lenta rinde más que una rápida del mismo DPS), el efecto al golpear y los atributos. Está medido en WoWSims arma por arma y se muestra como el DPS de un arma de velocidad 3,3 sin atributos que valga lo mismo. Debajo, el DPS y la velocidad del arma.',
       'wp.col.ilvl': 'Nivel de ítem',
       'wp.ilvl': 'nivel de ítem',
 
@@ -1858,6 +1861,9 @@
       'wp.axis.dps': 'Weapon DPS',
       'wp.axis.ilvl': 'Item level',
       'wp.col.dps': 'DPS',
+      'wp.axis.eq': 'Worth to Enhancement (in weapon DPS)',
+      'wp.col.eq': 'Worth',
+      'wp.eqHow': "For Enhancement a weapon's worth isn't just its DPS: speed counts too (Windfury, Stormstrike and Flametongue ride on each swing, so a slow weapon beats a fast one of the same DPS), and so do its on-hit effect and stats. It's measured in WoWSims weapon by weapon and shown as the DPS of a plain 3.3-speed weapon worth the same. Below it, the weapon's DPS and speed.",
       'wp.col.ilvl': 'Item level',
       'wp.ilvl': 'item level',
 
