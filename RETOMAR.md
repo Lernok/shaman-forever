@@ -10,6 +10,12 @@ Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (
 - **Opiniones (foro de Blizzard, hilo del ajuste de clases):** Elemental contento; Enhancement "no alcanza", quejas de maná y de inconsistencia; Mindfulness casi no se menciona. Foreverspec (24-nov) 8/35/8 con TF5+Mind3+IGW2; Method (3-dic) tiene una pestaña "Extra Hit & Mana Regen". Nadie había publicado nada simulado con el hotfix del 4-dic.
 - **Addon 0.37.2** (3eb5cca, instalado en _forever_ y _classic_beta_): solo se empalmó el bloque Enhancement de `talents` en Data.lua (el build local mete ruido); probado con test-addon a 26, 27, 37, 41, 42, 50.
 
+## 2026-12-05 (tarde): daño real de las armas de caster, Malown's Slam
+
+- **Reporte del usuario:** Hand of the Zealous decía 51,4 DPS y en el juego tiene 38,2; Hammer of the Grand Crusader 53,9 → 40. Forever baja 25-33% el daño de las armas con poder con hechizos (166 armas); las tablas del cliente (wowsims/gamedata) tienen el daño viejo, la base de datos de WoWSims el del juego. `scripts/lib/sim-weapon-power.js` ahora toma dmgMin/dmgMax/dps de WoWSims cuando son menores (guarda `tableDamage`, marca `damageFrom: 'wowsims'`). Parche dirigido en items.json y weapons.json (el build local de armas/equipo pierde zonas).
+- **Sim de armas a dos manos** (`enhsim2/weapons2h.js`, build de raid del sitio, raid / solo 45 s): Blackrock Slicer 1004/668, Forest Defender's Axe 1003/664, Unstoppable Force 999/666, Stormcarver 990/656, Arcanite Reaper 990/656, Treant's Bane 989/649, Malown's Slam 983/656, Hammer of the Titans 978, Thundering Hooves 978/650, Bonecrusher 972/643, Hand of the Zealous 964/645, Headmaster's Charge 962, Whiteout 959, Grand Crusader 938/623.
+- **Pendiente (a decidir):** `value()` no cuenta velocidad ni procs de arma (Bonecrusher y Thundering Hooves quedan arriba de lo que simulan; Blackrock Slicer y Malown abajo). Opción: tabla de armas simuladas como TRINKET_RAID. El addon (Data.lua) tiene el daño viejo hasta la próxima versión.
+
 ## 2026-12-03: plan de pre-raid (página y addon 0.37.0)
 
 - **Pedido del usuario:** el orden de los prebis y de lo que hay que hacer (cadena del 0.5, Reals...) anotado, y el addon al día.

@@ -264,10 +264,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 127,
-   "dmgMax": 191,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "speed": 3.1,
-   "dps": 51.29,
+   "dps": 38.24,
    "stats": {
     "stamina": 15,
     "intellect": 29,
@@ -283,7 +283,13 @@
    "numbers": "client",
    "icon": "inv_staff_29",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 127,
+    "dmgMax": 191,
+    "dps": 51.29
+   },
+   "damageFrom": "wowsims"
   },
   "816": {
    "id": 816,
@@ -700,10 +706,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 119,
-   "dmgMax": 180,
+   "dmgMin": 88,
+   "dmgMax": 133,
    "speed": 3.7,
-   "dps": 40.4,
+   "dps": 30.06,
    "stats": {
     "intellect": 20,
     "spirit": 10
@@ -718,7 +724,13 @@
    "numbers": "client",
    "icon": "inv_staff_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 119,
+    "dmgMax": 180,
+    "dps": 40.4
+   },
+   "damageFrom": "wowsims"
   },
   "880": {
    "id": 880,
@@ -1145,10 +1157,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 147,
-   "dmgMax": 221,
+   "dmgMin": 109,
+   "dmgMax": 164,
    "speed": 3.2,
-   "dps": 57.5,
+   "dps": 42.8,
    "stats": {
     "intellect": 26
    },
@@ -1161,7 +1173,13 @@
    },
    "numbers": "client",
    "icon": "inv_staff_07",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 147,
+    "dmgMax": 221,
+    "dps": 57.5
+   },
+   "damageFrom": "wowsims"
   },
   "1009": {
    "id": 1009,
@@ -1315,10 +1333,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 53,
-   "dmgMax": 80,
+   "dmgMin": 39,
+   "dmgMax": 60,
    "speed": 2.8,
-   "dps": 23.8,
+   "dps": 17.75,
    "stats": {
     "spirit": 11
    },
@@ -1333,7 +1351,13 @@
    "numbers": "client",
    "icon": "inv_staff_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 53,
+    "dmgMax": 80,
+    "dps": 23.8
+   },
+   "damageFrom": "wowsims"
   },
   "1156": {
    "id": 1156,
@@ -2946,10 +2970,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 55,
-   "dmgMax": 83,
+   "dmgMin": 40,
+   "dmgMax": 61,
    "speed": 3.6,
-   "dps": 19.2,
+   "dps": 14.21,
    "stats": {
     "stamina": 6,
     "intellect": 5
@@ -2962,7 +2986,13 @@
    },
    "numbers": "client",
    "icon": "inv_wand_04",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 55,
+    "dmgMax": 83,
+    "dps": 19.2
+   },
+   "damageFrom": "wowsims"
   },
   "1486": {
    "id": 1486,
@@ -5061,10 +5091,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 49,
-   "dmgMax": 74,
+   "dmgMin": 36,
+   "dmgMax": 55,
    "speed": 3,
-   "dps": 20.5,
+   "dps": 15.23,
    "stats": {
     "intellect": 5,
     "spirit": 6
@@ -5081,7 +5111,13 @@
    "numbers": "client",
    "icon": "inv_staff_10",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 49,
+    "dmgMax": 74,
+    "dps": 20.5
+   },
+   "damageFrom": "wowsims"
   },
   "2043": {
    "id": 2043,
@@ -5590,10 +5626,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 14,
-   "dmgMax": 28,
+   "dmgMin": 9,
+   "dmgMax": 18,
    "speed": 1.5,
-   "dps": 14,
+   "dps": 9.42,
    "stats": {},
    "equip": [
     "Equip: Increases damage done to Elementals by magical spells and effects by up to 9."
@@ -5606,7 +5642,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_05",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 14,
+    "dmgMax": 28,
+    "dps": 14
+   },
+   "damageFrom": "wowsims"
   },
   "2175": {
    "id": 2175,
@@ -5972,10 +6014,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 50,
-   "dmgMax": 94,
+   "dmgMin": 33,
+   "dmgMax": 62,
    "speed": 1.6,
-   "dps": 45,
+   "dps": 30.01,
    "stats": {
     "intellect": 13,
     "spirit": 10
@@ -5991,7 +6033,13 @@
    "numbers": "client",
    "icon": "inv_mace_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 50,
+    "dmgMax": 94,
+    "dps": 45
+   },
+   "damageFrom": "wowsims"
   },
   "2245": {
    "id": 2245,
@@ -6233,10 +6281,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 50,
-   "dmgMax": 76,
+   "dmgMin": 37,
+   "dmgMax": 57,
    "speed": 3,
-   "dps": 21,
+   "dps": 15.71,
    "stats": {
     "stamina": 9,
     "spirit": 10
@@ -6250,7 +6298,13 @@
    "numbers": "client",
    "icon": "inv_staff_31",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 50,
+    "dmgMax": 76,
+    "dps": 21
+   },
+   "damageFrom": "wowsims"
   },
   "2274": {
    "id": 2274,
@@ -6382,10 +6436,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 53,
-   "dmgMax": 80,
+   "dmgMin": 39,
+   "dmgMax": 60,
    "speed": 2.8,
-   "dps": 23.8,
+   "dps": 17.75,
    "stats": {
     "agility": 10,
     "intellect": 3
@@ -6401,7 +6455,13 @@
    "numbers": "client",
    "icon": "inv_staff_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 53,
+    "dmgMax": 80,
+    "dps": 23.8
+   },
+   "damageFrom": "wowsims"
   },
   "2281": {
    "id": 2281,
@@ -6970,10 +7030,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 46,
-   "dmgMax": 70,
+   "dmgMin": 34,
+   "dmgMax": 52,
    "speed": 2.6,
-   "dps": 22.3,
+   "dps": 16.64,
    "stats": {
     "stamina": 15
    },
@@ -6985,7 +7045,13 @@
    },
    "numbers": "client",
    "icon": "inv_staff_25",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 46,
+    "dmgMax": 70,
+    "dps": 22.3
+   },
+   "damageFrom": "wowsims"
   },
   "2564": {
    "id": 2564,
@@ -7070,10 +7136,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 18,
-   "dmgMax": 34,
+   "dmgMin": 12,
+   "dmgMax": 23,
    "speed": 1.6,
-   "dps": 16.2,
+   "dps": 10.84,
    "stats": {
     "intellect": 2,
     "spirit": 5
@@ -7087,7 +7153,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 18,
+    "dmgMax": 34,
+    "dps": 16.2
+   },
+   "damageFrom": "wowsims"
   },
   "2569": {
    "id": 2569,
@@ -7662,10 +7734,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 42,
-   "dmgMax": 78,
+   "dmgMin": 28,
+   "dmgMax": 52,
    "speed": 2.8,
-   "dps": 21.4,
+   "dps": 14.29,
    "stats": {},
    "equip": [],
    "use": [],
@@ -7676,7 +7748,13 @@
    },
    "numbers": "client",
    "icon": "inv_mace_07",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 78,
+    "dps": 21.4
+   },
+   "damageFrom": "wowsims"
   },
   "2817": {
    "id": 2817,
@@ -11518,10 +11596,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 33,
-   "dmgMax": 62,
+   "dmgMin": 22,
+   "dmgMax": 41,
    "speed": 2.6,
-   "dps": 18.3,
+   "dps": 12.24,
    "stats": {
     "stamina": 6,
     "intellect": 2
@@ -11535,7 +11613,13 @@
    "numbers": "client",
    "icon": "inv_mace_08",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 33,
+    "dmgMax": 62,
+    "dps": 18.3
+   },
+   "damageFrom": "wowsims"
   },
   "3415": {
    "id": 3415,
@@ -11548,10 +11632,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 45,
-   "dmgMax": 68,
+   "dmgMin": 33,
+   "dmgMax": 50,
    "speed": 2.6,
-   "dps": 21.7,
+   "dps": 16.18,
    "stats": {
     "stamina": 4,
     "intellect": 3,
@@ -11567,7 +11651,13 @@
    "numbers": "client",
    "icon": "inv_staff_32",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 68,
+    "dps": 21.7
+   },
+   "damageFrom": "wowsims"
   },
   "3416": {
    "id": 3416,
@@ -15923,10 +16013,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 65,
-   "dmgMax": 99,
+   "dmgMin": 48,
+   "dmgMax": 73,
    "speed": 2.3,
-   "dps": 35.7,
+   "dps": 26.55,
    "stats": {
     "intellect": 8,
     "spirit": 15
@@ -15940,7 +16030,13 @@
    "numbers": "client",
    "icon": "inv_staff_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 65,
+    "dmgMax": 99,
+    "dps": 35.7
+   },
+   "damageFrom": "wowsims"
   },
   "4135": {
    "id": 4135,
@@ -22034,10 +22130,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 42,
-   "dmgMax": 64,
+   "dmgMin": 31,
+   "dmgMax": 48,
    "speed": 2.7,
-   "dps": 19.6,
+   "dps": 14.73,
    "stats": {
     "stamina": 8,
     "spirit": 8
@@ -22052,7 +22148,13 @@
    "numbers": "client",
    "icon": "inv_throwingaxe_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 64,
+    "dps": 19.6
+   },
+   "damageFrom": "wowsims"
   },
   "5195": {
    "id": 5195,
@@ -22169,10 +22271,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 45,
-   "dmgMax": 69,
+   "dmgMin": 34,
+   "dmgMax": 51,
    "speed": 3,
-   "dps": 19,
+   "dps": 14.21,
    "stats": {
     "stamina": 8
    },
@@ -22185,7 +22287,13 @@
    "numbers": "client",
    "icon": "inv_staff_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 69,
+    "dps": 19
+   },
+   "damageFrom": "wowsims"
   },
   "5202": {
    "id": 5202,
@@ -25994,10 +26102,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 50,
-   "dmgMax": 76,
+   "dmgMin": 37,
+   "dmgMax": 56,
    "speed": 2.9,
-   "dps": 21.7,
+   "dps": 16.18,
    "stats": {
     "stamina": 5,
     "spirit": 12
@@ -26012,7 +26120,13 @@
    "numbers": "client",
    "icon": "inv_staff_27",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 50,
+    "dmgMax": 76,
+    "dps": 21.7
+   },
+   "damageFrom": "wowsims"
   },
   "6319": {
    "id": 6319,
@@ -28202,10 +28316,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 47,
-   "dmgMax": 71,
+   "dmgMin": 35,
+   "dmgMax": 53,
    "speed": 2.9,
-   "dps": 20.3,
+   "dps": 15.23,
    "stats": {
     "agility": 7,
     "stamina": 7,
@@ -28220,7 +28334,13 @@
    "numbers": "client",
    "icon": "inv_staff_04",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 47,
+    "dmgMax": 71,
+    "dps": 20.3
+   },
+   "damageFrom": "wowsims"
   },
   "6511": {
    "id": 6511,
@@ -30034,10 +30154,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 45,
-   "dmgMax": 69,
+   "dmgMin": 34,
+   "dmgMax": 51,
    "speed": 2.9,
-   "dps": 19.7,
+   "dps": 14.73,
    "stats": {
     "stamina": 2,
     "spirit": 5
@@ -30052,7 +30172,13 @@
    "numbers": "client",
    "icon": "inv_staff_25",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 69,
+    "dps": 19.7
+   },
+   "damageFrom": "wowsims"
   },
   "6632": {
    "id": 6632,
@@ -30583,10 +30709,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 76,
-   "dmgMax": 115,
+   "dmgMin": 56,
+   "dmgMax": 85,
    "speed": 3.3,
-   "dps": 28.9,
+   "dps": 21.57,
    "stats": {
     "stamina": 6,
     "spirit": 16
@@ -30601,7 +30727,13 @@
    "numbers": "client",
    "icon": "inv_staff_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 76,
+    "dmgMax": 115,
+    "dps": 28.9
+   },
+   "damageFrom": "wowsims"
   },
   "6690": {
    "id": 6690,
@@ -30639,10 +30771,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 24,
-   "dmgMax": 45,
+   "dmgMin": 16,
+   "dmgMax": 30,
    "speed": 1.5,
-   "dps": 23,
+   "dps": 15.47,
    "stats": {
     "stamina": 6,
     "spirit": 4
@@ -30656,7 +30788,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 24,
+    "dmgMax": 45,
+    "dps": 23
+   },
+   "damageFrom": "wowsims"
   },
   "6692": {
    "id": 6692,
@@ -37497,10 +37635,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 94,
-   "dmgMax": 142,
+   "dmgMin": 70,
+   "dmgMax": 105,
    "speed": 3.4,
-   "dps": 34.7,
+   "dps": 25.84,
    "stats": {
     "stamina": 10,
     "intellect": 6,
@@ -37516,7 +37654,13 @@
    "numbers": "client",
    "icon": "inv_wand_04",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 94,
+    "dmgMax": 142,
+    "dps": 34.7
+   },
+   "damageFrom": "wowsims"
   },
   "7714": {
    "id": 7714,
@@ -37529,10 +37673,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 26,
-   "dmgMax": 49,
+   "dmgMin": 17,
+   "dmgMax": 32,
    "speed": 1.4,
-   "dps": 26.8,
+   "dps": 17.82,
    "stats": {
     "intellect": 8,
     "spirit": 3
@@ -37546,7 +37690,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 26,
+    "dmgMax": 49,
+    "dps": 26.8
+   },
+   "damageFrom": "wowsims"
   },
   "7717": {
    "id": 7717,
@@ -37666,10 +37816,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 56,
-   "dmgMax": 105,
+   "dmgMin": 37,
+   "dmgMax": 70,
    "speed": 2.7,
-   "dps": 29.8,
+   "dps": 19.94,
    "stats": {
     "stamina": 7,
     "spirit": 8
@@ -37684,7 +37834,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 56,
+    "dmgMax": 105,
+    "dps": 29.8
+   },
+   "damageFrom": "wowsims"
   },
   "7722": {
    "id": 7722,
@@ -38279,10 +38435,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 80,
-   "dmgMax": 121,
+   "dmgMin": 60,
+   "dmgMax": 90,
    "speed": 3.1,
-   "dps": 32.4,
+   "dps": 24.22,
    "stats": {
     "stamina": 17
    },
@@ -38294,7 +38450,13 @@
    },
    "numbers": "client",
    "icon": "inv_wand_07",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 80,
+    "dmgMax": 121,
+    "dps": 32.4
+   },
+   "damageFrom": "wowsims"
   },
   "7759": {
    "id": 7759,
@@ -43204,10 +43366,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 48,
-   "dmgMax": 91,
+   "dmgMin": 32,
+   "dmgMax": 60,
    "speed": 2.2,
-   "dps": 31.6,
+   "dps": 21.13,
    "stats": {},
    "equip": [
     "Equip: Chance on harmful spell cast to blast a target for 64 to 90 Fire damage. (100ms cooldown)"
@@ -43220,7 +43382,13 @@
    "numbers": "client",
    "icon": "inv_hammer_17",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 48,
+    "dmgMax": 91,
+    "dps": 31.6
+   },
+   "damageFrom": "wowsims"
   },
   "9420": {
    "id": 9420,
@@ -43645,10 +43813,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 59,
-   "dmgMax": 90,
+   "dmgMin": 44,
+   "dmgMax": 67,
    "speed": 2.8,
-   "dps": 26.6,
+   "dps": 19.91,
    "stats": {},
    "equip": [
     "Equip: Underwater Breath lasts 50% longer than normal."
@@ -43661,7 +43829,13 @@
    "numbers": "client",
    "icon": "inv_staff_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 59,
+    "dmgMax": 90,
+    "dps": 26.6
+   },
+   "damageFrom": "wowsims"
   },
   "9453": {
    "id": 9453,
@@ -43747,10 +43921,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 37,
-   "dmgMax": 69,
+   "dmgMin": 24,
+   "dmgMax": 46,
    "speed": 2.3,
-   "dps": 23,
+   "dps": 15.47,
    "stats": {
     "stamina": 3,
     "spirit": 7
@@ -43765,7 +43939,13 @@
    "numbers": "client",
    "icon": "inv_mace_08",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 37,
+    "dmgMax": 69,
+    "dps": 23
+   },
+   "damageFrom": "wowsims"
   },
   "9458": {
    "id": 9458,
@@ -44123,10 +44303,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 75,
-   "dmgMax": 114,
+   "dmgMin": 56,
+   "dmgMax": 85,
    "speed": 2.3,
-   "dps": 41.1,
+   "dps": 30.63,
    "stats": {
     "spirit": 18
    },
@@ -44138,7 +44318,13 @@
    },
    "numbers": "client",
    "icon": "inv_staff_31",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 75,
+    "dmgMax": 114,
+    "dps": 41.1
+   },
+   "damageFrom": "wowsims"
   },
   "9484": {
    "id": 9484,
@@ -44539,10 +44725,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 80,
-   "dmgMax": 121,
+   "dmgMin": 59,
+   "dmgMax": 90,
    "speed": 2.7,
-   "dps": 37.2,
+   "dps": 27.76,
    "stats": {
     "stamina": 6,
     "intellect": 17
@@ -44556,7 +44742,13 @@
    "numbers": "client",
    "icon": "inv_wand_11",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 80,
+    "dmgMax": 121,
+    "dps": 37.2
+   },
+   "damageFrom": "wowsims"
   },
   "9533": {
    "id": 9533,
@@ -45855,10 +46047,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 115,
-   "dmgMax": 173,
+   "dmgMin": 85,
+   "dmgMax": 128,
    "speed": 3.7,
-   "dps": 38.9,
+   "dps": 28.91,
    "stats": {
     "stamina": 7,
     "intellect": 18
@@ -45872,7 +46064,13 @@
    "numbers": "client",
    "icon": "inv_staff_25",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 115,
+    "dmgMax": 173,
+    "dps": 38.9
+   },
+   "damageFrom": "wowsims"
   },
   "9684": {
    "id": 9684,
@@ -58830,10 +59028,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 92,
-   "dmgMax": 139,
+   "dmgMin": 68,
+   "dmgMax": 103,
    "speed": 3.1,
-   "dps": 37.3,
+   "dps": 27.76,
    "stats": {
     "intellect": 5,
     "spirit": 18
@@ -58847,7 +59045,13 @@
    "numbers": "client",
    "icon": "inv_staff_27",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 92,
+    "dmgMax": 139,
+    "dps": 37.3
+   },
+   "damageFrom": "wowsims"
   },
   "10827": {
    "id": 10827,
@@ -59102,10 +59306,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 126,
-   "dmgMax": 190,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "speed": 3.4,
-   "dps": 46.5,
+   "dps": 34.69,
    "stats": {
     "stamina": 16,
     "spirit": 16
@@ -59121,7 +59325,13 @@
    "numbers": "client",
    "icon": "inv_staff_32",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 126,
+    "dmgMax": 190,
+    "dps": 46.5
+   },
+   "damageFrom": "wowsims"
   },
   "10846": {
    "id": 10846,
@@ -60473,10 +60683,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 106,
-   "dmgMax": 160,
+   "dmgMin": 79,
+   "dmgMax": 119,
    "speed": 2.9,
-   "dps": 45.9,
+   "dps": 34.1,
    "stats": {
     "stamina": 10,
     "intellect": 12
@@ -60493,7 +60703,13 @@
    "numbers": "client",
    "icon": "inv_staff_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 106,
+    "dmgMax": 160,
+    "dps": 45.9
+   },
+   "damageFrom": "wowsims"
   },
   "11755": {
    "id": 11755,
@@ -61293,10 +61509,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 88,
-   "dmgMax": 133,
+   "dmgMin": 65,
+   "dmgMax": 99,
    "speed": 3.1,
-   "dps": 35.6,
+   "dps": 26.55,
    "stats": {
     "stamina": 4,
     "spirit": 17
@@ -61310,7 +61526,13 @@
    "numbers": "client",
    "icon": "inv_staff_11",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 88,
+    "dmgMax": 133,
+    "dps": 35.6
+   },
+   "damageFrom": "wowsims"
   },
   "11858": {
    "id": 11858,
@@ -62135,10 +62357,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 39,
-   "dmgMax": 74,
+   "dmgMin": 26,
+   "dmgMax": 49,
    "speed": 1.5,
-   "dps": 37.7,
+   "dps": 25.14,
    "stats": {
     "stamina": 12
    },
@@ -62151,7 +62373,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 39,
+    "dmgMax": 74,
+    "dps": 37.7
+   },
+   "damageFrom": "wowsims"
   },
   "11923": {
    "id": 11923,
@@ -62164,10 +62392,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 71,
-   "dmgMax": 132,
+   "dmgMin": 47,
+   "dmgMax": 88,
    "speed": 2.7,
-   "dps": 37.6,
+   "dps": 25.14,
    "stats": {},
    "equip": [
     "Equip: Dying heals all party members within 40 yds for 1082 to 1270."
@@ -62181,7 +62409,13 @@
    "numbers": "client",
    "icon": "inv_hammer_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 71,
+    "dmgMax": 132,
+    "dps": 37.6
+   },
+   "damageFrom": "wowsims"
   },
   "11924": {
    "id": 11924,
@@ -62380,10 +62614,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 133,
-   "dmgMax": 200,
+   "dmgMin": 99,
+   "dmgMax": 149,
    "speed": 3.3,
-   "dps": 50.5,
+   "dps": 37.63,
    "stats": {
     "stamina": 11,
     "spirit": 10
@@ -62399,7 +62633,13 @@
    "numbers": "client",
    "icon": "inv_staff_30",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 133,
+    "dmgMax": 200,
+    "dps": 50.5
+   },
+   "damageFrom": "wowsims"
   },
   "11933": {
    "id": 11933,
@@ -65726,10 +65966,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 131,
-   "dmgMax": 197,
+   "dmgMin": 97,
+   "dmgMax": 146,
    "speed": 3.4,
-   "dps": 48.2,
+   "dps": 35.87,
    "stats": {
     "stamina": 20,
     "intellect": 17
@@ -65745,7 +65985,13 @@
    "numbers": "client",
    "icon": "inv_wand_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 131,
+    "dmgMax": 197,
+    "dps": 48.2
+   },
+   "damageFrom": "wowsims"
   },
   "12542": {
    "id": 12542,
@@ -70339,10 +70585,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 87,
-   "dmgMax": 132,
+   "dmgMin": 65,
+   "dmgMax": 98,
    "speed": 2.1,
-   "dps": 52.1,
+   "dps": 38.85,
    "stats": {
     "stamina": 12,
     "intellect": 25
@@ -70357,7 +70603,13 @@
    "numbers": "client",
    "icon": "inv_staff_29",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 87,
+    "dmgMax": 132,
+    "dps": 52.1
+   },
+   "damageFrom": "wowsims"
   },
   "13164": {
    "id": 13164,
@@ -71163,10 +71415,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 127,
-   "dmgMax": 191,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "speed": 3,
-   "dps": 53,
+   "dps": 39.48,
    "stats": {
     "stamina": 6,
     "intellect": 30,
@@ -71184,7 +71436,13 @@
    "numbers": "client",
    "icon": "inv_staff_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 127,
+    "dmgMax": 191,
+    "dps": 53
+   },
+   "damageFrom": "wowsims"
   },
   "13252": {
    "id": 13252,
@@ -71680,10 +71938,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 69,
-   "dmgMax": 129,
+   "dmgMin": 46,
+   "dmgMax": 86,
    "speed": 2.4,
-   "dps": 41.2,
+   "dps": 27.66,
    "stats": {
     "stamina": 5
    },
@@ -71695,7 +71953,13 @@
    },
    "numbers": "client",
    "icon": "inv_mace_07",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 69,
+    "dmgMax": 129,
+    "dps": 41.2
+   },
+   "damageFrom": "wowsims"
   },
   "13353": {
    "id": 13353,
@@ -71786,10 +72050,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 43,
-   "dmgMax": 81,
+   "dmgMin": 29,
+   "dmgMax": 54,
    "speed": 1.5,
-   "dps": 41.3,
+   "dps": 27.66,
    "stats": {
     "stamina": 6,
     "intellect": 10,
@@ -71805,7 +72069,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 43,
+    "dmgMax": 81,
+    "dps": 41.3
+   },
+   "damageFrom": "wowsims"
   },
   "13368": {
    "id": 13368,
@@ -73452,10 +73722,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 135,
-   "dmgMax": 204,
+   "dmgMin": 100,
+   "dmgMax": 151,
    "speed": 2.9,
-   "dps": 58.4,
+   "dps": 43.51,
    "stats": {
     "stamina": 30,
     "spirit": 20
@@ -73471,7 +73741,13 @@
    "numbers": "client",
    "icon": "inv_jewelry_talisman_12",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 135,
+    "dmgMax": 204,
+    "dps": 58.4
+   },
+   "damageFrom": "wowsims"
   },
   "13944": {
    "id": 13944,
@@ -73774,10 +74050,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 45,
-   "dmgMax": 85,
+   "dmgMin": 30,
+   "dmgMax": 57,
    "speed": 1.6,
-   "dps": 40.6,
+   "dps": 27.23,
    "stats": {
     "intellect": 8
    },
@@ -73790,7 +74066,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_25",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 85,
+    "dps": 40.6
+   },
+   "damageFrom": "wowsims"
   },
   "13965": {
    "id": 13965,
@@ -93719,10 +94001,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 12,
-   "dmgMax": 24,
+   "dmgMin": 8,
+   "dmgMax": 16,
    "speed": 1.5,
-   "dps": 12,
+   "dps": 8.23,
    "stats": {
     "stamina": 4
    },
@@ -93736,7 +94018,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_05",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 12,
+    "dmgMax": 24,
+    "dps": 12
+   },
+   "damageFrom": "wowsims"
   },
   "15444": {
    "id": 15444,
@@ -93749,10 +94037,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 42,
-   "dmgMax": 64,
+   "dmgMin": 31,
+   "dmgMax": 47,
    "speed": 3.3,
-   "dps": 16.1,
+   "dps": 11.93,
    "stats": {
     "agility": 6,
     "intellect": 6
@@ -93766,7 +94054,13 @@
    "numbers": "client",
    "icon": "inv_staff_goldfeathered_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 64,
+    "dps": 16.1
+   },
+   "damageFrom": "wowsims"
   },
   "15445": {
    "id": 15445,
@@ -99364,10 +99658,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 98,
-   "dmgMax": 148,
+   "dmgMin": 73,
+   "dmgMax": 110,
    "speed": 2.4,
-   "dps": 51.2,
+   "dps": 38.24,
    "stats": {
     "intellect": 12,
     "spirit": 29
@@ -99381,7 +99675,13 @@
    "numbers": "client",
    "icon": "inv_staff_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 98,
+    "dmgMax": 148,
+    "dps": 51.2
+   },
+   "damageFrom": "wowsims"
   },
   "15855": {
    "id": 15855,
@@ -99566,10 +99866,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 36,
-   "dmgMax": 67,
+   "dmgMin": 24,
+   "dmgMax": 45,
    "speed": 1.6,
-   "dps": 32.2,
+   "dps": 21.52,
    "stats": {
     "intellect": 8,
     "spirit": 5
@@ -99583,7 +99883,13 @@
    "numbers": "client",
    "icon": "inv_mace_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 36,
+    "dmgMax": 67,
+    "dps": 32.2
+   },
+   "damageFrom": "wowsims"
   },
   "15864": {
    "id": 15864,
@@ -104962,10 +105268,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 94,
-   "dmgMax": 142,
+   "dmgMin": 70,
+   "dmgMax": 106,
    "speed": 2.5,
-   "dps": 47.2,
+   "dps": 35.28,
    "stats": {
     "stamina": 20,
     "intellect": 15
@@ -104979,7 +105285,13 @@
    "numbers": "client",
    "icon": "inv_staff_10",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 94,
+    "dmgMax": 142,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   "17005": {
    "id": 17005,
@@ -106227,10 +106539,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 40,
-   "dmgMax": 75,
+   "dmgMin": 26,
+   "dmgMax": 50,
    "speed": 1.6,
-   "dps": 35.9,
+   "dps": 23.93,
    "stats": {
     "intellect": 11
    },
@@ -106245,7 +106557,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 75,
+    "dps": 35.9
+   },
+   "damageFrom": "wowsims"
   },
   "17713": {
    "id": 17713,
@@ -106676,10 +106994,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 139,
-   "dmgMax": 209,
+   "dmgMin": 103,
+   "dmgMax": 156,
    "speed": 3.8,
-   "dps": 45.8,
+   "dps": 34.1,
    "stats": {},
    "equip": [],
    "use": [],
@@ -106692,7 +107010,13 @@
    "numbers": "client",
    "icon": "inv_staff_goldfeathered_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 139,
+    "dmgMax": 209,
+    "dps": 45.8
+   },
+   "damageFrom": "wowsims"
   },
   "17744": {
    "id": 17744,
@@ -107714,10 +108038,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "speed": 2.4,
-   "dps": 39.4,
+   "dps": 26.37,
    "stats": {
     "stamina": 10
    },
@@ -107731,7 +108055,13 @@
    "numbers": "client",
    "icon": "inv_hammer_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   "18082": {
    "id": 18082,
@@ -107744,10 +108074,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 90,
-   "dmgMax": 136,
+   "dmgMin": 67,
+   "dmgMax": 101,
    "speed": 2.7,
-   "dps": 41.9,
+   "dps": 31.21,
    "stats": {
     "stamina": 10,
     "intellect": 10
@@ -107763,7 +108093,13 @@
    "numbers": "client",
    "icon": "inv_staff_10",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 90,
+    "dmgMax": 136,
+    "dps": 41.9
+   },
+   "damageFrom": "wowsims"
   },
   "18083": {
    "id": 18083,
@@ -108348,10 +108684,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 111,
-   "dmgMax": 167,
+   "dmgMin": 82,
+   "dmgMax": 124,
    "speed": 2.8,
-   "dps": 49.6,
+   "dps": 37.04,
    "stats": {
     "stamina": 8,
     "intellect": 18,
@@ -108368,7 +108704,13 @@
    "numbers": "client",
    "icon": "inv_staff_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 111,
+    "dmgMax": 167,
+    "dps": 49.6
+   },
+   "damageFrom": "wowsims"
   },
   "18314": {
    "id": 18314,
@@ -108509,10 +108851,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 62,
-   "dmgMax": 116,
+   "dmgMin": 41,
+   "dmgMax": 78,
    "speed": 2.3,
-   "dps": 38.7,
+   "dps": 25.95,
    "stats": {
     "intellect": 5
    },
@@ -108527,7 +108869,13 @@
    "numbers": "client",
    "icon": "inv_mace_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 62,
+    "dmgMax": 116,
+    "dps": 38.7
+   },
+   "damageFrom": "wowsims"
   },
   "18322": {
    "id": 18322,
@@ -108939,10 +109287,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 125,
-   "dmgMax": 188,
+   "dmgMin": 93,
+   "dmgMax": 140,
    "speed": 3,
-   "dps": 52.2,
+   "dps": 38.85,
    "stats": {
     "intellect": 24,
     "armor": 110
@@ -108957,7 +109305,13 @@
    "numbers": "client",
    "icon": "inv_staff_08",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 125,
+    "dmgMax": 188,
+    "dps": 52.2
+   },
+   "damageFrom": "wowsims"
   },
   "18367": {
    "id": 18367,
@@ -109100,10 +109454,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 40,
-   "dmgMax": 74,
+   "dmgMin": 26,
+   "dmgMax": 50,
    "speed": 1.4,
-   "dps": 40.7,
+   "dps": 27.23,
    "stats": {
     "stamina": 15
    },
@@ -109115,7 +109469,13 @@
    },
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 74,
+    "dps": 40.7
+   },
+   "damageFrom": "wowsims"
   },
   "18373": {
    "id": 18373,
@@ -110734,10 +111094,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 39,
-   "dmgMax": 74,
+   "dmgMin": 26,
+   "dmgMax": 49,
    "speed": 1.5,
-   "dps": 37.7,
+   "dps": 25.14,
    "stats": {
     "stamina": 5,
     "intellect": 6,
@@ -110754,7 +111114,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_21",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 39,
+    "dmgMax": 74,
+    "dps": 37.7
+   },
+   "damageFrom": "wowsims"
   },
   "18494": {
    "id": 18494,
@@ -111460,10 +111826,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 116,
-   "dmgMax": 175,
+   "dmgMin": 86,
+   "dmgMax": 130,
    "speed": 2.7,
-   "dps": 53.9,
+   "dps": 40.11,
    "stats": {
     "stamina": 14,
     "intellect": 20,
@@ -111479,7 +111845,13 @@
    "numbers": "client",
    "icon": "inv_staff_32",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 116,
+    "dmgMax": 175,
+    "dps": 53.9
+   },
+   "damageFrom": "wowsims"
   },
   "18535": {
    "id": 18535,
@@ -112671,10 +113043,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 116,
-   "dmgMax": 175,
+   "dmgMin": 86,
+   "dmgMax": 130,
    "speed": 2.7,
-   "dps": 53.9,
+   "dps": 40.11,
    "stats": {
     "stamina": 10,
     "intellect": 26,
@@ -112690,7 +113062,13 @@
    "numbers": "client",
    "icon": "inv_hammer_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 116,
+    "dmgMax": 175,
+    "dps": 53.9
+   },
+   "damageFrom": "wowsims"
   },
   "18720": {
    "id": 18720,
@@ -114346,10 +114724,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 185,
-   "dmgMax": 279,
+   "dmgMin": 138,
+   "dmgMax": 207,
    "speed": 3,
-   "dps": 77.3,
+   "dps": 57.63,
    "stats": {
     "stamina": 41,
     "intellect": 23,
@@ -114364,7 +114742,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_elfskull_01",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 185,
+    "dmgMax": 279,
+    "dps": 77.3
+   },
+   "damageFrom": "wowsims"
   },
   "18875": {
    "id": 18875,
@@ -115471,10 +115855,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 102,
+   "dmgMax": 154,
    "speed": 3.1,
-   "dps": 55.6,
+   "dps": 41.42,
    "stats": {
     "intellect": 25,
     "stamina": 25
@@ -115488,7 +115872,13 @@
    "numbers": "client",
    "icon": "inv_staff_30",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 55.6
+   },
+   "damageFrom": "wowsims"
   },
   "19102": {
    "id": 19102,
@@ -115501,10 +115891,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 102,
+   "dmgMax": 154,
    "speed": 3.1,
-   "dps": 55.6,
+   "dps": 41.42,
    "stats": {
     "intellect": 25,
     "stamina": 25
@@ -115518,7 +115908,13 @@
    "numbers": "client",
    "icon": "inv_staff_20",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 55.6
+   },
+   "damageFrom": "wowsims"
   },
   "19103": {
    "id": 19103,
@@ -121226,10 +121622,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 165,
-   "dmgMax": 248,
+   "dmgMin": 122,
+   "dmgMax": 184,
    "speed": 3.3,
-   "dps": 62.6,
+   "dps": 46.55,
    "stats": {
     "stamina": 10,
     "intellect": 10
@@ -121245,7 +121641,13 @@
    "numbers": "client",
    "icon": "inv_staff_33",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 165,
+    "dmgMax": 248,
+    "dps": 62.6
+   },
+   "damageFrom": "wowsims"
   },
   "19885": {
    "id": 19885,
@@ -122874,10 +123276,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 31,
-   "dmgMax": 59,
+   "dmgMin": 21,
+   "dmgMax": 39,
    "speed": 1.3,
-   "dps": 34.6,
+   "dps": 23.12,
    "stats": {
     "intellect": 4
    },
@@ -122892,7 +123294,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 31,
+    "dmgMax": 59,
+    "dps": 34.6
+   },
+   "damageFrom": "wowsims"
   },
   "20037": {
    "id": 20037,
@@ -123382,10 +123790,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 153,
-   "dmgMax": 231,
+   "dmgMin": 114,
+   "dmgMax": 172,
    "speed": 3.4,
-   "dps": 56.5,
+   "dps": 42.09,
    "stats": {
     "intellect": 15,
     "stamina": 18,
@@ -123401,7 +123809,13 @@
    "numbers": "client",
    "icon": "inv_wand_04",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 153,
+    "dmgMax": 231,
+    "dps": 56.5
+   },
+   "damageFrom": "wowsims"
   },
   "20070": {
    "id": 20070,
@@ -123414,10 +123828,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 51,
-   "dmgMax": 96,
+   "dmgMin": 34,
+   "dmgMax": 64,
    "speed": 1.7,
-   "dps": 43.2,
+   "dps": 29.03,
    "stats": {
     "stamina": 8,
     "armor": 30
@@ -123432,7 +123846,13 @@
    "numbers": "client",
    "icon": "inv_sword_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 51,
+    "dmgMax": 96,
+    "dps": 43.2
+   },
+   "damageFrom": "wowsims"
   },
   "20071": {
    "id": 20071,
@@ -125906,10 +126326,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 51,
-   "dmgMax": 96,
+   "dmgMin": 34,
+   "dmgMax": 64,
    "speed": 1.7,
-   "dps": 43.2,
+   "dps": 29.03,
    "stats": {
     "stamina": 8,
     "armor": 30
@@ -125924,7 +126344,13 @@
    "numbers": "client",
    "icon": "inv_sword_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 51,
+    "dmgMax": 96,
+    "dps": 43.2
+   },
+   "damageFrom": "wowsims"
   },
   "20215": {
    "id": 20215,
@@ -126066,10 +126492,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 153,
-   "dmgMax": 231,
+   "dmgMin": 114,
+   "dmgMax": 172,
    "speed": 3.4,
-   "dps": 56.5,
+   "dps": 42.09,
    "stats": {
     "intellect": 15,
     "stamina": 18,
@@ -126085,7 +126511,13 @@
    "numbers": "client",
    "icon": "inv_wand_04",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 153,
+    "dmgMax": 231,
+    "dps": 56.5
+   },
+   "damageFrom": "wowsims"
   },
   "20238": {
    "id": 20238,
@@ -129170,10 +129602,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 118,
-   "dmgMax": 178,
+   "dmgMin": 88,
+   "dmgMax": 133,
    "speed": 3.3,
-   "dps": 44.8,
+   "dps": 33.52,
    "stats": {
     "stamina": 19,
     "intellect": 16
@@ -129187,7 +129619,13 @@
    },
    "numbers": "client",
    "icon": "inv_sword_48",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 118,
+    "dmgMax": 178,
+    "dps": 44.8
+   },
+   "damageFrom": "wowsims"
   },
   "20537": {
    "id": 20537,
@@ -129293,10 +129731,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 90,
-   "dmgMax": 135,
+   "dmgMin": 67,
+   "dmgMax": 101,
    "speed": 2.5,
-   "dps": 45,
+   "dps": 33.52,
    "stats": {
     "strength": 10,
     "stamina": 10,
@@ -129313,7 +129751,13 @@
    "numbers": "client",
    "icon": "inv_staff_goldfeathered_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 90,
+    "dmgMax": 135,
+    "dps": 45
+   },
+   "damageFrom": "wowsims"
   },
   "20575": {
    "id": 20575,
@@ -130146,10 +130590,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 44,
-   "dmgMax": 83,
+   "dmgMin": 29,
+   "dmgMax": 55,
    "speed": 1.8,
-   "dps": 35.3,
+   "dps": 23.52,
    "stats": {
     "intellect": 3
    },
@@ -130163,7 +130607,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_20",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 44,
+    "dmgMax": 83,
+    "dps": 35.3
+   },
+   "damageFrom": "wowsims"
   },
   "20648": {
    "id": 20648,
@@ -131424,10 +131874,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 131,
-   "dmgMax": 197,
+   "dmgMin": 97,
+   "dmgMax": 146,
    "speed": 3.4,
-   "dps": 48.2,
+   "dps": 35.87,
    "stats": {
     "stamina": 11,
     "intellect": 22
@@ -131441,7 +131891,13 @@
    "numbers": "client",
    "icon": "inv_staff_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 131,
+    "dmgMax": 197,
+    "dps": 48.2
+   },
+   "damageFrom": "wowsims"
   },
   "21115": {
    "id": 21115,
@@ -132534,10 +132990,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 189,
-   "dmgMax": 284,
+   "dmgMin": 140,
+   "dmgMax": 211,
    "speed": 3,
-   "dps": 78.8,
+   "dps": 58.69,
    "stats": {
     "stamina": 32,
     "intellect": 33
@@ -132553,7 +133009,13 @@
    "numbers": "client",
    "icon": "inv_staff_20",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 189,
+    "dmgMax": 284,
+    "dps": 78.8
+   },
+   "damageFrom": "wowsims"
   },
   "21275": {
    "id": 21275,
@@ -132566,10 +133028,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 189,
-   "dmgMax": 284,
+   "dmgMin": 140,
+   "dmgMax": 211,
    "speed": 3,
-   "dps": 78.8,
+   "dps": 58.69,
    "stats": {
     "stamina": 23,
     "intellect": 24
@@ -132585,7 +133047,13 @@
    "numbers": "client",
    "icon": "inv_staff_20",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 189,
+    "dmgMax": 284,
+    "dps": 78.8
+   },
+   "damageFrom": "wowsims"
   },
   "21276": {
    "id": 21276,
@@ -132999,10 +133467,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 62,
-   "dmgMax": 137,
+   "dmgMin": 33,
+   "dmgMax": 83,
    "speed": 2.4,
-   "dps": 41.5,
+   "dps": 34.43,
    "stats": {
     "strength": 7,
     "stamina": 10,
@@ -133018,7 +133486,13 @@
    "icon": "inv_mace22",
    "set": 502,
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 62,
+    "dmgMax": 137,
+    "dps": 41.5
+   },
+   "damageFrom": "wowsims"
   },
   "21399": {
    "id": 21399,
@@ -134318,10 +134792,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 72,
-   "dmgMax": 135,
+   "dmgMin": 48,
+   "dmgMax": 90,
    "speed": 1.8,
-   "dps": 57.5,
+   "dps": 38.33,
    "stats": {
     "stamina": 9,
     "intellect": 14,
@@ -134337,7 +134811,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_29",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 72,
+    "dmgMax": 135,
+    "dps": 57.5
+   },
+   "damageFrom": "wowsims"
   },
   "21524": {
    "id": 21524,
@@ -136953,10 +137433,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 83,
-   "dmgMax": 156,
+   "dmgMin": 55,
+   "dmgMax": 104,
    "speed": 1.8,
-   "dps": 66.4,
+   "dps": 44.43,
    "stats": {
     "stamina": 10,
     "intellect": 19
@@ -136972,7 +137452,13 @@
    "numbers": "client",
    "icon": "inv_mace22",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 156,
+    "dps": 66.4
+   },
+   "damageFrom": "wowsims"
   },
   "21856": {
    "id": 21856,
@@ -139341,10 +139827,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 47,
-   "dmgMax": 88,
+   "dmgMin": 31,
+   "dmgMax": 59,
    "speed": 1.8,
-   "dps": 37.5,
+   "dps": 25.14,
    "stats": {
     "intellect": 5
    },
@@ -139356,7 +139842,13 @@
    },
    "numbers": "client",
    "icon": "inv_spear_01",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 47,
+    "dmgMax": 88,
+    "dps": 37.5
+   },
+   "damageFrom": "wowsims"
   },
   "22267": {
    "id": 22267,
@@ -139574,10 +140066,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 75,
-   "dmgMax": 141,
+   "dmgMin": 50,
+   "dmgMax": 94,
    "speed": 2.7,
-   "dps": 40,
+   "dps": 26.8,
    "stats": {
     "stamina": 5
    },
@@ -139592,7 +140084,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 75,
+    "dmgMax": 141,
+    "dps": 40
+   },
+   "damageFrom": "wowsims"
   },
   "22317": {
    "id": 22317,
@@ -139864,10 +140362,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 99,
    "speed": 2.1,
-   "dps": 53.1,
+   "dps": 39.48,
    "stats": {
     "stamina": 21,
     "intellect": 26
@@ -139882,7 +140380,13 @@
    "numbers": "client",
    "icon": "inv_hammer_04",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 53.1
+   },
+   "damageFrom": "wowsims"
   },
   "22334": {
    "id": 22334,
@@ -139922,10 +140426,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 90,
-   "dmgMax": 136,
+   "dmgMin": 67,
+   "dmgMax": 101,
    "speed": 2.1,
-   "dps": 53.8,
+   "dps": 40.11,
    "stats": {
     "stamina": 21,
     "intellect": 21
@@ -139940,7 +140444,13 @@
    "numbers": "client",
    "icon": "inv_staff_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 90,
+    "dmgMax": 136,
+    "dps": 53.8
+   },
+   "damageFrom": "wowsims"
   },
   "22336": {
    "id": 22336,
@@ -140184,10 +140694,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 44,
-   "dmgMax": 84,
+   "dmgMin": 29,
+   "dmgMax": 56,
    "speed": 1.5,
-   "dps": 42.7,
+   "dps": 28.56,
    "stats": {
     "stamina": 13
    },
@@ -140200,7 +140710,13 @@
    "numbers": "client",
    "icon": "inv_sword_21",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 44,
+    "dmgMax": 84,
+    "dps": 42.7
+   },
+   "damageFrom": "wowsims"
   },
   "22380": {
    "id": 22380,
@@ -140213,10 +140729,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 53,
-   "dmgMax": 100,
+   "dmgMin": 35,
+   "dmgMax": 67,
    "speed": 1.8,
-   "dps": 42.5,
+   "dps": 28.56,
    "stats": {
     "intellect": 6
    },
@@ -140230,7 +140746,13 @@
    "numbers": "client",
    "icon": "inv_hammer_05",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 53,
+    "dmgMax": 100,
+    "dps": 42.5
+   },
+   "damageFrom": "wowsims"
   },
   "22384": {
    "id": 22384,
@@ -140276,10 +140798,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 99,
    "speed": 2.1,
-   "dps": 53.1,
+   "dps": 39.48,
    "stats": {
     "stamina": 15,
     "intellect": 15,
@@ -140295,7 +140817,13 @@
    "numbers": "client",
    "icon": "inv_staff_29",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 53.1
+   },
+   "damageFrom": "wowsims"
   },
   "22395": {
    "id": 22395,
@@ -140434,10 +140962,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 87,
-   "dmgMax": 132,
+   "dmgMin": 65,
+   "dmgMax": 98,
    "speed": 2.1,
-   "dps": 52.1,
+   "dps": 38.85,
    "stats": {
     "spirit": 12
    },
@@ -140452,7 +140980,13 @@
    "numbers": "client",
    "icon": "inv_staff_23",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 87,
+    "dmgMax": 132,
+    "dps": 52.1
+   },
+   "damageFrom": "wowsims"
   },
   "22407": {
    "id": 22407,
@@ -140827,10 +141361,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "classic",
-   "dmgMin": 133,
-   "dmgMax": 200,
+   "dmgMin": 99,
+   "dmgMax": 149,
    "speed": 3.7,
-   "dps": 45,
+   "dps": 33.52,
    "stats": {},
    "equip": [
     "Equip: Harmful spell casts have a chance to deal 91 Arcane or Shadow damage. (10ms cooldown)"
@@ -140845,7 +141379,13 @@
    "numbers": "client",
    "icon": "inv_staff_28",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 133,
+    "dmgMax": 200,
+    "dps": 45
+   },
+   "damageFrom": "wowsims"
   },
   "22464": {
    "id": 22464,
@@ -142612,10 +143152,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "same",
-   "dmgMin": 42,
-   "dmgMax": 79,
+   "dmgMin": 28,
+   "dmgMax": 53,
    "speed": 1.4,
-   "dps": 43.2,
+   "dps": 29.03,
    "stats": {
     "stamina": 7,
     "intellect": 8
@@ -142629,7 +143169,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_03",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 79,
+    "dps": 43.2
+   },
+   "damageFrom": "wowsims"
   },
   "22689": {
    "id": 22689,
@@ -146492,10 +147038,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 83,
-   "dmgMax": 155,
+   "dmgMin": 55,
+   "dmgMax": 103,
    "speed": 2,
-   "dps": 59.5,
+   "dps": 39.74,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -146510,7 +147056,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_26",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 155,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   "23452": {
    "id": 23452,
@@ -146574,10 +147126,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 92,
+   "dmgMax": 138,
    "speed": 2.9,
-   "dps": 59.5,
+   "dps": 39.74,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -146593,7 +147145,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   "23455": {
    "id": 23455,
@@ -146636,10 +147194,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 92,
+   "dmgMax": 138,
    "speed": 2.9,
-   "dps": 59.5,
+   "dps": 39.74,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -146655,7 +147213,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   "23465": {
    "id": 23465,
@@ -146698,10 +147262,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "changed",
-   "dmgMin": 83,
-   "dmgMax": 155,
+   "dmgMin": 55,
+   "dmgMax": 103,
    "speed": 2,
-   "dps": 59.5,
+   "dps": 39.74,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -146716,7 +147280,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_26",
    "phase": 2,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 155,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   "23468": {
    "id": 23468,
@@ -154591,10 +155161,10 @@
     "yellow": 140,
     "grey": 180
    },
-   "dmgMin": 43,
-   "dmgMax": 65,
+   "dmgMin": 32,
+   "dmgMax": 49,
    "speed": 2.2,
-   "dps": 24.5,
+   "dps": 18.39,
    "stats": {
     "stamina": 11,
     "intellect": 11
@@ -154608,7 +155178,13 @@
    "numbers": "client",
    "icon": "inv_staff_19",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 43,
+    "dmgMax": 65,
+    "dps": 24.5
+   },
+   "damageFrom": "wowsims"
   },
   "249393": {
    "id": 249393,
@@ -154627,10 +155203,10 @@
     "yellow": 140,
     "grey": 180
    },
-   "dmgMin": 35,
-   "dmgMax": 53,
+   "dmgMin": 26,
+   "dmgMax": 40,
    "speed": 1.8,
-   "dps": 24.4,
+   "dps": 18.39,
    "stats": {
     "stamina": 11,
     "spirit": 11
@@ -154644,7 +155220,13 @@
    "numbers": "client",
    "icon": "inv_staff_31",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 35,
+    "dmgMax": 53,
+    "dps": 24.4
+   },
+   "damageFrom": "wowsims"
   },
   "249394": {
    "id": 249394,
@@ -154780,10 +155362,10 @@
     "yellow": 225,
     "grey": 265
    },
-   "dmgMin": 83,
-   "dmgMax": 125,
+   "dmgMin": 62,
+   "dmgMax": 93,
    "speed": 2.4,
-   "dps": 43.3,
+   "dps": 32.35,
    "stats": {
     "stamina": 19,
     "intellect": 19
@@ -154797,7 +155379,13 @@
    "numbers": "client",
    "icon": "inv_staff_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 125,
+    "dps": 43.3
+   },
+   "damageFrom": "wowsims"
   },
   "249454": {
    "id": 249454,
@@ -154816,10 +155404,10 @@
     "yellow": 225,
     "grey": 265
    },
-   "dmgMin": 83,
-   "dmgMax": 125,
+   "dmgMin": 62,
+   "dmgMax": 93,
    "speed": 2.4,
-   "dps": 43.3,
+   "dps": 32.35,
    "stats": {
     "stamina": 19,
     "spirit": 19
@@ -154834,7 +155422,13 @@
    "numbers": "client",
    "icon": "inv_staff_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 125,
+    "dps": 43.3
+   },
+   "damageFrom": "wowsims"
   },
   "249455": {
    "id": 249455,
@@ -157730,10 +158324,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 45,
-   "dmgMax": 69,
+   "dmgMin": 34,
+   "dmgMax": 51,
    "speed": 2.8,
-   "dps": 20.4,
+   "dps": 15.23,
    "stats": {
     "spirit": 10
    },
@@ -157748,7 +158342,13 @@
    "numbers": "client",
    "icon": "inv_staff_16",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 69,
+    "dps": 20.4
+   },
+   "damageFrom": "wowsims"
   },
   "251960": {
    "id": 251960,
@@ -167948,10 +168548,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 85,
-   "dmgMax": 128,
+   "dmgMin": 63,
+   "dmgMax": 95,
    "speed": 2.5,
-   "dps": 42.6,
+   "dps": 31.78,
    "stats": {
     "stamina": 16,
     "intellect": 16
@@ -167965,7 +168565,13 @@
    "numbers": "client",
    "icon": "inv_staff_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 85,
+    "dmgMax": 128,
+    "dps": 42.6
+   },
+   "damageFrom": "wowsims"
   },
   "260208": {
    "id": 260208,
@@ -168133,10 +168739,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 93,
-   "dmgMax": 140,
+   "dmgMin": 69,
+   "dmgMax": 104,
    "speed": 2.5,
-   "dps": 46.6,
+   "dps": 34.69,
    "stats": {
     "spirit": 19
    },
@@ -168150,7 +168756,13 @@
    "numbers": "client",
    "icon": "inv_staff_51",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 93,
+    "dmgMax": 140,
+    "dps": 46.6
+   },
+   "damageFrom": "wowsims"
   },
   "260215": {
    "id": 260215,
@@ -171012,10 +171624,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 30,
-   "dmgMax": 57,
+   "dmgMin": 20,
+   "dmgMax": 38,
    "speed": 1.9,
-   "dps": 22.9,
+   "dps": 15.47,
    "stats": {
     "intellect": 7
    },
@@ -171028,7 +171640,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 30,
+    "dmgMax": 57,
+    "dps": 22.9
+   },
+   "damageFrom": "wowsims"
   },
   "270070": {
    "id": 270070,
@@ -171041,10 +171659,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 29,
-   "dmgMax": 55,
+   "dmgMin": 19,
+   "dmgMax": 37,
    "speed": 1.9,
-   "dps": 22.1,
+   "dps": 14.88,
    "stats": {
     "spirit": 7
    },
@@ -171057,7 +171675,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 29,
+    "dmgMax": 55,
+    "dps": 22.1
+   },
+   "damageFrom": "wowsims"
   },
   "270071": {
    "id": 270071,
@@ -171439,10 +172063,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 41,
-   "dmgMax": 76,
+   "dmgMin": 27,
+   "dmgMax": 51,
    "speed": 2.2,
-   "dps": 26.6,
+   "dps": 17.82,
    "stats": {
     "intellect": 8
    },
@@ -171455,7 +172079,13 @@
    "numbers": "client",
    "icon": "inv_hammer_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 41,
+    "dmgMax": 76,
+    "dps": 26.6
+   },
+   "damageFrom": "wowsims"
   },
   "270089": {
    "id": 270089,
@@ -172324,10 +172954,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 41,
-   "dmgMax": 62,
+   "dmgMin": 30,
+   "dmgMax": 46,
    "speed": 3.2,
-   "dps": 16.1,
+   "dps": 11.93,
    "stats": {},
    "equip": [],
    "use": [],
@@ -172338,7 +172968,13 @@
    "numbers": "client",
    "icon": "inv_staff_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 41,
+    "dmgMax": 62,
+    "dps": 16.1
+   },
+   "damageFrom": "wowsims"
   },
   "270229": {
    "id": 270229,
@@ -172566,10 +173202,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 14,
-   "dmgMax": 27,
+   "dmgMin": 9,
+   "dmgMax": 18,
    "speed": 1.7,
-   "dps": 12.1,
+   "dps": 8.23,
    "stats": {
     "intellect": 4
    },
@@ -172582,7 +173218,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 14,
+    "dmgMax": 27,
+    "dps": 12.1
+   },
+   "damageFrom": "wowsims"
   },
   "271096": {
    "id": 271096,
@@ -173018,10 +173660,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 58,
-   "dmgMax": 88,
+   "dmgMin": 43,
+   "dmgMax": 66,
    "speed": 3.6,
-   "dps": 20.3,
+   "dps": 15.23,
    "stats": {},
    "equip": [],
    "use": [],
@@ -173031,7 +173673,13 @@
    },
    "numbers": "client",
    "icon": "inv_staff_07",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 58,
+    "dmgMax": 88,
+    "dps": 20.3
+   },
+   "damageFrom": "wowsims"
   },
   "271216": {
    "id": 271216,
@@ -173044,10 +173692,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 26,
-   "dmgMax": 50,
+   "dmgMin": 17,
+   "dmgMax": 33,
    "speed": 2.6,
-   "dps": 14.6,
+   "dps": 9.8,
    "stats": {},
    "equip": [],
    "use": [],
@@ -173058,7 +173706,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_dwarfskull_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 26,
+    "dmgMax": 50,
+    "dps": 14.6
+   },
+   "damageFrom": "wowsims"
   },
   "271217": {
    "id": 271217,
@@ -173350,10 +174004,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 57,
-   "dmgMax": 87,
+   "dmgMin": 43,
+   "dmgMax": 65,
    "speed": 2.6,
-   "dps": 27.7,
+   "dps": 20.73,
    "stats": {
     "stamina": 12
    },
@@ -173368,7 +174022,13 @@
    "numbers": "client",
    "icon": "inv_staff_10",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 57,
+    "dmgMax": 87,
+    "dps": 27.7
+   },
+   "damageFrom": "wowsims"
   },
   "271768": {
    "id": 271768,
@@ -173566,10 +174226,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 100,
    "speed": 3,
-   "dps": 37.2,
+   "dps": 27.76,
    "stats": {
     "stamina": 16,
     "intellect": 12,
@@ -173584,7 +174244,13 @@
    "numbers": "client",
    "icon": "inv_staff_08",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 37.2
+   },
+   "damageFrom": "wowsims"
   },
   "271804": {
    "id": 271804,
@@ -173597,10 +174263,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 41,
-   "dmgMax": 62,
+   "dmgMin": 27,
+   "dmgMax": 41,
    "speed": 1.8,
-   "dps": 28.6,
+   "dps": 19.15,
    "stats": {
     "stamina": 3,
     "intellect": 6,
@@ -173615,7 +174281,13 @@
    "numbers": "client",
    "icon": "inv_mace_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 41,
+    "dmgMax": 62,
+    "dps": 28.6
+   },
+   "damageFrom": "wowsims"
   },
   "271805": {
    "id": 271805,
@@ -174408,10 +175080,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 40,
-   "dmgMax": 76,
+   "dmgMin": 27,
+   "dmgMax": 50,
    "speed": 1.4,
-   "dps": 41.4,
+   "dps": 27.66,
    "stats": {
     "stamina": 8,
     "intellect": 11,
@@ -174426,7 +175098,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 76,
+    "dps": 41.4
+   },
+   "damageFrom": "wowsims"
   },
   "271929": {
    "id": 271929,
@@ -174439,10 +175117,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 34,
-   "dmgMax": 64,
+   "dmgMin": 23,
+   "dmgMax": 43,
    "speed": 1.4,
-   "dps": 35,
+   "dps": 23.52,
    "stats": {
     "stamina": 7,
     "intellect": 10,
@@ -174457,7 +175135,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 34,
+    "dmgMax": 64,
+    "dps": 35
+   },
+   "damageFrom": "wowsims"
   },
   "271930": {
    "id": 271930,
@@ -174470,10 +175154,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 28,
-   "dmgMax": 53,
+   "dmgMin": 19,
+   "dmgMax": 36,
    "speed": 1.4,
-   "dps": 28.9,
+   "dps": 19.54,
    "stats": {
     "stamina": 5,
     "intellect": 8,
@@ -174488,7 +175172,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 28,
+    "dmgMax": 53,
+    "dps": 28.9
+   },
+   "damageFrom": "wowsims"
   },
   "271931": {
    "id": 271931,
@@ -175599,10 +176289,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 40,
-   "dmgMax": 76,
+   "dmgMin": 27,
+   "dmgMax": 50,
    "speed": 1.4,
-   "dps": 41.4,
+   "dps": 27.66,
    "stats": {
     "stamina": 8,
     "intellect": 11,
@@ -175617,7 +176307,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 76,
+    "dps": 41.4
+   },
+   "damageFrom": "wowsims"
   },
   "272084": {
    "id": 272084,
@@ -175630,10 +176326,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 34,
-   "dmgMax": 64,
+   "dmgMin": 23,
+   "dmgMax": 43,
    "speed": 1.4,
-   "dps": 35,
+   "dps": 23.52,
    "stats": {
     "stamina": 7,
     "intellect": 10,
@@ -175648,7 +176344,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 34,
+    "dmgMax": 64,
+    "dps": 35
+   },
+   "damageFrom": "wowsims"
   },
   "272085": {
    "id": 272085,
@@ -175661,10 +176363,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 28,
-   "dmgMax": 53,
+   "dmgMin": 19,
+   "dmgMax": 36,
    "speed": 1.4,
-   "dps": 28.9,
+   "dps": 19.54,
    "stats": {
     "stamina": 5,
     "intellect": 8,
@@ -175679,7 +176381,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 28,
+    "dmgMax": 53,
+    "dps": 28.9
+   },
+   "damageFrom": "wowsims"
   },
   "272086": {
    "id": 272086,
@@ -176202,10 +176910,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 31,
-   "dmgMax": 59,
+   "dmgMin": 21,
+   "dmgMax": 39,
    "speed": 1.8,
-   "dps": 25,
+   "dps": 16.7,
    "stats": {
     "stamina": 5,
     "intellect": 4
@@ -176219,7 +176927,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_05",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 31,
+    "dmgMax": 59,
+    "dps": 25
+   },
+   "damageFrom": "wowsims"
   },
   "272184": {
    "id": 272184,
@@ -177500,10 +178214,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 147,
-   "dmgMax": 222,
+   "dmgMin": 109,
+   "dmgMax": 165,
    "speed": 3,
-   "dps": 61.5,
+   "dps": 45.76,
    "stats": {
     "stamina": 36,
     "intellect": 20
@@ -177517,7 +178231,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_elfskull_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 147,
+    "dmgMax": 222,
+    "dps": 61.5
+   },
+   "damageFrom": "wowsims"
   },
   "272609": {
    "id": 272609,
@@ -177698,10 +178418,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 96,
-   "dmgMax": 178,
+   "dmgMin": 64,
+   "dmgMax": 119,
    "speed": 2.9,
-   "dps": 47.2,
+   "dps": 31.56,
    "stats": {
     "stamina": 12,
     "intellect": 7
@@ -177717,7 +178437,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 96,
+    "dmgMax": 178,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   "272682": {
    "id": 272682,
@@ -177760,10 +178486,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "speed": 2,
-   "dps": 47.2,
+   "dps": 31.56,
    "stats": {
     "stamina": 8,
     "intellect": 7
@@ -177778,7 +178504,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_26",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   "272685": {
    "id": 272685,
@@ -178124,10 +178856,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 147,
-   "dmgMax": 222,
+   "dmgMin": 109,
+   "dmgMax": 165,
    "speed": 3,
-   "dps": 61.5,
+   "dps": 45.76,
    "stats": {
     "stamina": 36,
     "intellect": 20
@@ -178141,7 +178873,13 @@
    "numbers": "client",
    "icon": "inv_staff_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 147,
+    "dmgMax": 222,
+    "dps": 61.5
+   },
+   "damageFrom": "wowsims"
   },
   "272856": {
    "id": 272856,
@@ -178154,10 +178892,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "speed": 2,
-   "dps": 47.2,
+   "dps": 31.56,
    "stats": {
     "stamina": 8,
     "intellect": 7
@@ -178172,7 +178910,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_26",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   "272857": {
    "id": 272857,
@@ -178185,10 +178929,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 96,
-   "dmgMax": 178,
+   "dmgMin": 64,
+   "dmgMax": 119,
    "speed": 2.9,
-   "dps": 47.2,
+   "dps": 31.56,
    "stats": {
     "stamina": 12,
     "intellect": 7
@@ -178204,7 +178948,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 96,
+    "dmgMax": 178,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   "272858": {
    "id": 272858,
@@ -178299,10 +179049,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 20,
-   "dmgMax": 39,
+   "dmgMin": 13,
+   "dmgMax": 26,
    "speed": 2.4,
-   "dps": 12.3,
+   "dps": 8.23,
    "stats": {
     "spirit": 4
    },
@@ -178316,7 +179066,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_10",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 20,
+    "dmgMax": 39,
+    "dps": 12.3
+   },
+   "damageFrom": "wowsims"
   },
   "272998": {
    "id": 272998,
@@ -178357,10 +179113,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 13,
-   "dmgMax": 26,
+   "dmgMin": 9,
+   "dmgMax": 17,
    "speed": 1.6,
-   "dps": 12.2,
+   "dps": 8.23,
    "stats": {
     "spirit": 4
    },
@@ -178372,7 +179128,13 @@
    "bonus": {},
    "numbers": "client",
    "icon": "inv_weapon_shortblade_03",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 13,
+    "dmgMax": 26,
+    "dps": 12.2
+   },
+   "damageFrom": "wowsims"
   },
   "273005": {
    "id": 273005,
@@ -178807,10 +179569,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 80,
-   "dmgMax": 120,
+   "dmgMin": 59,
+   "dmgMax": 90,
    "speed": 3.6,
-   "dps": 27.8,
+   "dps": 20.73,
    "stats": {
     "stamina": 14
    },
@@ -178823,7 +179585,13 @@
    "numbers": "client",
    "icon": "inv_staff_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 80,
+    "dmgMax": 120,
+    "dps": 27.8
+   },
+   "damageFrom": "wowsims"
   },
   "273041": {
    "id": 273041,
@@ -179092,10 +179860,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 24,
-   "dmgMax": 45,
+   "dmgMin": 16,
+   "dmgMax": 30,
    "speed": 1.6,
-   "dps": 21.6,
+   "dps": 14.29,
    "stats": {
     "stamina": 5
    },
@@ -179108,7 +179876,13 @@
    "numbers": "client",
    "icon": "inv_misc_bone_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 24,
+    "dmgMax": 45,
+    "dps": 21.6
+   },
+   "damageFrom": "wowsims"
   },
   "273054": {
    "id": 273054,
@@ -181288,10 +182062,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 57,
-   "dmgMax": 86,
+   "dmgMin": 42,
+   "dmgMax": 64,
    "speed": 2.8,
-   "dps": 25.5,
+   "dps": 19.11,
    "stats": {
     "stamina": 11
    },
@@ -181305,7 +182079,13 @@
    "numbers": "client",
    "icon": "inv_staff_17",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 57,
+    "dmgMax": 86,
+    "dps": 25.5
+   },
+   "damageFrom": "wowsims"
   },
   "274159": {
    "id": 274159,
@@ -182918,10 +183698,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 85,
-   "dmgMax": 128,
+   "dmgMin": 63,
+   "dmgMax": 95,
    "speed": 2.8,
-   "dps": 38,
+   "dps": 28.33,
    "stats": {
     "spirit": 20
    },
@@ -182934,7 +183714,13 @@
    },
    "numbers": "client",
    "icon": "inv_skeletonspinepet_bone",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 85,
+    "dmgMax": 128,
+    "dps": 38
+   },
+   "damageFrom": "wowsims"
   },
   "274383": {
    "id": 274383,
@@ -183100,10 +183886,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 127,
-   "dmgMax": 191,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "speed": 3.2,
-   "dps": 49.7,
+   "dps": 37.04,
    "stats": {
     "stamina": 19,
     "intellect": 23
@@ -183117,7 +183903,13 @@
    "numbers": "client",
    "icon": "inv_staff_51",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 127,
+    "dmgMax": 191,
+    "dps": 49.7
+   },
+   "damageFrom": "wowsims"
   },
   "274430": {
    "id": 274430,
@@ -183130,10 +183922,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 87,
-   "dmgMax": 131,
+   "dmgMin": 64,
+   "dmgMax": 97,
    "speed": 2.8,
-   "dps": 38.9,
+   "dps": 28.91,
    "stats": {
     "intellect": 12
    },
@@ -183149,7 +183941,13 @@
    "numbers": "client",
    "icon": "inv_axe_04",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 87,
+    "dmgMax": 131,
+    "dps": 38.9
+   },
+   "damageFrom": "wowsims"
   },
   "274431": {
    "id": 274431,
@@ -183162,10 +183960,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 97,
-   "dmgMax": 146,
+   "dmgMin": 72,
+   "dmgMax": 108,
    "speed": 3,
-   "dps": 40.5,
+   "dps": 30.06,
    "stats": {
     "stamina": 13
    },
@@ -183178,7 +183976,13 @@
    },
    "numbers": "client",
    "icon": "inv_staff_10",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 97,
+    "dmgMax": 146,
+    "dps": 40.5
+   },
+   "damageFrom": "wowsims"
   },
   "274432": {
    "id": 274432,
@@ -183191,10 +183995,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 109,
-   "dmgMax": 164,
+   "dmgMin": 81,
+   "dmgMax": 122,
    "speed": 3.2,
-   "dps": 42.7,
+   "dps": 31.78,
    "stats": {
     "stamina": 19,
     "armor": 180
@@ -183209,7 +184013,13 @@
    "numbers": "client",
    "icon": "inv_staff_11",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 109,
+    "dmgMax": 164,
+    "dps": 42.7
+   },
+   "damageFrom": "wowsims"
   },
   "274444": {
    "id": 274444,
@@ -183481,10 +184291,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 96,
-   "dmgMax": 145,
+   "dmgMin": 71,
+   "dmgMax": 108,
    "speed": 3.3,
-   "dps": 36.5,
+   "dps": 27.19,
    "stats": {
     "stamina": 12,
     "intellect": 11,
@@ -183499,7 +184309,13 @@
    "numbers": "client",
    "icon": "inv_wand_06",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 96,
+    "dmgMax": 145,
+    "dps": 36.5
+   },
+   "damageFrom": "wowsims"
   },
   "274607": {
    "id": 274607,
@@ -183888,10 +184704,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 35,
-   "dmgMax": 66,
+   "dmgMin": 23,
+   "dmgMax": 44,
    "speed": 1.6,
-   "dps": 31.6,
+   "dps": 21.13,
    "stats": {},
    "equip": [
     "Equip: Chance on harmful spell cast to afflict the target with a draining ritual, leeching 19 health every 2 sec for 6 sec. (100ms cooldown)"
@@ -183904,7 +184720,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 35,
+    "dmgMax": 66,
+    "dps": 31.6
+   },
+   "damageFrom": "wowsims"
   },
   "274648": {
    "id": 274648,
@@ -184045,10 +184867,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 51,
-   "dmgMax": 95,
+   "dmgMin": 34,
+   "dmgMax": 63,
    "speed": 2.3,
-   "dps": 31.7,
+   "dps": 21.13,
    "stats": {
     "stamina": 10
    },
@@ -184061,7 +184883,13 @@
    "numbers": "client",
    "icon": "inv_axe_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 51,
+    "dmgMax": 95,
+    "dps": 31.7
+   },
+   "damageFrom": "wowsims"
   },
   "274660": {
    "id": 274660,
@@ -184929,10 +185757,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 30,
-   "dmgMax": 56,
+   "dmgMin": 20,
+   "dmgMax": 38,
    "speed": 1.8,
-   "dps": 23.9,
+   "dps": 16.08,
    "stats": {
     "intellect": 7
    },
@@ -184946,7 +185774,13 @@
    "numbers": "client",
    "icon": "inv_drink_11",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 30,
+    "dmgMax": 56,
+    "dps": 23.9
+   },
+   "damageFrom": "wowsims"
   },
   "274952": {
    "id": 274952,
@@ -185246,10 +186080,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 38,
-   "dmgMax": 71,
+   "dmgMin": 25,
+   "dmgMax": 48,
    "speed": 1.8,
-   "dps": 30.3,
+   "dps": 20.34,
    "stats": {
     "stamina": 9,
     "intellect": 5
@@ -185263,7 +186097,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_20",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 38,
+    "dmgMax": 71,
+    "dps": 30.3
+   },
+   "damageFrom": "wowsims"
   },
   "274999": {
    "id": 274999,
@@ -185844,10 +186684,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 118,
-   "dmgMax": 178,
+   "dmgMin": 88,
+   "dmgMax": 133,
    "speed": 3.3,
-   "dps": 44.8,
+   "dps": 33.52,
    "stats": {
     "stamina": 13,
     "intellect": 12,
@@ -185863,7 +186703,13 @@
    "numbers": "client",
    "icon": "inv_staff_30",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 118,
+    "dmgMax": 178,
+    "dps": 44.8
+   },
+   "damageFrom": "wowsims"
   },
   "275293": {
    "id": 275293,
@@ -185876,10 +186722,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 48,
-   "dmgMax": 90,
+   "dmgMin": 32,
+   "dmgMax": 60,
    "speed": 2,
-   "dps": 34.5,
+   "dps": 23.12,
    "stats": {
     "intellect": 13
    },
@@ -185892,7 +186738,13 @@
    "numbers": "client",
    "icon": "inv_mace_07",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 48,
+    "dmgMax": 90,
+    "dps": 34.5
+   },
+   "damageFrom": "wowsims"
   },
   "275347": {
    "id": 275347,
@@ -186557,10 +187409,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 39,
-   "dmgMax": 73,
+   "dmgMin": 26,
+   "dmgMax": 49,
    "speed": 1.6,
-   "dps": 35,
+   "dps": 23.52,
    "stats": {
     "spirit": 4
    },
@@ -186576,7 +187428,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_12",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 39,
+    "dmgMax": 73,
+    "dps": 35
+   },
+   "damageFrom": "wowsims"
   },
   "275648": {
    "id": 275648,
@@ -186589,10 +187447,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 113,
-   "dmgMax": 171,
+   "dmgMin": 84,
+   "dmgMax": 127,
    "speed": 3.1,
-   "dps": 45.8,
+   "dps": 34.1,
    "stats": {
     "spirit": 19
    },
@@ -186606,7 +187464,13 @@
    "numbers": "client",
    "icon": "inv_staff_02",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 113,
+    "dmgMax": 171,
+    "dps": 45.8
+   },
+   "damageFrom": "wowsims"
   },
   "275649": {
    "id": 275649,
@@ -186772,10 +187636,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 60,
-   "dmgMax": 113,
+   "dmgMin": 40,
+   "dmgMax": 75,
    "speed": 2.5,
-   "dps": 34.6,
+   "dps": 23.12,
    "stats": {
     "intellect": 11
    },
@@ -186789,7 +187653,13 @@
    "numbers": "client",
    "icon": "inv_misc_wrench_01",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 60,
+    "dmgMax": 113,
+    "dps": 34.6
+   },
+   "damageFrom": "wowsims"
   },
   "275700": {
    "id": 275700,
@@ -187232,10 +188102,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 42,
-   "dmgMax": 80,
+   "dmgMin": 28,
+   "dmgMax": 53,
    "speed": 1.8,
-   "dps": 33.9,
+   "dps": 22.71,
    "stats": {
     "stamina": 5,
     "spirit": 8
@@ -187249,7 +188119,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_25",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 80,
+    "dps": 33.9
+   },
+   "damageFrom": "wowsims"
   },
   "275838": {
    "id": 275838,
@@ -187723,10 +188599,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 133,
-   "dmgMax": 200,
+   "dmgMin": 99,
+   "dmgMax": 149,
    "speed": 3.3,
-   "dps": 50.5,
+   "dps": 37.63,
    "stats": {
     "stamina": 16,
     "intellect": 21,
@@ -187742,7 +188618,13 @@
    "numbers": "client",
    "icon": "inv_mace_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 133,
+    "dmgMax": 200,
+    "dps": 50.5
+   },
+   "damageFrom": "wowsims"
   },
   "276072": {
    "id": 276072,
@@ -188207,10 +189089,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 152,
-   "dmgMax": 228,
+   "dmgMin": 113,
+   "dmgMax": 170,
    "speed": 3.7,
-   "dps": 51.4,
+   "dps": 38.24,
    "stats": {
     "stamina": 22,
     "intellect": 16
@@ -188225,7 +189107,13 @@
    "numbers": "client",
    "icon": "inv_mace_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 152,
+    "dmgMax": 228,
+    "dps": 51.4
+   },
+   "damageFrom": "wowsims"
   },
   "276398": {
    "id": 276398,
@@ -188299,10 +189187,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "speed": 2.4,
-   "dps": 39.4,
+   "dps": 26.37,
    "stats": {
     "stamina": 10,
     "spirit": 10
@@ -188317,7 +189205,13 @@
    "numbers": "client",
    "icon": "inv_hammer_02",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   "276419": {
    "id": 276419,
@@ -192736,10 +193630,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 36,
-   "dmgMax": 67,
+   "dmgMin": 24,
+   "dmgMax": 45,
    "speed": 1.7,
-   "dps": 30.3,
+   "dps": 20.34,
    "stats": {
     "stamina": 4,
     "intellect": 9
@@ -192753,7 +193647,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 36,
+    "dmgMax": 67,
+    "dps": 30.3
+   },
+   "damageFrom": "wowsims"
   },
   "277250": {
    "id": 277250,
@@ -194711,10 +195611,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 108,
-   "dmgMax": 163,
+   "dmgMin": 80,
+   "dmgMax": 121,
    "speed": 3.3,
-   "dps": 41.1,
+   "dps": 30.63,
    "stats": {
     "strength": 10,
     "spirit": 18
@@ -194729,7 +195629,13 @@
    "numbers": "client",
    "icon": "inv_staff_22",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 108,
+    "dmgMax": 163,
+    "dps": 41.1
+   },
+   "damageFrom": "wowsims"
   },
   "279854": {
    "id": 279854,
@@ -196083,10 +196989,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 102,
+   "dmgMax": 154,
    "speed": 3.2,
-   "dps": 53.9,
+   "dps": 40.11,
    "stats": {
     "intellect": 19
    },
@@ -196100,7 +197006,13 @@
    "numbers": "client",
    "icon": "inv_jewelry_talisman_17",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 53.9
+   },
+   "damageFrom": "wowsims"
   },
   "280025": {
    "id": 280025,
@@ -196687,10 +197599,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 58,
-   "dmgMax": 108,
+   "dmgMin": 38,
+   "dmgMax": 72,
    "speed": 2.2,
-   "dps": 37.7,
+   "dps": 25.14,
    "stats": {
     "stamina": 6,
     "spirit": 9
@@ -196706,7 +197618,13 @@
    "numbers": "client",
    "icon": "inv_gauntlets_13",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 58,
+    "dmgMax": 108,
+    "dps": 37.7
+   },
+   "damageFrom": "wowsims"
   },
   "280078": {
    "id": 280078,
@@ -196796,10 +197714,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 141,
-   "dmgMax": 212,
+   "dmgMin": 104,
+   "dmgMax": 157,
    "speed": 3.6,
-   "dps": 49,
+   "dps": 36.45,
    "stats": {
     "intellect": 15,
     "spirit": 21
@@ -196814,7 +197732,13 @@
    "numbers": "client",
    "icon": "inv_staff_29",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 141,
+    "dmgMax": 212,
+    "dps": 49
+   },
+   "damageFrom": "wowsims"
   },
   "280084": {
    "id": 280084,
@@ -197176,10 +198100,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 46,
-   "dmgMax": 86,
+   "dmgMin": 30,
+   "dmgMax": 57,
    "speed": 2.4,
-   "dps": 27.5,
+   "dps": 18.31,
    "stats": {
     "stamina": 5
    },
@@ -197193,7 +198117,13 @@
    "numbers": "client",
    "icon": "inv_weapon_hand_15",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 46,
+    "dmgMax": 86,
+    "dps": 27.5
+   },
+   "damageFrom": "wowsims"
   },
   "280607": {
    "id": 280607,
@@ -197206,10 +198136,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 42,
-   "dmgMax": 79,
+   "dmgMin": 28,
+   "dmgMax": 52,
    "speed": 2.2,
-   "dps": 27.5,
+   "dps": 18.31,
    "stats": {
     "intellect": 6
    },
@@ -197222,7 +198152,13 @@
    "numbers": "client",
    "icon": "inv_weapon_hand_09",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 79,
+    "dps": 27.5
+   },
+   "damageFrom": "wowsims"
   },
   "280696": {
    "id": 280696,
@@ -198822,10 +199758,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 72,
-   "dmgMax": 109,
+   "dmgMin": 54,
+   "dmgMax": 81,
    "speed": 3.4,
-   "dps": 26.6,
+   "dps": 19.91,
    "stats": {
     "intellect": 11,
     "spirit": 13
@@ -198839,7 +199775,13 @@
    "numbers": "client",
    "icon": "inv_staff_08",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 72,
+    "dmgMax": 109,
+    "dps": 26.6
+   },
+   "damageFrom": "wowsims"
   },
   "281314": {
    "id": 281314,
@@ -199112,10 +200054,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "speed": 2.4,
-   "dps": 39.4,
+   "dps": 26.37,
    "stats": {
     "stamina": 8,
     "intellect": 10,
@@ -199130,7 +200072,13 @@
    "numbers": "client",
    "icon": "inv_hammer_08",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   "281598": {
    "id": 281598,
@@ -200462,10 +201410,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 102,
-   "dmgMax": 154,
+   "dmgMin": 76,
+   "dmgMax": 114,
    "speed": 3,
-   "dps": 42.7,
+   "dps": 31.78,
    "stats": {
     "intellect": 19,
     "spirit": 19
@@ -200479,7 +201427,13 @@
    "numbers": "client",
    "icon": "inv_staff_17",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 102,
+    "dmgMax": 154,
+    "dps": 42.7
+   },
+   "damageFrom": "wowsims"
   },
   "282009": {
    "id": 282009,
@@ -200568,10 +201522,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 62,
-   "dmgMax": 93,
+   "dmgMin": 46,
+   "dmgMax": 69,
    "speed": 2,
-   "dps": 38.8,
+   "dps": 28.91,
    "stats": {
     "stamina": 21
    },
@@ -200583,7 +201537,13 @@
    },
    "numbers": "client",
    "icon": "inv_staff_08",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 62,
+    "dmgMax": 93,
+    "dps": 38.8
+   },
+   "damageFrom": "wowsims"
   },
   "282019": {
    "id": 282019,
@@ -202974,10 +203934,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 56,
-   "dmgMax": 105,
+   "dmgMin": 37,
+   "dmgMax": 70,
    "speed": 2.6,
-   "dps": 31,
+   "dps": 20.73,
    "stats": {
     "stamina": 5,
     "intellect": 6
@@ -202991,7 +203951,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_14",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 56,
+    "dmgMax": 105,
+    "dps": 31
+   },
+   "damageFrom": "wowsims"
   },
   "284285": {
    "id": 284285,
@@ -203793,10 +204759,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 92,
-   "dmgMax": 139,
+   "dmgMin": 68,
+   "dmgMax": 103,
    "speed": 3.1,
-   "dps": 37.3,
+   "dps": 27.76,
    "stats": {
     "stamina": 15,
     "intellect": 10
@@ -203810,7 +204776,13 @@
    "numbers": "client",
    "icon": "inv_staff_18",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 92,
+    "dmgMax": 139,
+    "dps": 37.3
+   },
+   "damageFrom": "wowsims"
   },
   "284866": {
    "id": 284866,
@@ -204754,10 +205726,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 43,
-   "dmgMax": 65,
+   "dmgMin": 32,
+   "dmgMax": 49,
    "speed": 2.5,
-   "dps": 21.6,
+   "dps": 16.18,
    "stats": {
     "stamina": 9,
     "spirit": 9
@@ -204771,7 +205743,13 @@
    "numbers": "client",
    "icon": "inv_staff_11",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 43,
+    "dmgMax": 65,
+    "dps": 21.6
+   },
+   "damageFrom": "wowsims"
   },
   "285351": {
    "id": 285351,
@@ -205572,10 +206550,10 @@
    "bind": "pickup",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 32,
-   "dmgMax": 61,
+   "dmgMin": 21,
+   "dmgMax": 40,
    "speed": 1.7,
-   "dps": 27.4,
+   "dps": 18.31,
    "stats": {
     "intellect": 7,
     "spirit": 6
@@ -205588,7 +206566,13 @@
    },
    "numbers": "client",
    "icon": "inv_weapon_shortblade_20",
-   "phase": 1
+   "phase": 1,
+   "tableDamage": {
+    "dmgMin": 32,
+    "dmgMax": 61,
+    "dps": 27.4
+   },
+   "damageFrom": "wowsims"
   },
   "286650": {
    "id": 286650,
@@ -206938,10 +207922,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 100,
    "speed": 2.4,
-   "dps": 46.5,
+   "dps": 34.69,
    "stats": {
     "stamina": 21,
     "intellect": 21
@@ -206957,7 +207941,13 @@
    "numbers": "client",
    "icon": "inv_staff_03",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 46.5
+   },
+   "damageFrom": "wowsims"
   },
   "287028": {
    "id": 287028,
@@ -207075,10 +208065,10 @@
    "bind": "equip",
    "raceMask": -1,
    "era": "new",
-   "dmgMin": 49,
-   "dmgMax": 93,
+   "dmgMin": 33,
+   "dmgMax": 62,
    "speed": 1.8,
-   "dps": 39.4,
+   "dps": 26.37,
    "stats": {
     "stamina": 6
    },
@@ -207092,7 +208082,13 @@
    "numbers": "client",
    "icon": "inv_weapon_shortblade_25",
    "phase": 1,
-   "weaponPowerFrom": "wowsims"
+   "weaponPowerFrom": "wowsims",
+   "tableDamage": {
+    "dmgMin": 49,
+    "dmgMax": 93,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   "287035": {
    "id": 287035,

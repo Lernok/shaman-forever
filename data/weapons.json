@@ -115,10 +115,10 @@
    "obtain": 0,
    "ilvl": 52,
    "bind": "pickup",
-   "dps": 45,
+   "dps": 33.52,
    "speed": 3.7,
-   "dmgMin": 133,
-   "dmgMax": 200,
+   "dmgMin": 99,
+   "dmgMax": 149,
    "stats": {},
    "bonus": {
     "mp5": 8,
@@ -142,7 +142,13 @@
      "asap": 0,
      "rec": 0
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 133,
+    "dmgMax": 200,
+    "dps": 45
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20536,
@@ -153,10 +159,10 @@
    "obtain": 0,
    "ilvl": 52,
    "bind": "pickup",
-   "dps": 44.8,
+   "dps": 33.52,
    "speed": 3.3,
-   "dmgMin": 118,
-   "dmgMax": 178,
+   "dmgMin": 88,
+   "dmgMax": 133,
    "stats": {
     "stamina": 19,
     "intellect": 16
@@ -180,7 +186,13 @@
      "asap": 0,
      "rec": 0
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 118,
+    "dmgMax": 178,
+    "dps": 44.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20035,
@@ -191,10 +203,10 @@
    "obtain": 0,
    "ilvl": 52,
    "bind": "pickup",
-   "dps": 34.6,
+   "dps": 23.12,
    "speed": 1.3,
-   "dmgMin": 31,
-   "dmgMax": 59,
+   "dmgMin": 21,
+   "dmgMax": 39,
    "stats": {
     "intellect": 4
    },
@@ -218,7 +230,13 @@
      "asap": 0,
      "rec": 0
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 31,
+    "dmgMax": 59,
+    "dps": 34.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20003,
@@ -5119,10 +5137,10 @@
    "obtain": 13,
    "ilvl": 18,
    "bind": "pickup",
-   "dps": 16.1,
+   "dps": 11.93,
    "speed": 3.2,
-   "dmgMin": 41,
-   "dmgMax": 62,
+   "dmgMin": 30,
+   "dmgMax": 46,
    "stats": {},
    "bonus": {
     "spellPower": 18
@@ -5145,7 +5163,13 @@
      "asap": 13,
      "rec": 13
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 41,
+    "dmgMax": 62,
+    "dps": 16.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272996,
@@ -5156,10 +5180,10 @@
    "obtain": 13,
    "ilvl": 18,
    "bind": "pickup",
-   "dps": 12.3,
+   "dps": 8.23,
    "speed": 2.4,
-   "dmgMin": 20,
-   "dmgMax": 39,
+   "dmgMin": 13,
+   "dmgMax": 26,
    "stats": {
     "spirit": 4
    },
@@ -5192,7 +5216,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 20,
+    "dmgMax": 39,
+    "dps": 12.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 270256,
@@ -5286,10 +5316,10 @@
    "obtain": 13,
    "ilvl": 18,
    "bind": "pickup",
-   "dps": 12.2,
+   "dps": 8.23,
    "speed": 1.6,
-   "dmgMin": 13,
-   "dmgMax": 26,
+   "dmgMin": 9,
+   "dmgMax": 17,
    "stats": {
     "spirit": 4
    },
@@ -5321,7 +5351,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 13,
+    "dmgMax": 26,
+    "dps": 12.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 271095,
@@ -5332,10 +5368,10 @@
    "obtain": 13,
    "ilvl": 18,
    "bind": "pickup",
-   "dps": 12.1,
+   "dps": 8.23,
    "speed": 1.7,
-   "dmgMin": 14,
-   "dmgMax": 27,
+   "dmgMin": 9,
+   "dmgMax": 18,
    "stats": {
     "intellect": 4
    },
@@ -5360,7 +5396,13 @@
      "asap": 13,
      "rec": 13
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 14,
+    "dmgMax": 27,
+    "dps": 12.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 14151,
@@ -6464,10 +6506,10 @@
    "obtain": 15,
    "ilvl": 24,
    "bind": "pickup",
-   "dps": 20.4,
+   "dps": 15.23,
    "speed": 2.8,
-   "dmgMin": 45,
-   "dmgMax": 69,
+   "dmgMin": 34,
+   "dmgMax": 51,
    "stats": {
     "spirit": 10
    },
@@ -6519,7 +6561,13 @@
      "asap": 15,
      "rec": 15
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 69,
+    "dps": 20.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12975,
@@ -7125,10 +7173,10 @@
    "obtain": 16,
    "ilvl": 18,
    "bind": "pickup",
-   "dps": 16.1,
+   "dps": 11.93,
    "speed": 3.3,
-   "dmgMin": 42,
-   "dmgMax": 64,
+   "dmgMin": 31,
+   "dmgMax": 47,
    "stats": {
     "agility": 6,
     "intellect": 6
@@ -7180,7 +7228,13 @@
      "asap": 16,
      "rec": 16
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 64,
+    "dps": 16.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15424,
@@ -7644,10 +7698,10 @@
    "obtain": 16,
    "ilvl": 18,
    "bind": "pickup",
-   "dps": 12,
+   "dps": 8.23,
    "speed": 1.5,
-   "dmgMin": 12,
-   "dmgMax": 24,
+   "dmgMin": 8,
+   "dmgMax": 16,
    "stats": {
     "stamina": 4
    },
@@ -7699,7 +7753,13 @@
      "asap": 16,
      "rec": 16
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 12,
+    "dmgMax": 24,
+    "dps": 12
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 281253,
@@ -8139,10 +8199,10 @@
    "obtain": 17,
    "ilvl": 22,
    "bind": "equip",
-   "dps": 19.2,
+   "dps": 14.21,
    "speed": 3.6,
-   "dmgMin": 55,
-   "dmgMax": 83,
+   "dmgMin": 40,
+   "dmgMax": 61,
    "stats": {
     "stamina": 6,
     "intellect": 5
@@ -8170,7 +8230,13 @@
      "asap": 17,
      "rec": 17
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 55,
+    "dmgMax": 83,
+    "dps": 19.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 5201,
@@ -8181,10 +8247,10 @@
    "obtain": 17,
    "ilvl": 22,
    "bind": "pickup",
-   "dps": 19,
+   "dps": 14.21,
    "speed": 3,
-   "dmgMin": 45,
-   "dmgMax": 69,
+   "dmgMin": 34,
+   "dmgMax": 51,
    "stats": {
     "stamina": 8
    },
@@ -8220,7 +8286,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 69,
+    "dps": 19
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 5423,
@@ -8350,10 +8422,10 @@
    "obtain": 17,
    "ilvl": 22,
    "bind": "pickup",
-   "dps": 14.6,
+   "dps": 9.8,
    "speed": 2.6,
-   "dmgMin": 26,
-   "dmgMax": 50,
+   "dmgMin": 17,
+   "dmgMax": 33,
    "stats": {},
    "bonus": {
     "spellPower": 24
@@ -8376,7 +8448,13 @@
      "asap": 17,
      "rec": 17
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 26,
+    "dmgMax": 50,
+    "dps": 14.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 273456,
@@ -8467,10 +8545,10 @@
    "obtain": 17,
    "ilvl": 21,
    "bind": "pickup",
-   "dps": 14,
+   "dps": 9.42,
    "speed": 1.5,
-   "dmgMin": 14,
-   "dmgMax": 28,
+   "dmgMin": 9,
+   "dmgMax": 18,
    "stats": {},
    "bonus": {
     "spellPower": 22
@@ -8506,7 +8584,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 14,
+    "dmgMax": 28,
+    "dps": 14
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 5196,
@@ -9324,10 +9408,10 @@
    "obtain": 18,
    "ilvl": 24,
    "bind": "pickup",
-   "dps": 20.5,
+   "dps": 15.23,
    "speed": 3,
-   "dmgMin": 49,
-   "dmgMax": 74,
+   "dmgMin": 36,
+   "dmgMax": 55,
    "stats": {
     "intellect": 5,
     "spirit": 6
@@ -9380,7 +9464,13 @@
      "asap": 17,
      "rec": 18
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 49,
+    "dmgMax": 74,
+    "dps": 20.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 270018,
@@ -9453,10 +9543,10 @@
    "obtain": 18,
    "ilvl": 24,
    "bind": "pickup",
-   "dps": 20.3,
+   "dps": 15.23,
    "speed": 2.9,
-   "dmgMin": 47,
-   "dmgMax": 71,
+   "dmgMin": 35,
+   "dmgMax": 53,
    "stats": {
     "agility": 7,
     "stamina": 7,
@@ -9507,7 +9597,13 @@
      "asap": 17,
      "rec": 18
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 47,
+    "dmgMax": 71,
+    "dps": 20.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 7230,
@@ -9654,10 +9750,10 @@
    "obtain": 18,
    "ilvl": 23,
    "bind": "pickup",
-   "dps": 19.7,
+   "dps": 14.73,
    "speed": 2.9,
-   "dmgMin": 45,
-   "dmgMax": 69,
+   "dmgMin": 34,
+   "dmgMax": 51,
    "stats": {
     "stamina": 2,
     "spirit": 5
@@ -9695,7 +9791,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 69,
+    "dps": 19.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20425,
@@ -9786,10 +9888,10 @@
    "obtain": 18,
    "ilvl": 23,
    "bind": "pickup",
-   "dps": 19.6,
+   "dps": 14.73,
    "speed": 2.7,
-   "dmgMin": 42,
-   "dmgMax": 64,
+   "dmgMin": 31,
+   "dmgMax": 48,
    "stats": {
     "stamina": 8,
     "spirit": 8
@@ -9827,7 +9929,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 64,
+    "dps": 19.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 2175,
@@ -10548,10 +10656,10 @@
    "obtain": 19,
    "ilvl": 24,
    "bind": "pickup",
-   "dps": 20.3,
+   "dps": 15.23,
    "speed": 3.6,
-   "dmgMin": 58,
-   "dmgMax": 88,
+   "dmgMin": 43,
+   "dmgMax": 66,
    "stats": {},
    "bonus": {
     "frostDamage": 32
@@ -10574,7 +10682,13 @@
      "asap": 19,
      "rec": 19
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 58,
+    "dmgMax": 88,
+    "dps": 20.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1455,
@@ -11179,10 +11293,10 @@
    "obtain": 20,
    "ilvl": 25,
    "bind": "equip",
-   "dps": 21,
+   "dps": 15.71,
    "speed": 3,
-   "dmgMin": 50,
-   "dmgMax": 76,
+   "dmgMin": 37,
+   "dmgMax": 57,
    "stats": {
     "stamina": 9,
     "spirit": 10
@@ -11211,7 +11325,13 @@
      "asap": 20,
      "rec": 20
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 50,
+    "dmgMax": 76,
+    "dps": 21
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1461,
@@ -11502,10 +11622,10 @@
    "obtain": 20,
    "ilvl": 25,
    "bind": "equip",
-   "dps": 16.2,
+   "dps": 10.84,
    "speed": 1.6,
-   "dmgMin": 18,
-   "dmgMax": 34,
+   "dmgMin": 12,
+   "dmgMax": 23,
    "stats": {
     "intellect": 2,
     "spirit": 5
@@ -11533,7 +11653,13 @@
      "asap": 20,
      "rec": 20
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 18,
+    "dmgMax": 34,
+    "dps": 16.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1292,
@@ -12078,10 +12204,10 @@
    "obtain": 21,
    "ilvl": 26,
    "bind": "equip",
-   "dps": 21.7,
+   "dps": 16.18,
    "speed": 2.6,
-   "dmgMin": 45,
-   "dmgMax": 68,
+   "dmgMin": 33,
+   "dmgMax": 50,
    "stats": {
     "stamina": 4,
     "intellect": 3,
@@ -12112,7 +12238,13 @@
      "asap": 21,
      "rec": 21
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 68,
+    "dps": 21.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 6318,
@@ -12123,10 +12255,10 @@
    "obtain": 21,
    "ilvl": 26,
    "bind": "pickup",
-   "dps": 21.7,
+   "dps": 16.18,
    "speed": 2.9,
-   "dmgMin": 50,
-   "dmgMax": 76,
+   "dmgMin": 37,
+   "dmgMax": 56,
    "stats": {
     "stamina": 5,
     "spirit": 12
@@ -12164,7 +12296,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 50,
+    "dmgMax": 76,
+    "dps": 21.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 3191,
@@ -12224,10 +12362,10 @@
    "obtain": 21,
    "ilvl": 26,
    "bind": "pickup",
-   "dps": 21.6,
+   "dps": 16.18,
    "speed": 2.5,
-   "dmgMin": 43,
-   "dmgMax": 65,
+   "dmgMin": 32,
+   "dmgMax": 49,
    "stats": {
     "stamina": 9,
     "spirit": 9
@@ -12261,7 +12399,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 43,
+    "dmgMax": 65,
+    "dps": 21.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 2013,
@@ -12613,10 +12757,10 @@
    "obtain": 22,
    "ilvl": 27,
    "bind": "equip",
-   "dps": 22.3,
+   "dps": 16.64,
    "speed": 2.6,
-   "dmgMin": 46,
-   "dmgMax": 70,
+   "dmgMin": 34,
+   "dmgMax": 52,
    "stats": {
     "stamina": 15
    },
@@ -12642,7 +12786,13 @@
      "asap": 22,
      "rec": 22
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 46,
+    "dmgMax": 70,
+    "dps": 22.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 23171,
@@ -13997,10 +14147,10 @@
    "obtain": 24,
    "ilvl": 29,
    "bind": "pickup",
-   "dps": 23.8,
+   "dps": 17.75,
    "speed": 2.8,
-   "dmgMin": 53,
-   "dmgMax": 80,
+   "dmgMin": 39,
+   "dmgMax": 60,
    "stats": {
     "spirit": 11
    },
@@ -14038,7 +14188,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 53,
+    "dmgMax": 80,
+    "dps": 23.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 2280,
@@ -14049,10 +14205,10 @@
    "obtain": 24,
    "ilvl": 29,
    "bind": "pickup",
-   "dps": 23.8,
+   "dps": 17.75,
    "speed": 2.8,
-   "dmgMin": 53,
-   "dmgMax": 80,
+   "dmgMin": 39,
+   "dmgMax": 60,
    "stats": {
     "agility": 10,
     "intellect": 3
@@ -14091,7 +14247,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 53,
+    "dmgMax": 80,
+    "dps": 23.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1976,
@@ -14401,10 +14563,10 @@
    "obtain": 24,
    "ilvl": 29,
    "bind": "equip",
-   "dps": 18.3,
+   "dps": 12.24,
    "speed": 2.6,
-   "dmgMin": 33,
-   "dmgMax": 62,
+   "dmgMin": 22,
+   "dmgMax": 41,
    "stats": {
     "stamina": 6,
     "intellect": 2
@@ -14431,7 +14593,13 @@
      "asap": 24,
      "rec": 24
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 33,
+    "dmgMax": 62,
+    "dps": 18.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1454,
@@ -14953,10 +15121,10 @@
    "obtain": 25,
    "ilvl": 30,
    "bind": "pickup",
-   "dps": 24.5,
+   "dps": 18.39,
    "speed": 2.2,
-   "dmgMin": 43,
-   "dmgMax": 65,
+   "dmgMin": 32,
+   "dmgMax": 49,
    "stats": {
     "stamina": 11,
     "intellect": 11
@@ -14987,7 +15155,13 @@
      "asap": 25,
      "rec": 25
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 43,
+    "dmgMax": 65,
+    "dps": 24.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 249393,
@@ -14998,10 +15172,10 @@
    "obtain": 25,
    "ilvl": 30,
    "bind": "pickup",
-   "dps": 24.4,
+   "dps": 18.39,
    "speed": 1.8,
-   "dmgMin": 35,
-   "dmgMax": 53,
+   "dmgMin": 26,
+   "dmgMax": 40,
    "stats": {
     "stamina": 11,
     "spirit": 11
@@ -15032,7 +15206,13 @@
      "asap": 25,
      "rec": 25
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 35,
+    "dmgMax": 53,
+    "dps": 24.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 3210,
@@ -15951,10 +16131,10 @@
    "obtain": 27,
    "ilvl": 32,
    "bind": "pickup",
-   "dps": 26.6,
+   "dps": 19.91,
    "speed": 2.8,
-   "dmgMin": 59,
-   "dmgMax": 90,
+   "dmgMin": 44,
+   "dmgMax": 67,
    "stats": {},
    "bonus": {
     "spellPower": 36
@@ -15990,7 +16170,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 59,
+    "dmgMax": 90,
+    "dps": 26.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 274158,
@@ -16001,10 +16187,10 @@
    "obtain": 27,
    "ilvl": 31,
    "bind": "pickup",
-   "dps": 25.5,
+   "dps": 19.11,
    "speed": 2.8,
-   "dmgMin": 57,
-   "dmgMax": 86,
+   "dmgMin": 42,
+   "dmgMax": 64,
    "stats": {
     "stamina": 11
    },
@@ -16037,7 +16223,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 57,
+    "dmgMax": 86,
+    "dps": 25.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1264,
@@ -16514,10 +16706,10 @@
    "obtain": 28,
    "ilvl": 33,
    "bind": "pickup",
-   "dps": 27.8,
+   "dps": 20.73,
    "speed": 3.6,
-   "dmgMin": 80,
-   "dmgMax": 120,
+   "dmgMin": 59,
+   "dmgMax": 90,
    "stats": {
     "stamina": 14
    },
@@ -16542,7 +16734,13 @@
      "asap": 28,
      "rec": 28
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 80,
+    "dmgMax": 120,
+    "dps": 27.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 286983,
@@ -16802,10 +17000,10 @@
    "obtain": 28,
    "ilvl": 33,
    "bind": "pickup",
-   "dps": 27.7,
+   "dps": 20.73,
    "speed": 2.6,
-   "dmgMin": 57,
-   "dmgMax": 87,
+   "dmgMin": 43,
+   "dmgMax": 65,
    "stats": {
     "stamina": 12
    },
@@ -16892,7 +17090,13 @@
      "asap": 26,
      "rec": 28
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 57,
+    "dmgMax": 87,
+    "dps": 27.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1998,
@@ -16937,10 +17141,10 @@
    "obtain": 28,
    "ilvl": 33,
    "bind": "pickup",
-   "dps": 21.6,
+   "dps": 14.29,
    "speed": 1.6,
-   "dmgMin": 24,
-   "dmgMax": 45,
+   "dmgMin": 16,
+   "dmgMax": 30,
    "stats": {
     "stamina": 5
    },
@@ -16965,7 +17169,13 @@
      "asap": 28,
      "rec": 28
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 24,
+    "dmgMax": 45,
+    "dps": 21.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 7752,
@@ -17092,10 +17302,10 @@
    "obtain": 28,
    "ilvl": 33,
    "bind": "pickup",
-   "dps": 21.4,
+   "dps": 14.29,
    "speed": 2.8,
-   "dmgMin": 42,
-   "dmgMax": 78,
+   "dmgMin": 28,
+   "dmgMax": 52,
    "stats": {},
    "bonus": {
     "healing": 68,
@@ -17130,7 +17340,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 78,
+    "dps": 21.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19545,
@@ -17557,10 +17773,10 @@
    "obtain": 29,
    "ilvl": 34,
    "bind": "pickup",
-   "dps": 28.9,
+   "dps": 21.57,
    "speed": 3.3,
-   "dmgMin": 76,
-   "dmgMax": 115,
+   "dmgMin": 56,
+   "dmgMax": 85,
    "stats": {
     "stamina": 6,
     "spirit": 16
@@ -17598,7 +17814,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 76,
+    "dmgMax": 115,
+    "dps": 28.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12250,
@@ -18260,10 +18482,10 @@
    "obtain": 30,
    "ilvl": 35,
    "bind": "pickup",
-   "dps": 23,
+   "dps": 15.47,
    "speed": 1.5,
-   "dmgMin": 24,
-   "dmgMax": 45,
+   "dmgMin": 16,
+   "dmgMax": 30,
    "stats": {
     "stamina": 6,
     "spirit": 4
@@ -18300,7 +18522,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 24,
+    "dmgMax": 45,
+    "dps": 23
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 6692,
@@ -18571,10 +18799,10 @@
    "obtain": 31,
    "ilvl": 32,
    "bind": "pickup",
-   "dps": 26.6,
+   "dps": 19.91,
    "speed": 3.4,
-   "dmgMin": 72,
-   "dmgMax": 109,
+   "dmgMin": 54,
+   "dmgMax": 81,
    "stats": {
     "intellect": 11,
     "spirit": 13
@@ -18618,7 +18846,13 @@
      "asap": 29,
      "rec": 31
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 72,
+    "dmgMax": 109,
+    "dps": 26.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1523,
@@ -19211,10 +19445,10 @@
    "obtain": 32,
    "ilvl": 37,
    "bind": "equip",
-   "dps": 32.4,
+   "dps": 24.22,
    "speed": 3.1,
-   "dmgMin": 80,
-   "dmgMax": 121,
+   "dmgMin": 60,
+   "dmgMax": 90,
    "stats": {
     "stamina": 17
    },
@@ -19240,7 +19474,13 @@
      "asap": 32,
      "rec": 32
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 80,
+    "dmgMax": 121,
+    "dps": 32.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 279844,
@@ -20205,10 +20445,10 @@
    "obtain": 34,
    "ilvl": 39,
    "bind": "pickup",
-   "dps": 34.7,
+   "dps": 25.84,
    "speed": 3.4,
-   "dmgMin": 94,
-   "dmgMax": 142,
+   "dmgMin": 70,
+   "dmgMax": 105,
    "stats": {
     "stamina": 10,
     "intellect": 6,
@@ -20247,7 +20487,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 94,
+    "dmgMax": 142,
+    "dps": 34.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 10570,
@@ -20337,10 +20583,10 @@
    "obtain": 34,
    "ilvl": 39,
    "bind": "pickup",
-   "dps": 26.8,
+   "dps": 17.82,
    "speed": 1.4,
-   "dmgMin": 26,
-   "dmgMax": 49,
+   "dmgMin": 17,
+   "dmgMax": 32,
    "stats": {
     "intellect": 8,
     "spirit": 3
@@ -20377,7 +20623,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 26,
+    "dmgMax": 49,
+    "dps": 26.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 274598,
@@ -20800,10 +21052,10 @@
    "obtain": 35,
    "ilvl": 40,
    "bind": "equip",
-   "dps": 40.4,
+   "dps": 30.06,
    "speed": 3.7,
-   "dmgMin": 119,
-   "dmgMax": 180,
+   "dmgMin": 88,
+   "dmgMax": 133,
    "stats": {
     "intellect": 20,
     "spirit": 10
@@ -20827,7 +21079,13 @@
      "asap": 35,
      "rec": 35
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 119,
+    "dmgMax": 180,
+    "dps": 40.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9383,
@@ -21028,10 +21286,10 @@
    "obtain": 35,
    "ilvl": 40,
    "bind": "pickup",
-   "dps": 27.4,
+   "dps": 18.31,
    "speed": 1.7,
-   "dmgMin": 32,
-   "dmgMax": 61,
+   "dmgMin": 21,
+   "dmgMax": 40,
    "stats": {
     "intellect": 7,
     "spirit": 6
@@ -21060,7 +21318,13 @@
      "asap": 35,
      "rec": 35
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 32,
+    "dmgMax": 61,
+    "dps": 27.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9378,
@@ -21422,10 +21686,10 @@
    "obtain": 36,
    "ilvl": 41,
    "bind": "pickup",
-   "dps": 36.5,
+   "dps": 27.19,
    "speed": 3.3,
-   "dmgMin": 96,
-   "dmgMax": 145,
+   "dmgMin": 71,
+   "dmgMax": 108,
    "stats": {
     "stamina": 12,
     "intellect": 11,
@@ -21452,7 +21716,13 @@
      "asap": 36,
      "rec": 36
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 96,
+    "dmgMax": 145,
+    "dps": 36.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1664,
@@ -22296,10 +22566,10 @@
    "obtain": 37,
    "ilvl": 40,
    "bind": "pickup",
-   "dps": 27.5,
+   "dps": 18.31,
    "speed": 2.4,
-   "dmgMin": 46,
-   "dmgMax": 86,
+   "dmgMin": 30,
+   "dmgMax": 57,
    "stats": {
     "stamina": 5
    },
@@ -22347,7 +22617,13 @@
      "asap": 35,
      "rec": 37
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 46,
+    "dmgMax": 86,
+    "dps": 27.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 280607,
@@ -22358,10 +22634,10 @@
    "obtain": 37,
    "ilvl": 40,
    "bind": "pickup",
-   "dps": 27.5,
+   "dps": 18.31,
    "speed": 2.2,
-   "dmgMin": 42,
-   "dmgMax": 79,
+   "dmgMin": 28,
+   "dmgMax": 52,
    "stats": {
     "intellect": 6
    },
@@ -22408,7 +22684,13 @@
      "asap": 35,
      "rec": 37
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 79,
+    "dps": 27.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1602,
@@ -22631,10 +22913,10 @@
    "obtain": 37,
    "ilvl": 41,
    "bind": "pickup",
-   "dps": 22.9,
+   "dps": 15.47,
    "speed": 1.9,
-   "dmgMin": 30,
-   "dmgMax": 57,
+   "dmgMin": 20,
+   "dmgMax": 38,
    "stats": {
     "intellect": 7
    },
@@ -22677,7 +22959,13 @@
      "asap": 35,
      "rec": 37
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 30,
+    "dmgMax": 57,
+    "dps": 22.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 270070,
@@ -22688,10 +22976,10 @@
    "obtain": 37,
    "ilvl": 40,
    "bind": "pickup",
-   "dps": 22.1,
+   "dps": 14.88,
    "speed": 1.9,
-   "dmgMin": 29,
-   "dmgMax": 55,
+   "dmgMin": 19,
+   "dmgMax": 37,
    "stats": {
     "spirit": 7
    },
@@ -22734,7 +23022,13 @@
      "asap": 35,
      "rec": 37
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 29,
+    "dmgMax": 55,
+    "dps": 22.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19568,
@@ -22895,10 +23189,10 @@
    "obtain": 38,
    "ilvl": 43,
    "bind": "pickup",
-   "dps": 38,
+   "dps": 28.33,
    "speed": 2.8,
-   "dmgMin": 85,
-   "dmgMax": 128,
+   "dmgMin": 63,
+   "dmgMax": 95,
    "stats": {
     "spirit": 20
    },
@@ -22931,7 +23225,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 85,
+    "dmgMax": 128,
+    "dps": 38
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 868,
@@ -23301,10 +23601,10 @@
    "obtain": 38,
    "ilvl": 43,
    "bind": "pickup",
-   "dps": 28.9,
+   "dps": 19.54,
    "speed": 1.4,
-   "dmgMin": 28,
-   "dmgMax": 53,
+   "dmgMin": 19,
+   "dmgMax": 36,
    "stats": {
     "stamina": 5,
     "intellect": 8,
@@ -23328,7 +23628,13 @@
      "asap": 38,
      "rec": 38
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 28,
+    "dmgMax": 53,
+    "dps": 28.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272085,
@@ -23339,10 +23645,10 @@
    "obtain": 38,
    "ilvl": 43,
    "bind": "pickup",
-   "dps": 28.9,
+   "dps": 19.54,
    "speed": 1.4,
-   "dmgMin": 28,
-   "dmgMax": 53,
+   "dmgMin": 19,
+   "dmgMax": 36,
    "stats": {
     "stamina": 5,
     "intellect": 8,
@@ -23366,7 +23672,13 @@
      "asap": 38,
      "rec": 38
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 28,
+    "dmgMax": 53,
+    "dps": 28.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 274929,
@@ -23496,10 +23808,10 @@
    "obtain": 38,
    "ilvl": 35,
    "bind": "pickup",
-   "dps": 23,
+   "dps": 15.47,
    "speed": 2.3,
-   "dmgMin": 37,
-   "dmgMax": 69,
+   "dmgMin": 24,
+   "dmgMax": 46,
    "stats": {
     "stamina": 3,
     "spirit": 7
@@ -23537,7 +23849,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 37,
+    "dmgMax": 69,
+    "dps": 23
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 274928,
@@ -23656,10 +23974,10 @@
    "obtain": 39,
    "ilvl": 44,
    "bind": "pickup",
-   "dps": 38.9,
+   "dps": 28.91,
    "speed": 2.8,
-   "dmgMin": 87,
-   "dmgMax": 131,
+   "dmgMin": 64,
+   "dmgMax": 97,
    "stats": {
     "intellect": 12
    },
@@ -23694,7 +24012,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 87,
+    "dmgMax": 131,
+    "dps": 38.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9425,
@@ -24065,10 +24389,10 @@
    "obtain": 39,
    "ilvl": 44,
    "bind": "pickup",
-   "dps": 29.8,
+   "dps": 19.94,
    "speed": 2.7,
-   "dmgMin": 56,
-   "dmgMax": 105,
+   "dmgMin": 37,
+   "dmgMax": 70,
    "stats": {
     "stamina": 7,
     "spirit": 8
@@ -24106,7 +24430,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 56,
+    "dmgMax": 105,
+    "dps": 29.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 6831,
@@ -24231,10 +24561,10 @@
    "obtain": 39,
    "ilvl": 45,
    "bind": "pickup",
-   "dps": 26.6,
+   "dps": 17.82,
    "speed": 2.2,
-   "dmgMin": 41,
-   "dmgMax": 76,
+   "dmgMin": 27,
+   "dmgMax": 51,
    "stats": {
     "intellect": 8
    },
@@ -24279,7 +24609,13 @@
      "asap": 37,
      "rec": 39
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 41,
+    "dmgMax": 76,
+    "dps": 26.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 7942,
@@ -24847,10 +25183,10 @@
    "obtain": 40,
    "ilvl": 45,
    "bind": "pickup",
-   "dps": 30.3,
+   "dps": 20.34,
    "speed": 1.8,
-   "dmgMin": 38,
-   "dmgMax": 71,
+   "dmgMin": 25,
+   "dmgMax": 48,
    "stats": {
     "stamina": 9,
     "intellect": 5
@@ -24878,7 +25214,13 @@
      "asap": 40,
      "rec": 40
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 38,
+    "dmgMax": 71,
+    "dps": 30.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 277248,
@@ -24889,10 +25231,10 @@
    "obtain": 40,
    "ilvl": 45,
    "bind": "pickup",
-   "dps": 30.3,
+   "dps": 20.34,
    "speed": 1.7,
-   "dmgMin": 36,
-   "dmgMax": 67,
+   "dmgMin": 24,
+   "dmgMax": 45,
    "stats": {
     "stamina": 4,
     "intellect": 9
@@ -24915,7 +25257,13 @@
      "asap": 40,
      "rec": 40
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 36,
+    "dmgMax": 67,
+    "dps": 30.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9465,
@@ -25212,10 +25560,10 @@
    "obtain": 41,
    "ilvl": 46,
    "bind": "pickup",
-   "dps": 40.5,
+   "dps": 30.06,
    "speed": 3,
-   "dmgMin": 97,
-   "dmgMax": 146,
+   "dmgMin": 72,
+   "dmgMax": 108,
    "stats": {
     "stamina": 13
    },
@@ -25248,7 +25596,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 97,
+    "dmgMax": 146,
+    "dps": 40.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1720,
@@ -25862,10 +26216,10 @@
    "obtain": 41,
    "ilvl": 42,
    "bind": "pickup",
-   "dps": 23.9,
+   "dps": 16.08,
    "speed": 1.8,
-   "dmgMin": 30,
-   "dmgMax": 56,
+   "dmgMin": 20,
+   "dmgMax": 38,
    "stats": {
     "intellect": 7
    },
@@ -25908,7 +26262,13 @@
      "asap": 39,
      "rec": 41
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 30,
+    "dmgMax": 56,
+    "dps": 23.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 10627,
@@ -25997,10 +26357,10 @@
    "obtain": 42,
    "ilvl": 47,
    "bind": "equip",
-   "dps": 41.1,
+   "dps": 30.63,
    "speed": 2.3,
-   "dmgMin": 75,
-   "dmgMax": 114,
+   "dmgMin": 56,
+   "dmgMax": 85,
    "stats": {
     "spirit": 18
    },
@@ -26026,7 +26386,13 @@
      "asap": 42,
      "rec": 42
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 75,
+    "dmgMax": 114,
+    "dps": 41.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 271803,
@@ -26037,10 +26403,10 @@
    "obtain": 42,
    "ilvl": 42,
    "bind": "pickup",
-   "dps": 37.2,
+   "dps": 27.76,
    "speed": 3,
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 100,
    "stats": {
     "stamina": 16,
     "intellect": 12,
@@ -26086,7 +26452,13 @@
      "asap": 41,
      "rec": 42
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 37.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 871,
@@ -26178,10 +26550,10 @@
    "obtain": 42,
    "ilvl": 47,
    "bind": "pickup",
-   "dps": 31.7,
+   "dps": 21.13,
    "speed": 2.3,
-   "dmgMin": 51,
-   "dmgMax": 95,
+   "dmgMin": 34,
+   "dmgMax": 63,
    "stats": {
     "stamina": 10
    },
@@ -26214,7 +26586,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 51,
+    "dmgMax": 95,
+    "dps": 31.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 7954,
@@ -26266,10 +26644,10 @@
    "obtain": 42,
    "ilvl": 47,
    "bind": "pickup",
-   "dps": 31.6,
+   "dps": 21.13,
    "speed": 2.2,
-   "dmgMin": 48,
-   "dmgMax": 91,
+   "dmgMin": 32,
+   "dmgMax": 60,
    "stats": {},
    "bonus": {
     "spellPower": 54
@@ -26305,7 +26683,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 48,
+    "dmgMax": 91,
+    "dps": 31.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 274647,
@@ -26316,10 +26700,10 @@
    "obtain": 42,
    "ilvl": 47,
    "bind": "pickup",
-   "dps": 31.6,
+   "dps": 21.13,
    "speed": 1.6,
-   "dmgMin": 35,
-   "dmgMax": 66,
+   "dmgMin": 23,
+   "dmgMax": 44,
    "stats": {},
    "bonus": {
     "spellPower": 54
@@ -26351,7 +26735,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 35,
+    "dmgMax": 66,
+    "dps": 31.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 4091,
@@ -26519,10 +26909,10 @@
    "obtain": 42,
    "ilvl": 42,
    "bind": "pickup",
-   "dps": 28.6,
+   "dps": 19.15,
    "speed": 1.8,
-   "dmgMin": 41,
-   "dmgMax": 62,
+   "dmgMin": 27,
+   "dmgMax": 41,
    "stats": {
     "stamina": 3,
     "intellect": 6,
@@ -26568,7 +26958,13 @@
      "asap": 41,
      "rec": 42
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 41,
+    "dmgMax": 62,
+    "dps": 28.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1608,
@@ -26786,10 +27182,10 @@
    "obtain": 42,
    "ilvl": 43,
    "bind": "pickup",
-   "dps": 25,
+   "dps": 16.7,
    "speed": 1.8,
-   "dmgMin": 31,
-   "dmgMax": 59,
+   "dmgMin": 21,
+   "dmgMax": 39,
    "stats": {
     "stamina": 5,
     "intellect": 4
@@ -26834,7 +27230,13 @@
      "asap": 42,
      "rec": 42
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 31,
+    "dmgMax": 59,
+    "dps": 25
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 943,
@@ -26882,10 +27284,10 @@
    "obtain": 43,
    "ilvl": 48,
    "bind": "pickup",
-   "dps": 41.9,
+   "dps": 31.21,
    "speed": 2.7,
-   "dmgMin": 90,
-   "dmgMax": 136,
+   "dmgMin": 67,
+   "dmgMax": 101,
    "stats": {
     "stamina": 10,
     "intellect": 10
@@ -26924,7 +27326,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 90,
+    "dmgMax": 136,
+    "dps": 41.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13018,
@@ -27101,10 +27509,10 @@
    "obtain": 43,
    "ilvl": 47,
    "bind": "pickup",
-   "dps": 41.1,
+   "dps": 30.63,
    "speed": 3.3,
-   "dmgMin": 108,
-   "dmgMax": 163,
+   "dmgMin": 80,
+   "dmgMax": 121,
    "stats": {
     "strength": 10,
     "spirit": 18
@@ -27176,7 +27584,13 @@
      "asap": 40,
      "rec": 44
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 108,
+    "dmgMax": 163,
+    "dps": 41.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 3208,
@@ -27262,10 +27676,10 @@
    "obtain": 43,
    "ilvl": 48,
    "bind": "pickup",
-   "dps": 37.2,
+   "dps": 27.76,
    "speed": 2.7,
-   "dmgMin": 80,
-   "dmgMax": 121,
+   "dmgMin": 59,
+   "dmgMax": 90,
    "stats": {
     "stamina": 6,
     "intellect": 17
@@ -27310,7 +27724,13 @@
      "asap": 41,
      "rec": 43
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 80,
+    "dmgMax": 121,
+    "dps": 37.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 275011,
@@ -27933,10 +28353,10 @@
    "obtain": 44,
    "ilvl": 49,
    "bind": "pickup",
-   "dps": 42.7,
+   "dps": 31.78,
    "speed": 3.2,
-   "dmgMin": 109,
-   "dmgMax": 164,
+   "dmgMin": 81,
+   "dmgMax": 122,
    "stats": {
     "stamina": 19,
     "armor": 180
@@ -27970,7 +28390,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 109,
+    "dmgMax": 164,
+    "dps": 42.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 282007,
@@ -27981,10 +28407,10 @@
    "obtain": 44,
    "ilvl": 49,
    "bind": "pickup",
-   "dps": 42.7,
+   "dps": 31.78,
    "speed": 3,
-   "dmgMin": 102,
-   "dmgMax": 154,
+   "dmgMin": 76,
+   "dmgMax": 114,
    "stats": {
     "intellect": 19,
     "spirit": 19
@@ -28018,7 +28444,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 102,
+    "dmgMax": 154,
+    "dps": 42.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9481,
@@ -28111,10 +28543,10 @@
    "obtain": 44,
    "ilvl": 46,
    "bind": "pickup",
-   "dps": 35.7,
+   "dps": 26.55,
    "speed": 2.3,
-   "dmgMin": 65,
-   "dmgMax": 99,
+   "dmgMin": 48,
+   "dmgMax": 73,
    "stats": {
     "intellect": 8,
     "spirit": 15
@@ -28159,7 +28591,13 @@
      "asap": 42,
      "rec": 44
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 65,
+    "dmgMax": 99,
+    "dps": 35.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 10625,
@@ -28329,10 +28767,10 @@
    "obtain": 45,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 46.6,
+   "dps": 34.69,
    "speed": 2.5,
-   "dmgMin": 93,
-   "dmgMax": 140,
+   "dmgMin": 69,
+   "dmgMax": 104,
    "stats": {
     "spirit": 19
    },
@@ -28365,7 +28803,13 @@
      "asap": 45,
      "rec": 45
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 93,
+    "dmgMax": 140,
+    "dps": 46.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9477,
@@ -28536,10 +28980,10 @@
    "obtain": 45,
    "ilvl": 50,
    "bind": "pickup",
-   "dps": 43.3,
+   "dps": 32.35,
    "speed": 2.4,
-   "dmgMin": 83,
-   "dmgMax": 125,
+   "dmgMin": 62,
+   "dmgMax": 93,
    "stats": {
     "stamina": 19,
     "intellect": 19
@@ -28570,7 +29014,13 @@
      "asap": 45,
      "rec": 45
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 125,
+    "dps": 43.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 249454,
@@ -28581,10 +29031,10 @@
    "obtain": 45,
    "ilvl": 50,
    "bind": "pickup",
-   "dps": 43.3,
+   "dps": 32.35,
    "speed": 2.4,
-   "dmgMin": 83,
-   "dmgMax": 125,
+   "dmgMin": 62,
+   "dmgMax": 93,
    "stats": {
     "stamina": 19,
     "spirit": 19
@@ -28616,7 +29066,13 @@
      "asap": 45,
      "rec": 45
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 125,
+    "dps": 43.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15263,
@@ -28659,10 +29115,10 @@
    "obtain": 45,
    "ilvl": 48,
    "bind": "equip",
-   "dps": 37.3,
+   "dps": 27.76,
    "speed": 3.1,
-   "dmgMin": 92,
-   "dmgMax": 139,
+   "dmgMin": 68,
+   "dmgMax": 103,
    "stats": {
     "stamina": 15,
     "intellect": 10
@@ -28696,7 +29152,13 @@
       "group": false
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 92,
+    "dmgMax": 139,
+    "dps": 37.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 260213,
@@ -28753,10 +29215,10 @@
    "obtain": 45,
    "ilvl": 46,
    "bind": "pickup",
-   "dps": 35.6,
+   "dps": 26.55,
    "speed": 3.1,
-   "dmgMin": 88,
-   "dmgMax": 133,
+   "dmgMin": 65,
+   "dmgMax": 99,
    "stats": {
     "stamina": 4,
     "spirit": 17
@@ -28801,7 +29263,13 @@
      "asap": 43,
      "rec": 45
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 88,
+    "dmgMax": 133,
+    "dps": 35.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 9478,
@@ -29449,10 +29917,10 @@
    "obtain": 47,
    "ilvl": 50,
    "bind": "pickup",
-   "dps": 38.9,
+   "dps": 28.91,
    "speed": 3.7,
-   "dmgMin": 115,
-   "dmgMax": 173,
+   "dmgMin": 85,
+   "dmgMax": 128,
    "stats": {
     "stamina": 7,
     "intellect": 18
@@ -29497,7 +29965,13 @@
      "asap": 45,
      "rec": 47
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 115,
+    "dmgMax": 173,
+    "dps": 38.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 282014,
@@ -29508,10 +29982,10 @@
    "obtain": 47,
    "ilvl": 50,
    "bind": "equip",
-   "dps": 38.8,
+   "dps": 28.91,
    "speed": 2,
-   "dmgMin": 62,
-   "dmgMax": 93,
+   "dmgMin": 46,
+   "dmgMax": 69,
    "stats": {
     "stamina": 21
    },
@@ -29544,7 +30018,13 @@
       "group": false
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 62,
+    "dmgMax": 93,
+    "dps": 38.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 10826,
@@ -29555,10 +30035,10 @@
    "obtain": 47,
    "ilvl": 48,
    "bind": "pickup",
-   "dps": 37.3,
+   "dps": 27.76,
    "speed": 3.1,
-   "dmgMin": 92,
-   "dmgMax": 139,
+   "dmgMin": 68,
+   "dmgMax": 103,
    "stats": {
     "intellect": 5,
     "spirit": 18
@@ -29598,7 +30078,13 @@
      "asap": 43,
      "rec": 47
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 92,
+    "dmgMax": 139,
+    "dps": 37.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 10750,
@@ -30082,10 +30568,10 @@
    "obtain": 48,
    "ilvl": 53,
    "bind": "pickup",
-   "dps": 45.8,
+   "dps": 34.1,
    "speed": 3.8,
-   "dmgMin": 139,
-   "dmgMax": 209,
+   "dmgMin": 103,
+   "dmgMax": 156,
    "stats": {},
    "bonus": {
     "mp5": 11,
@@ -30158,7 +30644,13 @@
      "asap": 46,
      "rec": 48
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 139,
+    "dmgMax": 209,
+    "dps": 45.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 17730,
@@ -30645,10 +31137,10 @@
    "obtain": 48,
    "ilvl": 53,
    "bind": "pickup",
-   "dps": 35,
+   "dps": 23.52,
    "speed": 1.4,
-   "dmgMin": 34,
-   "dmgMax": 64,
+   "dmgMin": 23,
+   "dmgMax": 43,
    "stats": {
     "stamina": 7,
     "intellect": 10,
@@ -30672,7 +31164,13 @@
      "asap": 48,
      "rec": 48
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 34,
+    "dmgMax": 64,
+    "dps": 35
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272084,
@@ -30683,10 +31181,10 @@
    "obtain": 48,
    "ilvl": 53,
    "bind": "pickup",
-   "dps": 35,
+   "dps": 23.52,
    "speed": 1.4,
-   "dmgMin": 34,
-   "dmgMax": 64,
+   "dmgMin": 23,
+   "dmgMax": 43,
    "stats": {
     "stamina": 7,
     "intellect": 10,
@@ -30710,7 +31208,13 @@
      "asap": 48,
      "rec": 48
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 34,
+    "dmgMax": 64,
+    "dps": 35
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15228,
@@ -30865,10 +31369,10 @@
    "obtain": 49,
    "ilvl": 54,
    "bind": "equip",
-   "dps": 51.29,
+   "dps": 38.24,
    "speed": 3.1,
-   "dmgMin": 127,
-   "dmgMax": 191,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "stats": {
     "stamina": 15,
     "intellect": 29,
@@ -30893,7 +31397,13 @@
      "asap": 49,
      "rec": 49
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 127,
+    "dmgMax": 191,
+    "dps": 51.29
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1607,
@@ -30939,10 +31449,10 @@
    "obtain": 49,
    "ilvl": 54,
    "bind": "pickup",
-   "dps": 46.5,
+   "dps": 34.69,
    "speed": 3.4,
-   "dmgMin": 126,
-   "dmgMax": 190,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "stats": {
     "stamina": 16,
     "spirit": 16
@@ -30967,7 +31477,13 @@
      "asap": 49,
      "rec": 49
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 126,
+    "dmgMax": 190,
+    "dps": 46.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 287025,
@@ -30978,10 +31494,10 @@
    "obtain": 49,
    "ilvl": 54,
    "bind": "equip",
-   "dps": 46.5,
+   "dps": 34.69,
    "speed": 2.4,
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 100,
    "stats": {
     "stamina": 21,
     "intellect": 21
@@ -31006,7 +31522,13 @@
      "asap": 49,
      "rec": 49
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 46.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12769,
@@ -31094,10 +31616,10 @@
    "obtain": 49,
    "ilvl": 53,
    "bind": "pickup",
-   "dps": 45.9,
+   "dps": 34.1,
    "speed": 2.9,
-   "dmgMin": 106,
-   "dmgMax": 160,
+   "dmgMin": 79,
+   "dmgMax": 119,
    "stats": {
     "stamina": 10,
     "intellect": 12
@@ -31137,7 +31659,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 106,
+    "dmgMax": 160,
+    "dps": 45.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12772,
@@ -31304,10 +31832,10 @@
    "obtain": 49,
    "ilvl": 54,
    "bind": "pickup",
-   "dps": 35.9,
+   "dps": 23.93,
    "speed": 1.6,
-   "dmgMin": 40,
-   "dmgMax": 75,
+   "dmgMin": 26,
+   "dmgMax": 50,
    "stats": {
     "intellect": 11
    },
@@ -31331,7 +31859,13 @@
      "asap": 49,
      "rec": 49
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 75,
+    "dps": 35.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 1721,
@@ -31501,10 +32035,10 @@
    "obtain": 49,
    "ilvl": 52,
    "bind": "equip",
-   "dps": 31,
+   "dps": 20.73,
    "speed": 2.6,
-   "dmgMin": 56,
-   "dmgMax": 105,
+   "dmgMin": 37,
+   "dmgMax": 70,
    "stats": {
     "stamina": 5,
     "intellect": 6
@@ -31538,7 +32072,13 @@
       "group": false
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 56,
+    "dmgMax": 105,
+    "dps": 31
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 17780,
@@ -32401,10 +32941,10 @@
    "obtain": 51,
    "ilvl": 56,
    "bind": "equip",
-   "dps": 48.2,
+   "dps": 35.87,
    "speed": 3.4,
-   "dmgMin": 131,
-   "dmgMax": 197,
+   "dmgMin": 97,
+   "dmgMax": 146,
    "stats": {
     "stamina": 20,
     "intellect": 17
@@ -32431,7 +32971,13 @@
      "asap": 51,
      "rec": 51
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 131,
+    "dmgMax": 197,
+    "dps": 48.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 11803,
@@ -32633,10 +33179,10 @@
    "obtain": 51,
    "ilvl": 55,
    "bind": "pickup",
-   "dps": 42.6,
+   "dps": 31.78,
    "speed": 2.5,
-   "dmgMin": 85,
-   "dmgMax": 128,
+   "dmgMin": 63,
+   "dmgMax": 95,
    "stats": {
     "stamina": 16,
     "intellect": 16
@@ -32680,7 +33226,13 @@
      "asap": 49,
      "rec": 51
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 85,
+    "dmgMax": 128,
+    "dps": 42.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 260166,
@@ -33033,10 +33585,10 @@
    "obtain": 52,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 49,
+   "dps": 36.45,
    "speed": 3.6,
-   "dmgMin": 141,
-   "dmgMax": 212,
+   "dmgMin": 104,
+   "dmgMax": 157,
    "stats": {
     "intellect": 15,
     "spirit": 21
@@ -33064,7 +33616,13 @@
      "asap": 52,
      "rec": 52
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 141,
+    "dmgMax": 212,
+    "dps": 49
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 11921,
@@ -33168,10 +33726,10 @@
    "obtain": 52,
    "ilvl": 52,
    "bind": "pickup",
-   "dps": 45,
+   "dps": 33.52,
    "speed": 2.5,
-   "dmgMin": 90,
-   "dmgMax": 135,
+   "dmgMin": 67,
+   "dmgMax": 101,
    "stats": {
     "strength": 10,
     "stamina": 10,
@@ -33220,7 +33778,13 @@
      "asap": 51,
      "rec": 52
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 90,
+    "dmgMax": 135,
+    "dps": 45
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12000,
@@ -33351,10 +33915,10 @@
    "obtain": 52,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 37.7,
+   "dps": 25.14,
    "speed": 1.5,
-   "dmgMin": 39,
-   "dmgMax": 74,
+   "dmgMin": 26,
+   "dmgMax": 49,
    "stats": {
     "stamina": 12
    },
@@ -33376,7 +33940,13 @@
      "asap": 52,
      "rec": 52
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 39,
+    "dmgMax": 74,
+    "dps": 37.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 280077,
@@ -33387,10 +33957,10 @@
    "obtain": 52,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 37.7,
+   "dps": 25.14,
    "speed": 2.2,
-   "dmgMin": 58,
-   "dmgMax": 108,
+   "dmgMin": 38,
+   "dmgMax": 72,
    "stats": {
     "stamina": 6,
     "spirit": 9
@@ -33419,7 +33989,13 @@
      "asap": 52,
      "rec": 52
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 58,
+    "dmgMax": 108,
+    "dps": 37.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 11923,
@@ -33430,10 +34006,10 @@
    "obtain": 52,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 37.6,
+   "dps": 25.14,
    "speed": 2.7,
-   "dmgMin": 71,
-   "dmgMax": 132,
+   "dmgMin": 47,
+   "dmgMax": 88,
    "stats": {},
    "bonus": {
     "spellDamage": 41,
@@ -33512,7 +34088,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 71,
+    "dmgMax": 132,
+    "dps": 37.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12781,
@@ -33997,10 +34579,10 @@
    "obtain": 53,
    "ilvl": 58,
    "bind": "pickup",
-   "dps": 49.7,
+   "dps": 37.04,
    "speed": 3.2,
-   "dmgMin": 127,
-   "dmgMax": 191,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "stats": {
     "stamina": 19,
     "intellect": 23
@@ -34023,7 +34605,13 @@
      "asap": 53,
      "rec": 53
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 127,
+    "dmgMax": 191,
+    "dps": 49.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15276,
@@ -34098,10 +34686,10 @@
    "obtain": 53,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 37.5,
+   "dps": 25.14,
    "speed": 1.8,
-   "dmgMin": 47,
-   "dmgMax": 88,
+   "dmgMin": 31,
+   "dmgMax": 59,
    "stats": {
     "intellect": 5
    },
@@ -34137,7 +34725,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 47,
+    "dmgMax": 88,
+    "dps": 37.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12792,
@@ -34465,10 +35059,10 @@
    "obtain": 54,
    "ilvl": 58,
    "bind": "pickup",
-   "dps": 49.6,
+   "dps": 37.04,
    "speed": 2.8,
-   "dmgMin": 111,
-   "dmgMax": 167,
+   "dmgMin": 82,
+   "dmgMax": 124,
    "stats": {
     "stamina": 8,
     "intellect": 18,
@@ -34508,7 +35102,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 111,
+    "dmgMax": 167,
+    "dps": 49.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 11816,
@@ -34706,10 +35306,10 @@
    "obtain": 54,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 37.7,
+   "dps": 25.14,
    "speed": 1.5,
-   "dmgMin": 39,
-   "dmgMax": 74,
+   "dmgMin": 26,
+   "dmgMax": 49,
    "stats": {
     "stamina": 5,
     "intellect": 6,
@@ -34782,7 +35382,13 @@
      "asap": 54,
      "rec": 54
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 39,
+    "dmgMax": 74,
+    "dps": 37.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13408,
@@ -35007,10 +35613,10 @@
    "obtain": 54,
    "ilvl": 54,
    "bind": "pickup",
-   "dps": 32.2,
+   "dps": 21.52,
    "speed": 1.6,
-   "dmgMin": 36,
-   "dmgMax": 67,
+   "dmgMin": 24,
+   "dmgMax": 45,
    "stats": {
     "intellect": 8,
     "spirit": 5
@@ -35053,7 +35659,13 @@
      "asap": 54,
      "rec": 54
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 36,
+    "dmgMax": 67,
+    "dps": 32.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15862,
@@ -35250,10 +35862,10 @@
    "obtain": 55,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 56.5,
+   "dps": 42.09,
    "speed": 3.4,
-   "dmgMin": 153,
-   "dmgMax": 231,
+   "dmgMin": 114,
+   "dmgMax": 172,
    "stats": {
     "intellect": 15,
     "stamina": 18,
@@ -35281,7 +35893,13 @@
      "asap": 55,
      "rec": 55
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 153,
+    "dmgMax": 231,
+    "dps": 56.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20220,
@@ -35292,10 +35910,10 @@
    "obtain": 55,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 56.5,
+   "dps": 42.09,
    "speed": 3.4,
-   "dmgMin": 153,
-   "dmgMax": 231,
+   "dmgMin": 114,
+   "dmgMax": 172,
    "stats": {
     "intellect": 15,
     "stamina": 18,
@@ -35323,7 +35941,13 @@
      "asap": 55,
      "rec": 55
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 153,
+    "dmgMax": 231,
+    "dps": 56.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 227880,
@@ -35381,10 +36005,10 @@
    "obtain": 55,
    "ilvl": 59,
    "bind": "pickup",
-   "dps": 50.5,
+   "dps": 37.63,
    "speed": 3.3,
-   "dmgMin": 133,
-   "dmgMax": 200,
+   "dmgMin": 99,
+   "dmgMax": 149,
    "stats": {
     "stamina": 16,
     "intellect": 21,
@@ -35419,7 +36043,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 133,
+    "dmgMax": 200,
+    "dps": 50.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13285,
@@ -35636,10 +36266,10 @@
    "obtain": 55,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 43.2,
+   "dps": 29.03,
    "speed": 1.7,
-   "dmgMin": 51,
-   "dmgMax": 96,
+   "dmgMin": 34,
+   "dmgMax": 64,
    "stats": {
     "stamina": 8,
     "armor": 30
@@ -35666,7 +36296,13 @@
      "asap": 55,
      "rec": 55
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 51,
+    "dmgMax": 96,
+    "dps": 43.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20214,
@@ -35677,10 +36313,10 @@
    "obtain": 55,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 43.2,
+   "dps": 29.03,
    "speed": 1.7,
-   "dmgMin": 51,
-   "dmgMax": 96,
+   "dmgMin": 34,
+   "dmgMax": 64,
    "stats": {
     "stamina": 8,
     "armor": 30
@@ -35707,7 +36343,13 @@
      "asap": 55,
      "rec": 55
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 51,
+    "dmgMax": 96,
+    "dps": 43.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 18498,
@@ -35853,10 +36495,10 @@
    "obtain": 55,
    "ilvl": 60,
    "bind": "equip",
-   "dps": 39.4,
+   "dps": 26.37,
    "speed": 1.8,
-   "dmgMin": 49,
-   "dmgMax": 93,
+   "dmgMin": 33,
+   "dmgMax": 62,
    "stats": {
     "stamina": 6
    },
@@ -35879,7 +36521,13 @@
      "asap": 55,
      "rec": 55
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 49,
+    "dmgMax": 93,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12795,
@@ -35930,10 +36578,10 @@
    "obtain": 55,
    "ilvl": 59,
    "bind": "pickup",
-   "dps": 38.7,
+   "dps": 25.95,
    "speed": 2.3,
-   "dmgMin": 62,
-   "dmgMax": 116,
+   "dmgMin": 41,
+   "dmgMax": 78,
    "stats": {
     "intellect": 5
    },
@@ -35971,7 +36619,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 62,
+    "dmgMax": 116,
+    "dps": 38.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12062,
@@ -36037,10 +36691,10 @@
    "obtain": 56,
    "ilvl": 61,
    "bind": "equip",
-   "dps": 57.5,
+   "dps": 42.8,
    "speed": 3.2,
-   "dmgMin": 147,
-   "dmgMax": 221,
+   "dmgMin": 109,
+   "dmgMax": 164,
    "stats": {
     "intellect": 26
    },
@@ -36063,7 +36717,13 @@
      "asap": 56,
      "rec": 56
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 147,
+    "dmgMax": 221,
+    "dps": 57.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 287046,
@@ -36213,10 +36873,10 @@
    "obtain": 56,
    "ilvl": 59,
    "bind": "pickup",
-   "dps": 50.5,
+   "dps": 37.63,
    "speed": 3.3,
-   "dmgMin": 133,
-   "dmgMax": 200,
+   "dmgMin": 99,
+   "dmgMax": 149,
    "stats": {
     "stamina": 11,
     "spirit": 10
@@ -36255,7 +36915,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 133,
+    "dmgMax": 200,
+    "dps": 50.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15266,
@@ -36992,10 +37658,10 @@
    "obtain": 56,
    "ilvl": 59,
    "bind": "pickup",
-   "dps": 35.3,
+   "dps": 23.52,
    "speed": 1.8,
-   "dmgMin": 44,
-   "dmgMax": 83,
+   "dmgMin": 29,
+   "dmgMax": 55,
    "stats": {
     "intellect": 3
    },
@@ -37038,7 +37704,13 @@
      "asap": 54,
      "rec": 56
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 44,
+    "dmgMax": 83,
+    "dps": 35.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 274383,
@@ -37251,10 +37923,10 @@
    "obtain": 56,
    "ilvl": 57,
    "bind": "pickup",
-   "dps": 33.9,
+   "dps": 22.71,
    "speed": 1.8,
-   "dmgMin": 42,
-   "dmgMax": 80,
+   "dmgMin": 28,
+   "dmgMax": 53,
    "stats": {
     "stamina": 5,
     "spirit": 8
@@ -37297,7 +37969,13 @@
      "asap": 54,
      "rec": 56
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 80,
+    "dps": 33.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15418,
@@ -37364,10 +38042,10 @@
    "obtain": 57,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 53.1,
+   "dps": 39.48,
    "speed": 2.1,
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 99,
    "stats": {
     "stamina": 21,
     "intellect": 26
@@ -37405,7 +38083,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 53.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13983,
@@ -37536,10 +38220,10 @@
    "obtain": 57,
    "ilvl": 61,
    "bind": "pickup",
-   "dps": 52.2,
+   "dps": 38.85,
    "speed": 3,
-   "dmgMin": 125,
-   "dmgMax": 188,
+   "dmgMin": 93,
+   "dmgMax": 140,
    "stats": {
     "intellect": 24,
     "armor": 110
@@ -37577,7 +38261,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 125,
+    "dmgMax": 188,
+    "dps": 52.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13393,
@@ -37636,10 +38326,10 @@
    "obtain": 57,
    "ilvl": 61,
    "bind": "pickup",
-   "dps": 52.1,
+   "dps": 38.85,
    "speed": 2.1,
-   "dmgMin": 87,
-   "dmgMax": 132,
+   "dmgMin": 65,
+   "dmgMax": 98,
    "stats": {
     "stamina": 12,
     "intellect": 25
@@ -37677,7 +38367,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 87,
+    "dmgMax": 132,
+    "dps": 52.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 22406,
@@ -37688,10 +38384,10 @@
    "obtain": 57,
    "ilvl": 61,
    "bind": "pickup",
-   "dps": 52.1,
+   "dps": 38.85,
    "speed": 2.1,
-   "dmgMin": 87,
-   "dmgMax": 132,
+   "dmgMin": 65,
+   "dmgMax": 98,
    "stats": {
     "spirit": 12
    },
@@ -37729,7 +38425,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 87,
+    "dmgMax": 132,
+    "dps": 52.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 23124,
@@ -37796,10 +38498,10 @@
    "obtain": 57,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 51.4,
+   "dps": 38.24,
    "speed": 3.7,
-   "dmgMin": 152,
-   "dmgMax": 228,
+   "dmgMin": 113,
+   "dmgMax": 170,
    "stats": {
     "stamina": 22,
     "intellect": 16
@@ -37833,7 +38535,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 152,
+    "dmgMax": 228,
+    "dps": 51.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 276403,
@@ -37946,10 +38654,10 @@
    "obtain": 57,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 51.2,
+   "dps": 38.24,
    "speed": 2.4,
-   "dmgMin": 98,
-   "dmgMax": 148,
+   "dmgMin": 73,
+   "dmgMax": 110,
    "stats": {
     "intellect": 12,
     "spirit": 29
@@ -37991,7 +38699,13 @@
      "asap": 57,
      "rec": 57
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 98,
+    "dmgMax": 148,
+    "dps": 51.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 260215,
@@ -38055,10 +38769,10 @@
    "obtain": 57,
    "ilvl": 62,
    "bind": "equip",
-   "dps": 45,
+   "dps": 30.01,
    "speed": 1.6,
-   "dmgMin": 50,
-   "dmgMax": 94,
+   "dmgMin": 33,
+   "dmgMax": 62,
    "stats": {
     "intellect": 13,
     "spirit": 10
@@ -38083,7 +38797,13 @@
      "asap": 57,
      "rec": 57
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 50,
+    "dmgMax": 94,
+    "dps": 45
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 275291,
@@ -38094,10 +38814,10 @@
    "obtain": 57,
    "ilvl": 58,
    "bind": "pickup",
-   "dps": 44.8,
+   "dps": 33.52,
    "speed": 3.3,
-   "dmgMin": 118,
-   "dmgMax": 178,
+   "dmgMin": 88,
+   "dmgMax": 133,
    "stats": {
     "stamina": 13,
     "intellect": 12,
@@ -38136,7 +38856,13 @@
      "asap": 55,
      "rec": 57
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 118,
+    "dmgMax": 178,
+    "dps": 44.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12794,
@@ -38602,10 +39328,10 @@
    "obtain": 57,
    "ilvl": 61,
    "bind": "pickup",
-   "dps": 40,
+   "dps": 26.8,
    "speed": 2.7,
-   "dmgMin": 75,
-   "dmgMax": 141,
+   "dmgMin": 50,
+   "dmgMax": 94,
    "stats": {
     "stamina": 5
    },
@@ -38643,7 +39369,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 75,
+    "dmgMax": 141,
+    "dps": 40
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20657,
@@ -38706,10 +39438,10 @@
    "obtain": 57,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 39.4,
+   "dps": 26.37,
    "speed": 2.4,
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "stats": {
     "stamina": 10,
     "spirit": 10
@@ -38743,7 +39475,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 276419,
@@ -38986,10 +39724,10 @@
    "obtain": 57,
    "ilvl": 58,
    "bind": "pickup",
-   "dps": 34.5,
+   "dps": 23.12,
    "speed": 2,
-   "dmgMin": 48,
-   "dmgMax": 90,
+   "dmgMin": 32,
+   "dmgMax": 60,
    "stats": {
     "intellect": 13
    },
@@ -39025,7 +39763,13 @@
      "asap": 55,
      "rec": 57
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 48,
+    "dmgMax": 90,
+    "dps": 34.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15706,
@@ -39167,10 +39911,10 @@
    "obtain": 58,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 58.4,
+   "dps": 43.51,
    "speed": 2.9,
-   "dmgMin": 135,
-   "dmgMax": 204,
+   "dmgMin": 100,
+   "dmgMax": 151,
    "stats": {
     "stamina": 30,
     "spirit": 20
@@ -39207,7 +39951,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 135,
+    "dmgMax": 204,
+    "dps": 58.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19566,
@@ -39338,10 +40088,10 @@
    "obtain": 58,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 53.9,
+   "dps": 40.11,
    "speed": 2.7,
-   "dmgMin": 116,
-   "dmgMax": 175,
+   "dmgMin": 86,
+   "dmgMax": 130,
    "stats": {
     "stamina": 14,
     "intellect": 20,
@@ -39366,7 +40116,13 @@
      "asap": 58,
      "rec": 58
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 116,
+    "dmgMax": 175,
+    "dps": 53.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 280023,
@@ -39377,10 +40133,10 @@
    "obtain": 58,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 53.9,
+   "dps": 40.11,
    "speed": 3.2,
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 102,
+   "dmgMax": 154,
    "stats": {
     "intellect": 19
    },
@@ -39406,7 +40162,13 @@
      "asap": 58,
      "rec": 58
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 53.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 250617,
@@ -39740,10 +40502,10 @@
    "obtain": 58,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 53.1,
+   "dps": 39.48,
    "speed": 2.1,
-   "dmgMin": 89,
-   "dmgMax": 134,
+   "dmgMin": 66,
+   "dmgMax": 99,
    "stats": {
     "stamina": 15,
     "intellect": 15,
@@ -39782,7 +40544,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 89,
+    "dmgMax": 134,
+    "dps": 53.1
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13372,
@@ -40072,10 +40840,10 @@
    "obtain": 58,
    "ilvl": 61,
    "bind": "pickup",
-   "dps": 47.2,
+   "dps": 35.28,
    "speed": 2.5,
-   "dmgMin": 94,
-   "dmgMax": 142,
+   "dmgMin": 70,
+   "dmgMax": 106,
    "stats": {
     "stamina": 20,
     "intellect": 15
@@ -40116,7 +40884,13 @@
      "asap": 56,
      "rec": 58
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 94,
+    "dmgMax": 142,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 10698,
@@ -40487,10 +41261,10 @@
    "obtain": 58,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 41.4,
+   "dps": 27.66,
    "speed": 1.4,
-   "dmgMin": 40,
-   "dmgMax": 76,
+   "dmgMin": 27,
+   "dmgMax": 50,
    "stats": {
     "stamina": 8,
     "intellect": 11,
@@ -40514,7 +41288,13 @@
      "asap": 58,
      "rec": 58
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 76,
+    "dps": 41.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272083,
@@ -40525,10 +41305,10 @@
    "obtain": 58,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 41.4,
+   "dps": 27.66,
    "speed": 1.4,
-   "dmgMin": 40,
-   "dmgMax": 76,
+   "dmgMin": 27,
+   "dmgMax": 50,
    "stats": {
     "stamina": 8,
     "intellect": 11,
@@ -40552,7 +41332,13 @@
      "asap": 58,
      "rec": 58
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 76,
+    "dps": 41.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 5267,
@@ -40829,10 +41615,10 @@
    "obtain": 58,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 40.7,
+   "dps": 27.23,
    "speed": 1.4,
-   "dmgMin": 40,
-   "dmgMax": 74,
+   "dmgMin": 26,
+   "dmgMax": 50,
    "stats": {
     "stamina": 15
    },
@@ -40868,7 +41654,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 40,
+    "dmgMax": 74,
+    "dps": 40.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 18376,
@@ -40929,10 +41721,10 @@
    "obtain": 58,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 40.6,
+   "dps": 27.23,
    "speed": 1.6,
-   "dmgMin": 45,
-   "dmgMax": 85,
+   "dmgMin": 30,
+   "dmgMax": 57,
    "stats": {
     "intellect": 8
    },
@@ -40968,7 +41760,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 45,
+    "dmgMax": 85,
+    "dps": 40.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 18737,
@@ -41030,10 +41828,10 @@
    "obtain": 58,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 39.4,
+   "dps": 26.37,
    "speed": 2.4,
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "stats": {
     "stamina": 10
    },
@@ -41070,7 +41868,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20317,
@@ -41329,10 +42133,10 @@
    "obtain": 59,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 53.9,
+   "dps": 40.11,
    "speed": 2.7,
-   "dmgMin": 116,
-   "dmgMax": 175,
+   "dmgMin": 86,
+   "dmgMax": 130,
    "stats": {
     "stamina": 10,
     "intellect": 26,
@@ -41371,7 +42175,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 116,
+    "dmgMax": 175,
+    "dps": 53.9
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12969,
@@ -41430,10 +42240,10 @@
    "obtain": 59,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 53,
+   "dps": 39.48,
    "speed": 3,
-   "dmgMin": 127,
-   "dmgMax": 191,
+   "dmgMin": 94,
+   "dmgMax": 142,
    "stats": {
     "stamina": 6,
     "intellect": 30,
@@ -41482,7 +42292,13 @@
      "asap": 57,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 127,
+    "dmgMax": 191,
+    "dps": 53
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 18759,
@@ -41543,10 +42359,10 @@
    "obtain": 59,
    "ilvl": 62,
    "bind": "pickup",
-   "dps": 48.2,
+   "dps": 35.87,
    "speed": 3.4,
-   "dmgMin": 131,
-   "dmgMax": 197,
+   "dmgMin": 97,
+   "dmgMax": 146,
    "stats": {
     "stamina": 11,
     "intellect": 22
@@ -41587,7 +42403,13 @@
      "asap": 58,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 131,
+    "dmgMax": 197,
+    "dps": 48.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 275648,
@@ -41598,10 +42420,10 @@
    "obtain": 59,
    "ilvl": 59,
    "bind": "pickup",
-   "dps": 45.8,
+   "dps": 34.1,
    "speed": 3.1,
-   "dmgMin": 113,
-   "dmgMax": 171,
+   "dmgMin": 84,
+   "dmgMax": 127,
    "stats": {
     "spirit": 19
    },
@@ -41639,7 +42461,13 @@
      "asap": 56,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 113,
+    "dmgMax": 171,
+    "dps": 45.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12590,
@@ -41749,10 +42577,10 @@
    "obtain": 59,
    "ilvl": 66,
    "bind": "pickup",
-   "dps": 43.2,
+   "dps": 29.03,
    "speed": 1.4,
-   "dmgMin": 42,
-   "dmgMax": 79,
+   "dmgMin": 28,
+   "dmgMax": 53,
    "stats": {
     "stamina": 7,
     "intellect": 8
@@ -41860,7 +42688,13 @@
      "asap": 55,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 42,
+    "dmgMax": 79,
+    "dps": 43.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20648,
@@ -42008,10 +42842,10 @@
    "obtain": 59,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 41.3,
+   "dps": 27.66,
    "speed": 1.5,
-   "dmgMin": 43,
-   "dmgMax": 81,
+   "dmgMin": 29,
+   "dmgMax": 54,
    "stats": {
     "stamina": 6,
     "intellect": 10,
@@ -42050,7 +42884,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 43,
+    "dmgMax": 81,
+    "dps": 41.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 13349,
@@ -42061,10 +42901,10 @@
    "obtain": 59,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 41.2,
+   "dps": 27.66,
    "speed": 2.4,
-   "dmgMin": 69,
-   "dmgMax": 129,
+   "dmgMin": 46,
+   "dmgMax": 86,
    "stats": {
     "stamina": 5
    },
@@ -42100,7 +42940,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 69,
+    "dmgMax": 129,
+    "dps": 41.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 12709,
@@ -42439,10 +43285,10 @@
    "obtain": 59,
    "ilvl": 60,
    "bind": "pickup",
-   "dps": 39.4,
+   "dps": 26.37,
    "speed": 2.4,
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "stats": {
     "stamina": 8,
     "intellect": 10,
@@ -42482,7 +43328,13 @@
      "asap": 54,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 39.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 15240,
@@ -42557,10 +43409,10 @@
    "obtain": 59,
    "ilvl": 59,
    "bind": "pickup",
-   "dps": 35,
+   "dps": 23.52,
    "speed": 1.6,
-   "dmgMin": 39,
-   "dmgMax": 73,
+   "dmgMin": 26,
+   "dmgMax": 49,
    "stats": {
     "spirit": 4
    },
@@ -42600,7 +43452,13 @@
      "asap": 56,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 39,
+    "dmgMax": 73,
+    "dps": 35
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 275698,
@@ -42611,10 +43469,10 @@
    "obtain": 59,
    "ilvl": 58,
    "bind": "pickup",
-   "dps": 34.6,
+   "dps": 23.12,
    "speed": 2.5,
-   "dmgMin": 60,
-   "dmgMax": 113,
+   "dmgMin": 40,
+   "dmgMax": 75,
    "stats": {
     "intellect": 11
    },
@@ -42653,7 +43511,13 @@
      "asap": 54,
      "rec": 59
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 60,
+    "dmgMax": 113,
+    "dps": 34.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 275700,
@@ -43010,10 +43874,10 @@
    "obtain": 60,
    "ilvl": 79,
    "bind": "pickup",
-   "dps": 78.8,
+   "dps": 58.69,
    "speed": 3,
-   "dmgMin": 189,
-   "dmgMax": 284,
+   "dmgMin": 140,
+   "dmgMax": 211,
    "stats": {
     "stamina": 32,
     "intellect": 33
@@ -43056,7 +43920,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 189,
+    "dmgMax": 284,
+    "dps": 78.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 21275,
@@ -43067,10 +43937,10 @@
    "obtain": 60,
    "ilvl": 79,
    "bind": "pickup",
-   "dps": 78.8,
+   "dps": 58.69,
    "speed": 3,
-   "dmgMin": 189,
-   "dmgMax": 284,
+   "dmgMin": 140,
+   "dmgMax": 211,
    "stats": {
     "stamina": 23,
     "intellect": 24
@@ -43113,7 +43983,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 189,
+    "dmgMax": 284,
+    "dps": 78.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 18830,
@@ -43366,10 +44242,10 @@
    "obtain": 60,
    "ilvl": 78,
    "bind": "pickup",
-   "dps": 77.3,
+   "dps": 57.63,
    "speed": 3,
-   "dmgMin": 185,
-   "dmgMax": 279,
+   "dmgMin": 138,
+   "dmgMax": 207,
    "stats": {
     "stamina": 41,
     "intellect": 23,
@@ -43396,7 +44272,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 185,
+    "dmgMax": 279,
+    "dps": 77.3
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 20238,
@@ -44217,10 +45099,10 @@
    "obtain": 60,
    "ilvl": 84,
    "bind": "pickup",
-   "dps": 66.4,
+   "dps": 44.43,
    "speed": 1.8,
-   "dmgMin": 83,
-   "dmgMax": 156,
+   "dmgMin": 55,
+   "dmgMax": 104,
    "stats": {
     "stamina": 10,
     "intellect": 19
@@ -44245,7 +45127,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 156,
+    "dps": 66.4
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 21126,
@@ -44762,10 +45650,10 @@
    "obtain": 60,
    "ilvl": 66,
    "bind": "pickup",
-   "dps": 62.6,
+   "dps": 46.55,
    "speed": 3.3,
-   "dmgMin": 165,
-   "dmgMax": 248,
+   "dmgMin": 122,
+   "dmgMax": 184,
    "stats": {
     "stamina": 10,
     "intellect": 10
@@ -44790,7 +45678,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 165,
+    "dmgMax": 248,
+    "dps": 62.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 17073,
@@ -45165,10 +46059,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 61.5,
+   "dps": 45.76,
    "speed": 3,
-   "dmgMin": 147,
-   "dmgMax": 222,
+   "dmgMin": 109,
+   "dmgMax": 165,
    "stats": {
     "stamina": 36,
     "intellect": 20
@@ -45192,7 +46086,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 147,
+    "dmgMax": 222,
+    "dps": 61.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272850,
@@ -45203,10 +46103,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 61.5,
+   "dps": 45.76,
    "speed": 3,
-   "dmgMin": 147,
-   "dmgMax": 222,
+   "dmgMin": 109,
+   "dmgMax": 165,
    "stats": {
     "stamina": 36,
     "intellect": 20
@@ -45230,7 +46130,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 147,
+    "dmgMax": 222,
+    "dps": 61.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19944,
@@ -45773,10 +46679,10 @@
    "obtain": 60,
    "ilvl": 78,
    "bind": "pickup",
-   "dps": 59.5,
+   "dps": 39.74,
    "speed": 2,
-   "dmgMin": 83,
-   "dmgMax": 155,
+   "dmgMin": 55,
+   "dmgMax": 103,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -45803,7 +46709,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 155,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 23454,
@@ -45814,10 +46726,10 @@
    "obtain": 60,
    "ilvl": 78,
    "bind": "pickup",
-   "dps": 59.5,
+   "dps": 39.74,
    "speed": 2.9,
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 92,
+   "dmgMax": 138,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -45845,7 +46757,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 23464,
@@ -45856,10 +46774,10 @@
    "obtain": 60,
    "ilvl": 78,
    "bind": "pickup",
-   "dps": 59.5,
+   "dps": 39.74,
    "speed": 2.9,
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 92,
+   "dmgMax": 138,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -45887,7 +46805,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 23466,
@@ -45898,10 +46822,10 @@
    "obtain": 60,
    "ilvl": 78,
    "bind": "pickup",
-   "dps": 59.5,
+   "dps": 39.74,
    "speed": 2,
-   "dmgMin": 83,
-   "dmgMax": 155,
+   "dmgMin": 55,
+   "dmgMax": 103,
    "stats": {
     "stamina": 14,
     "intellect": 8
@@ -45928,7 +46852,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 83,
+    "dmgMax": 155,
+    "dps": 59.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 18827,
@@ -46600,10 +47530,10 @@
    "obtain": 60,
    "ilvl": 76,
    "bind": "pickup",
-   "dps": 57.5,
+   "dps": 38.33,
    "speed": 1.8,
-   "dmgMin": 72,
-   "dmgMax": 135,
+   "dmgMin": 48,
+   "dmgMax": 90,
    "stats": {
     "stamina": 9,
     "intellect": 14,
@@ -46647,7 +47577,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 72,
+    "dmgMax": 135,
+    "dps": 57.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 21673,
@@ -47191,10 +48127,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 55.6,
+   "dps": 41.42,
    "speed": 3.1,
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 102,
+   "dmgMax": 154,
    "stats": {
     "intellect": 25,
     "stamina": 25
@@ -47252,7 +48188,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 55.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19102,
@@ -47263,10 +48205,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 55.6,
+   "dps": 41.42,
    "speed": 3.1,
-   "dmgMin": 138,
-   "dmgMax": 207,
+   "dmgMin": 102,
+   "dmgMax": 154,
    "stats": {
     "intellect": 25,
     "stamina": 25
@@ -47302,7 +48244,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 138,
+    "dmgMax": 207,
+    "dps": 55.6
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19909,
@@ -47513,10 +48461,10 @@
    "obtain": 60,
    "ilvl": 63,
    "bind": "pickup",
-   "dps": 53.8,
+   "dps": 40.11,
    "speed": 2.1,
-   "dmgMin": 90,
-   "dmgMax": 136,
+   "dmgMin": 67,
+   "dmgMax": 101,
    "stats": {
     "stamina": 21,
     "intellect": 21
@@ -47554,7 +48502,13 @@
       "group": true
      }
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 90,
+    "dmgMax": 136,
+    "dps": 53.8
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 21715,
@@ -48696,10 +49650,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 47.2,
+   "dps": 31.56,
    "speed": 2.9,
-   "dmgMin": 96,
-   "dmgMax": 178,
+   "dmgMin": 64,
+   "dmgMax": 119,
    "stats": {
     "stamina": 12,
     "intellect": 7
@@ -48725,7 +49679,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 96,
+    "dmgMax": 178,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272683,
@@ -48736,10 +49696,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 47.2,
+   "dps": 31.56,
    "speed": 2,
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "stats": {
     "stamina": 8,
     "intellect": 7
@@ -48764,7 +49724,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272856,
@@ -48775,10 +49741,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 47.2,
+   "dps": 31.56,
    "speed": 2,
-   "dmgMin": 66,
-   "dmgMax": 123,
+   "dmgMin": 44,
+   "dmgMax": 82,
    "stats": {
     "stamina": 8,
     "intellect": 7
@@ -48803,7 +49769,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 66,
+    "dmgMax": 123,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 272857,
@@ -48814,10 +49786,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 47.2,
+   "dps": 31.56,
    "speed": 2.9,
-   "dmgMin": 96,
-   "dmgMax": 178,
+   "dmgMin": 64,
+   "dmgMax": 119,
    "stats": {
     "stamina": 12,
     "intellect": 7
@@ -48843,7 +49815,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 96,
+    "dmgMax": 178,
+    "dps": 47.2
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19896,
@@ -49134,10 +50112,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 42.7,
+   "dps": 28.56,
    "speed": 1.5,
-   "dmgMin": 44,
-   "dmgMax": 84,
+   "dmgMin": 29,
+   "dmgMax": 56,
    "stats": {
     "stamina": 13
    },
@@ -49177,7 +50155,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 44,
+    "dmgMax": 84,
+    "dps": 42.7
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19908,
@@ -49563,10 +50547,10 @@
    "obtain": 60,
    "ilvl": 65,
    "bind": "pickup",
-   "dps": 42.5,
+   "dps": 28.56,
    "speed": 1.8,
-   "dmgMin": 53,
-   "dmgMax": 100,
+   "dmgMin": 35,
+   "dmgMax": 67,
    "stats": {
     "intellect": 6
    },
@@ -49607,7 +50591,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 53,
+    "dmgMax": 100,
+    "dps": 42.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 19347,
@@ -50119,10 +51109,10 @@
    "obtain": 60,
    "ilvl": 70,
    "bind": "pickup",
-   "dps": 41.5,
+   "dps": 34.43,
    "speed": 2.4,
-   "dmgMin": 62,
-   "dmgMax": 137,
+   "dmgMin": 33,
+   "dmgMax": 83,
    "stats": {
     "strength": 7,
     "stamina": 10,
@@ -50167,7 +51157,13 @@
      "asap": 60,
      "rec": 60
     }
-   ]
+   ],
+   "tableDamage": {
+    "dmgMin": 62,
+    "dmgMax": 137,
+    "dps": 41.5
+   },
+   "damageFrom": "wowsims"
   },
   {
    "id": 233797,
