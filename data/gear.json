@@ -171136,138 +171136,6 @@
    ]
   },
   {
-   "id": 260168,
-   "name": "Mourner's Shroud",
-   "kind": "Cloth",
-   "slot": "Back",
-   "quality": 2,
-   "req": 0,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "pickup",
-   "armor": 34,
-   "stats": {
-    "strength": 7,
-    "stamina": 9
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_misc_cape_03",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Potential Panacea",
-     "questId": 86813,
-     "requiredLevel": 47,
-     "zone": "Azshara",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=86813",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
-   "id": 260169,
-   "name": "Amice of Sorrow",
-   "kind": "Cloth",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 0,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "pickup",
-   "armor": 51,
-   "stats": {
-    "intellect": 14
-   },
-   "bonus": {
-    "spellPower": 9
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_09",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Potential Panacea",
-     "questId": 86813,
-     "requiredLevel": 47,
-     "zone": "Azshara",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=86813",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
-   "id": 260171,
-   "name": "Timbermaw Prayer Beads",
-   "kind": "Neck",
-   "slot": "Neck",
-   "quality": 2,
-   "req": 0,
-   "obtain": 47,
-   "ilvl": 52,
-   "bind": "pickup",
-   "stats": {
-    "agility": 10,
-    "spirit": 5
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_jewelry_amulet_05",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Potential Panacea",
-     "questId": 86813,
-     "requiredLevel": 47,
-     "zone": "Azshara",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=86813",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 47,
-     "rec": 47
-    }
-   ]
-  },
-  {
    "id": 276734,
    "name": "Wrex's Pinky Ring",
    "kind": "Ring",
@@ -192649,95 +192517,54 @@
    ]
   },
   {
-   "id": 259892,
-   "name": "Feardred's Cleansed Amulet",
-   "kind": "Neck",
-   "slot": "Neck",
+   "id": 260179,
+   "name": "Barkwoven Belt",
+   "kind": "Leather",
+   "slot": "Waist",
    "quality": 2,
    "req": 0,
    "obtain": 51,
    "ilvl": 52,
    "bind": "pickup",
+   "armor": 77,
    "stats": {
-    "spirit": 8
+    "spirit": 11
    },
    "bonus": {
-    "spellPower": 9
+    "spellPower": 13
    },
    "equip": [],
    "use": [],
    "chance": [],
    "era": "new",
    "numbers": "client",
-   "icon": "inv_jewelry_amulet_07",
+   "icon": "inv_belt_24",
    "raceMask": -1,
    "phase": 1,
    "set": null,
    "sources": [
     {
      "type": "quest",
-     "quest": "Master Feardred",
-     "questId": 86777,
-     "requiredLevel": 47,
+     "quest": "Ley of the Land",
+     "questId": 91685,
+     "level": 54,
+     "requiredLevel": 45,
      "zone": "Azshara",
-     "faction": "both",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=86777",
-     "basis": {
-      "name": "Master Feardred",
-      "level": 52,
-      "rank": "rare",
-      "from": "wowhead",
-      "group": false,
-      "steps": 1
+     "bands": {
+      "red": 45,
+      "orange": 50,
+      "yellow": 52,
+      "green": 57
      },
-     "asap": 49,
-     "rec": 51
-    }
-   ]
-  },
-  {
-   "id": 260167,
-   "name": "Adventurer's Lost Boots",
-   "kind": "Leather",
-   "slot": "Feet",
-   "quality": 2,
-   "req": 0,
-   "obtain": 51,
-   "ilvl": 52,
-   "bind": "pickup",
-   "armor": 94,
-   "stats": {
-    "agility": 4,
-    "stamina": 15,
-    "spirit": 8
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_boots_chain_07",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Master Feardred",
-     "questId": 86777,
-     "requiredLevel": 47,
-     "zone": "Azshara",
-     "faction": "both",
+     "faction": "horde",
      "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=86777",
+     "ref": "https://foreverchanges.pro/quest/91685",
      "basis": {
-      "name": "Master Feardred",
-      "level": 52,
-      "rank": "rare",
+      "name": "Celegosa",
+      "level": 54,
+      "rank": "elite",
       "from": "wowhead",
-      "group": false,
+      "group": true,
       "steps": 1
      },
      "asap": 49,
@@ -198136,6 +197963,103 @@
    ]
   },
   {
+   "id": 259892,
+   "name": "Feardred's Cleansed Amulet",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 0,
+   "obtain": 52,
+   "ilvl": 52,
+   "bind": "pickup",
+   "stats": {
+    "spirit": 8
+   },
+   "bonus": {
+    "spellPower": 9
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_amulet_07",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Master Feardred",
+     "questId": 86777,
+     "requiredLevel": 47,
+     "zone": "Azshara",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/quest=86777",
+     "basis": {
+      "name": "Master Feardred",
+      "level": 53,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 50,
+     "rec": 52
+    }
+   ]
+  },
+  {
+   "id": 260167,
+   "name": "Adventurer's Lost Boots",
+   "kind": "Leather",
+   "slot": "Feet",
+   "quality": 2,
+   "req": 0,
+   "obtain": 52,
+   "ilvl": 52,
+   "bind": "pickup",
+   "armor": 94,
+   "stats": {
+    "agility": 4,
+    "stamina": 15,
+    "spirit": 8
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_boots_chain_07",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Master Feardred",
+     "questId": 86777,
+     "requiredLevel": 47,
+     "zone": "Azshara",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/quest=86777",
+     "basis": {
+      "name": "Master Feardred",
+      "level": 53,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 50,
+     "rec": 52
+    }
+   ]
+  },
+  {
    "id": 260216,
    "name": "Ouroboros Ring",
    "kind": "Ring",
@@ -203199,53 +203123,148 @@
    ]
   },
   {
-   "id": 260179,
-   "name": "Barkwoven Belt",
-   "kind": "Leather",
-   "slot": "Waist",
+   "id": 260168,
+   "name": "Mourner's Shroud",
+   "kind": "Cloth",
+   "slot": "Back",
    "quality": 2,
    "req": 0,
    "obtain": 53,
    "ilvl": 52,
    "bind": "pickup",
-   "armor": 77,
+   "armor": 34,
    "stats": {
-    "spirit": 11
+    "strength": 7,
+    "stamina": 9
    },
-   "bonus": {
-    "spellPower": 13
-   },
+   "bonus": {},
    "equip": [],
    "use": [],
    "chance": [],
    "era": "new",
    "numbers": "client",
-   "icon": "inv_belt_24",
+   "icon": "inv_misc_cape_03",
    "raceMask": -1,
    "phase": 1,
    "set": null,
    "sources": [
     {
      "type": "quest",
-     "quest": "Ley of the Land",
-     "questId": 91685,
-     "level": 54,
-     "requiredLevel": 45,
+     "quest": "Potential Panacea",
+     "questId": 86813,
+     "requiredLevel": 47,
      "zone": "Azshara",
-     "bands": {
-      "red": 45,
-      "orange": 50,
-      "yellow": 52,
-      "green": 57
-     },
-     "faction": "horde",
+     "faction": "both",
      "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/91685",
+     "ref": "https://www.wowhead.com/forever/quest=86813",
      "basis": {
-      "from": "quest-level",
-      "group": false
+      "name": "Legashi Soulstealer",
+      "level": 54,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "step": 86925,
+      "steps": 7
      },
-     "asap": 45,
+     "asap": 51,
+     "rec": 53
+    }
+   ]
+  },
+  {
+   "id": 260169,
+   "name": "Amice of Sorrow",
+   "kind": "Cloth",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 0,
+   "obtain": 53,
+   "ilvl": 52,
+   "bind": "pickup",
+   "armor": 51,
+   "stats": {
+    "intellect": 14
+   },
+   "bonus": {
+    "spellPower": 9
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_09",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Potential Panacea",
+     "questId": 86813,
+     "requiredLevel": 47,
+     "zone": "Azshara",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/quest=86813",
+     "basis": {
+      "name": "Legashi Soulstealer",
+      "level": 54,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "step": 86925,
+      "steps": 7
+     },
+     "asap": 51,
+     "rec": 53
+    }
+   ]
+  },
+  {
+   "id": 260171,
+   "name": "Timbermaw Prayer Beads",
+   "kind": "Neck",
+   "slot": "Neck",
+   "quality": 2,
+   "req": 0,
+   "obtain": 53,
+   "ilvl": 52,
+   "bind": "pickup",
+   "stats": {
+    "agility": 10,
+    "spirit": 5
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_jewelry_amulet_05",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Potential Panacea",
+     "questId": 86813,
+     "requiredLevel": 47,
+     "zone": "Azshara",
+     "faction": "both",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/quest=86813",
+     "basis": {
+      "name": "Legashi Soulstealer",
+      "level": 54,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "step": 86925,
+      "steps": 7
+     },
+     "asap": 51,
      "rec": 53
     }
    ]
@@ -209095,6 +209114,178 @@
       "from": "wowhead",
       "group": true
      }
+    }
+   ]
+  },
+  {
+   "id": 260210,
+   "name": "A Bigger Shield",
+   "kind": "Shield",
+   "slot": "Shield",
+   "quality": 3,
+   "req": 0,
+   "obtain": 54,
+   "ilvl": 56,
+   "bind": "pickup",
+   "armor": 1930,
+   "block": 35,
+   "stats": {
+    "agility": 7,
+    "stamina": 7
+   },
+   "bonus": {
+    "defense": 4
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shield_11",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Deadliest Catch",
+     "questId": 91611,
+     "level": 56,
+     "requiredLevel": 50,
+     "zone": "Azshara",
+     "bands": {
+      "red": 50,
+      "orange": 52,
+      "yellow": 54,
+      "green": 59
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/91611",
+     "basis": {
+      "name": "Mammoth Shark",
+      "level": 57,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 52,
+     "rec": 54
+    }
+   ]
+  },
+  {
+   "id": 260211,
+   "name": "Panic Hands",
+   "kind": "Leather",
+   "slot": "Hands",
+   "quality": 3,
+   "req": 0,
+   "obtain": 54,
+   "ilvl": 56,
+   "bind": "pickup",
+   "armor": 100,
+   "stats": {
+    "strength": 13,
+    "agility": 13,
+    "stamina": 13
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_gauntlets_19",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Deadliest Catch",
+     "questId": 91611,
+     "level": 56,
+     "requiredLevel": 50,
+     "zone": "Azshara",
+     "bands": {
+      "red": 50,
+      "orange": 52,
+      "yellow": 54,
+      "green": 59
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/91611",
+     "basis": {
+      "name": "Mammoth Shark",
+      "level": 57,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 52,
+     "rec": 54
+    }
+   ]
+  },
+  {
+   "id": 260212,
+   "name": "Bad Hat",
+   "kind": "Cloth",
+   "slot": "Head",
+   "quality": 3,
+   "req": 0,
+   "obtain": 54,
+   "ilvl": 56,
+   "bind": "pickup",
+   "armor": 65,
+   "stats": {
+    "intellect": 17,
+    "spirit": 17
+   },
+   "bonus": {
+    "healing": 37,
+    "spellDamage": 12
+   },
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_helmet_50",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Deadliest Catch",
+     "questId": 91611,
+     "level": 56,
+     "requiredLevel": 50,
+     "zone": "Azshara",
+     "bands": {
+      "red": 50,
+      "orange": 52,
+      "yellow": 54,
+      "green": 59
+     },
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://foreverchanges.pro/quest/91611",
+     "basis": {
+      "name": "Mammoth Shark",
+      "level": 57,
+      "rank": "elite",
+      "from": "wowhead",
+      "group": true,
+      "steps": 1
+     },
+     "asap": 52,
+     "rec": 54
     }
    ]
   },
@@ -218418,94 +218609,6 @@
    ]
   },
   {
-   "id": 281538,
-   "name": "Matriarch's Mantle",
-   "kind": "Leather",
-   "slot": "Shoulder",
-   "quality": 2,
-   "req": 0,
-   "obtain": 55,
-   "ilvl": 59,
-   "bind": "pickup",
-   "armor": 114,
-   "stats": {
-    "strength": 10,
-    "spirit": 14
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shoulder_27",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Too Bad to Bear",
-     "questId": 97404,
-     "requiredLevel": 55,
-     "zone": "Winterspring",
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=97404",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 55,
-     "rec": 55
-    }
-   ]
-  },
-  {
-   "id": 281539,
-   "name": "Bear Fur Cowl",
-   "kind": "Cloth",
-   "slot": "Head",
-   "quality": 2,
-   "req": 0,
-   "obtain": 55,
-   "ilvl": 59,
-   "bind": "pickup",
-   "armor": 62,
-   "stats": {
-    "stamina": 17,
-    "intellect": 17
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_helmet_16",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Too Bad to Bear",
-     "questId": 97404,
-     "requiredLevel": 55,
-     "zone": "Winterspring",
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://www.wowhead.com/forever/quest=97404",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 55,
-     "rec": 55
-    }
-   ]
-  },
-  {
    "id": 12059,
    "name": "Conqueror's Medallion",
    "kind": "Neck",
@@ -219149,166 +219252,6 @@
       "steps": 3
      },
      "asap": 53,
-     "rec": 55
-    }
-   ]
-  },
-  {
-   "id": 260210,
-   "name": "A Bigger Shield",
-   "kind": "Shield",
-   "slot": "Shield",
-   "quality": 3,
-   "req": 0,
-   "obtain": 55,
-   "ilvl": 56,
-   "bind": "pickup",
-   "armor": 1930,
-   "block": 35,
-   "stats": {
-    "agility": 7,
-    "stamina": 7
-   },
-   "bonus": {
-    "defense": 4
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_shield_11",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Deadliest Catch",
-     "questId": 91611,
-     "level": 56,
-     "requiredLevel": 50,
-     "zone": "Azshara",
-     "bands": {
-      "red": 50,
-      "orange": 52,
-      "yellow": 54,
-      "green": 59
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/91611",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 50,
-     "rec": 55
-    }
-   ]
-  },
-  {
-   "id": 260211,
-   "name": "Panic Hands",
-   "kind": "Leather",
-   "slot": "Hands",
-   "quality": 3,
-   "req": 0,
-   "obtain": 55,
-   "ilvl": 56,
-   "bind": "pickup",
-   "armor": 100,
-   "stats": {
-    "strength": 13,
-    "agility": 13,
-    "stamina": 13
-   },
-   "bonus": {},
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_gauntlets_19",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Deadliest Catch",
-     "questId": 91611,
-     "level": 56,
-     "requiredLevel": 50,
-     "zone": "Azshara",
-     "bands": {
-      "red": 50,
-      "orange": 52,
-      "yellow": 54,
-      "green": 59
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/91611",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 50,
-     "rec": 55
-    }
-   ]
-  },
-  {
-   "id": 260212,
-   "name": "Bad Hat",
-   "kind": "Cloth",
-   "slot": "Head",
-   "quality": 3,
-   "req": 0,
-   "obtain": 55,
-   "ilvl": 56,
-   "bind": "pickup",
-   "armor": 65,
-   "stats": {
-    "intellect": 17,
-    "spirit": 17
-   },
-   "bonus": {
-    "healing": 37,
-    "spellDamage": 12
-   },
-   "equip": [],
-   "use": [],
-   "chance": [],
-   "era": "new",
-   "numbers": "client",
-   "icon": "inv_helmet_50",
-   "raceMask": -1,
-   "phase": 1,
-   "set": null,
-   "sources": [
-    {
-     "type": "quest",
-     "quest": "Deadliest Catch",
-     "questId": 91611,
-     "level": 56,
-     "requiredLevel": 50,
-     "zone": "Azshara",
-     "bands": {
-      "red": 50,
-      "orange": 52,
-      "yellow": 54,
-      "green": 59
-     },
-     "faction": "horde",
-     "confidence": "community-untested",
-     "ref": "https://foreverchanges.pro/quest/91611",
-     "basis": {
-      "from": "quest-level",
-      "group": false
-     },
-     "asap": 50,
      "rec": 55
     }
    ]
@@ -249077,6 +249020,102 @@
       "from": "wowhead",
       "group": true
      }
+    }
+   ]
+  },
+  {
+   "id": 281538,
+   "name": "Matriarch's Mantle",
+   "kind": "Leather",
+   "slot": "Shoulder",
+   "quality": 2,
+   "req": 0,
+   "obtain": 58,
+   "ilvl": 59,
+   "bind": "pickup",
+   "armor": 114,
+   "stats": {
+    "strength": 10,
+    "spirit": 14
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_shoulder_27",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Too Bad to Bear",
+     "questId": 97404,
+     "requiredLevel": 55,
+     "zone": "Winterspring",
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/quest=97404",
+     "basis": {
+      "name": "Kuroma",
+      "level": 59,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 56,
+     "rec": 58
+    }
+   ]
+  },
+  {
+   "id": 281539,
+   "name": "Bear Fur Cowl",
+   "kind": "Cloth",
+   "slot": "Head",
+   "quality": 2,
+   "req": 0,
+   "obtain": 58,
+   "ilvl": 59,
+   "bind": "pickup",
+   "armor": 62,
+   "stats": {
+    "stamina": 17,
+    "intellect": 17
+   },
+   "bonus": {},
+   "equip": [],
+   "use": [],
+   "chance": [],
+   "era": "new",
+   "numbers": "client",
+   "icon": "inv_helmet_16",
+   "raceMask": -1,
+   "phase": 1,
+   "set": null,
+   "sources": [
+    {
+     "type": "quest",
+     "quest": "Too Bad to Bear",
+     "questId": 97404,
+     "requiredLevel": 55,
+     "zone": "Winterspring",
+     "faction": "horde",
+     "confidence": "community-untested",
+     "ref": "https://www.wowhead.com/forever/quest=97404",
+     "basis": {
+      "name": "Kuroma",
+      "level": 59,
+      "rank": "normal",
+      "from": "wowhead",
+      "group": false,
+      "steps": 1
+     },
+     "asap": 56,
+     "rec": 58
     }
    ]
   },

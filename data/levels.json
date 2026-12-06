@@ -8241,10 +8241,10 @@
    "faction": null,
    "instance": null,
    "hardest": {
-    "id": 6652,
+    "id": 236496,
     "name": "Master Feardred",
-    "level": 52,
-    "rank": "rare",
+    "level": 53,
+    "rank": "normal",
     "from": "wowhead"
    },
    "steps": 1
@@ -8254,7 +8254,14 @@
    "minLevel": 47,
    "faction": null,
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 236867,
+    "name": "Legashi Soulstealer",
+    "level": 54,
+    "rank": "normal",
+    "from": "wowhead",
+    "step": 86925
+   },
    "steps": 7
   },
   "86814": {
@@ -8403,7 +8410,13 @@
    "minLevel": 50,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 12125,
+    "name": "Mammoth Shark",
+    "level": 57,
+    "rank": "elite",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "91685": {
@@ -8411,7 +8424,13 @@
    "minLevel": 45,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 247972,
+    "name": "Celegosa",
+    "level": 54,
+    "rank": "elite",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "91696": {
@@ -10209,7 +10228,13 @@
    "minLevel": 55,
    "faction": "horde",
    "instance": null,
-   "hardest": null,
+   "hardest": {
+    "id": 269275,
+    "name": "Kuroma",
+    "level": 59,
+    "rank": "normal",
+    "from": "wowhead"
+   },
    "steps": 1
   },
   "97405": {
@@ -10237,7 +10262,7 @@
   "97558": {
    "classes": null,
    "minLevel": 6,
-   "faction": null,
+   "faction": "horde",
    "instance": null,
    "hardest": {
     "id": 1545,
@@ -16326,6 +16351,24 @@
    "rank": "normal",
    "from": "wowhead"
   },
+  "6200": {
+   "name": "Legashi Satyr",
+   "level": 52,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "6201": {
+   "name": "Legashi Rogue",
+   "level": 53,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "6202": {
+   "name": "Legashi Hellcaller",
+   "level": 53,
+   "rank": "normal",
+   "from": "wowhead"
+  },
   "6206": {
    "name": "Caverndeep Burrower",
    "level": 40,
@@ -16551,12 +16594,6 @@
   "6648": {
    "name": "Antilos",
    "level": 50,
-   "rank": "rare",
-   "from": "wowhead"
-  },
-  "6652": {
-   "name": "Master Feardred",
-   "level": 52,
    "rank": "rare",
    "from": "wowhead"
   },
@@ -19566,6 +19603,12 @@
    "rank": "boss",
    "from": "questie"
   },
+  "12125": {
+   "name": "Mammoth Shark",
+   "level": 57,
+   "rank": "elite",
+   "from": "wowhead"
+  },
   "12178": {
    "name": "Tortured Druid",
    "level": 56,
@@ -20994,6 +21037,30 @@
    "rank": "elite",
    "from": "wowhead"
   },
+  "236496": {
+   "name": "Master Feardred",
+   "level": 53,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "236867": {
+   "name": "Legashi Soulstealer",
+   "level": 54,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "236874": {
+   "name": "Legashi Hellraiser",
+   "level": 54,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "236876": {
+   "name": "Legashi Blackguard",
+   "level": 54,
+   "rank": "normal",
+   "from": "wowhead"
+  },
   "239939": {
    "name": "Lord Sarthiss",
    "level": 52,
@@ -21155,6 +21222,12 @@
    "level": null,
    "rank": "rare-elite",
    "from": null
+  },
+  "247972": {
+   "name": "Celegosa",
+   "level": 54,
+   "rank": "elite",
+   "from": "wowhead"
   },
   "248362": {
    "name": "Shinyfinder Narf",
@@ -22083,6 +22156,18 @@
   "269185": {
    "name": "Headsplitter",
    "level": 17,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "269275": {
+   "name": "Kuroma",
+   "level": 59,
+   "rank": "normal",
+   "from": "wowhead"
+  },
+  "269276": {
+   "name": "Kamuro",
+   "level": 59,
    "rank": "normal",
    "from": "wowhead"
   },
