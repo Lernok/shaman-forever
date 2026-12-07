@@ -392,9 +392,50 @@
   "1.60.1.71139/patch",
   "1.60.1.71309/hotfix-112414+6361",
   "1.60.1.71309/hotfix-112414+6367",
+  "1.60.1.71309/hotfix-113188+16",
+  "1.60.1.71309/hotfix-113837+5",
+  "1.60.1.71309/hotfix-113842+12",
+  "1.60.1.71309/hotfix-114516+4",
   "1.60.1.71309/patch"
  ],
  "updates": [
+  {
+   "id": "1.60.1.71309/hotfix-113842+12",
+   "version": "1.60.1.71309",
+   "hotfix": true,
+   "date": "2026-12-07",
+   "spells": [
+    {
+     "name": "S03 - Item - Naxxramas - Shaman - Tank 2P Bonus",
+     "spec": "other",
+     "status": "changed",
+     "lines": [
+      {
+       "k": "effect 1",
+       "from": null,
+       "to": "+2 expertise"
+      }
+     ]
+    },
+    {
+     "name": "S03 - Item - Naxxramas - Warlock - Tank 2P Bonus",
+     "spec": "other",
+     "status": "changed",
+     "lines": [
+      {
+       "k": "effect 3",
+       "from": "+2% spell hit",
+       "to": null
+      },
+      {
+       "k": "effect 1",
+       "from": null,
+       "to": "+2 expertise"
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "1.60.1.71309/hotfix-112414+6367",
    "version": "1.60.1.71309",

@@ -1,1 +1,1 @@
-window.SITE_META = {"talents":{"source":"talentsforever.com","generated":"2026-12-05","build":"1.60.1.70755"},"items":{"build":"1.60.1.71309","eraBuild":"1.15.9.71313","count":8092},"syncedAt":"2026-12-06"};
+window.SITE_META = {"talents":{"source":"talentsforever.com","generated":"2026-12-05","build":"1.60.1.70755"},"items":{"build":"1.60.1.71309","eraBuild":"1.15.9.71313","count":8092},"syncedAt":"2026-12-07"};
