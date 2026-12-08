@@ -66929,18 +66929,16 @@
    "era": "classic",
    "armor": 78,
    "stats": {
-    "stamina": 17,
+    "stamina": 21,
     "intellect": 20
    },
-   "equip": [
-    "Equip: Improves your chance to get a critical strike with spells by 2%."
-   ],
+   "equip": [],
    "use": [],
    "chance": [],
    "bonus": {
-    "spellCrit": 2
+    "critRating": 28
    },
-   "numbers": "classic",
+   "numbers": "client",
    "icon": "inv_helmet_59",
    "phase": null
   },
@@ -66958,17 +66956,15 @@
    "armor": 166,
    "stats": {
     "intellect": 20,
-    "spirit": 30
+    "spirit": 26
    },
-   "equip": [
-    "Equip: Increases damage and healing done by magical spells and effects by up to 18."
-   ],
+   "equip": [],
    "use": [],
    "chance": [],
    "bonus": {
-    "spellPower": 18
+    "spellPower": 27
    },
-   "numbers": "classic",
+   "numbers": "client",
    "icon": "inv_pants_05",
    "phase": null
   },
@@ -66985,20 +66981,17 @@
    "era": "classic",
    "armor": 190,
    "stats": {
-    "strength": 13,
+    "strength": 17,
+    "agility": 29,
     "stamina": 20
    },
-   "equip": [
-    "Equip: Improves your chance to get a critical strike by 2%.",
-    "Equip: Increases your chance to dodge an attack by 1%."
-   ],
+   "equip": [],
    "use": [],
    "chance": [],
    "bonus": {
-    "crit": 2,
-    "dodge": 1
+    "hitRating": 10
    },
-   "numbers": "classic",
+   "numbers": "client",
    "icon": "inv_chest_chain_13",
    "phase": null
   },
