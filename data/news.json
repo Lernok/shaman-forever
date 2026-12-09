@@ -2,6 +2,27 @@
   "_readme": "Site updates shown on the News page, newest first. Game data changes come from data/changelog.json (written by scripts/sync.js).",
   "site": [
     {
+      "day": "2026-12-09",
+      "title": {
+        "es": "Pesos con el Maelstrom nuevo, tótems simulados y Pre-raid sin Tier 0.5",
+        "en": "Weights with the new Maelstrom, simulated totems and Pre-raid without Tier 0.5"
+      },
+      "items": [
+        {
+          "es": "Pesos de Enhancement simulados de nuevo con el cambio de Maelstrom Weapon del 7-dic (hasta 9% de golpe con hechizos y +15% de daño de Lightning Bolt por carga): el daño con hechizos sube de 1,31 a 1,78 de poder de ataque por punto en raid, el crítico de 2,88 a 3,13 y la celeridad de 2,42 a 2,99; el Intelecto baja un poco (2,87 → 2,53).",
+          "en": "Enhancement weights simulated again with the Dec 7 Maelstrom Weapon change (up to 9% spell hit and +15% Lightning Bolt damage per stack): spell damage goes from 1.31 to 1.78 attack power per point in a raid, crit rating from 2.88 to 3.13 and haste from 2.42 to 2.99; Intellect drops a little (2.87 → 2.53)."
+        },
+        {
+          "es": "Tótems simulados uno por uno: Totem of the Maelstrom (Pix Xizzix, 50 Reals) vale 39 de poder de ataque en raid, Totem of the Storm 23, Totem of Rage 21 y Burning Totem nada (solo sirve solo). Pre-raid ahora elige Totem of the Maelstrom, como Wowhead e Icy Veins.",
+          "en": "Totems simulated one by one: Totem of the Maelstrom (Pix Xizzix, 50 Reals) is worth 39 attack power in a raid, Totem of the Storm 23, Totem of Rage 21 and Burning Totem nothing (it only helps solo). Pre-raid now picks Totem of the Maelstrom, like Wowhead and Icy Veins."
+        },
+        {
+          "es": "Equipo › Pre-raid: casilla \"Tier 0.5\" para sacar la cadena (unos 650 de oro en materiales y pagos). Sin ella el set pierde alrededor de 6%, o 3% con Peletería.",
+          "en": "Equipo › Pre-raid: a \"Tier 0.5\" box to leave the chain out (some 650 gold in materials and fees). Without it the set loses about 6%, or 3% with Leatherworking."
+        }
+      ]
+    },
+    {
       "day": "2026-11-25",
       "title": {
         "es": "Pre-raid, Tier 0.5 y pesos nuevos",

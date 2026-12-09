@@ -16,21 +16,17 @@ const args = process.argv.slice(2);
 const game = require('./lib/game').folder(args.find(a => /[\\/]/.test(a)));
 const realmWanted = args.find(a => !/[\\/]/.test(a));
 
-// The bytes of AUCTIONATOR_PRICE_DATABASE["<realm>"], a Lua string literal.
+// The bytes of AUCTIONATOR_PRICE_DATABASE["<realm>"]: a Lua string literal,
+// or (Auctionator since December) a table of string chunks to join.
 function realms(file) {
   const b = fs.readFileSync(file);
   const start = b.indexOf(Buffer.from('AUCTIONATOR_PRICE_DATABASE = {'));
   const end = b.indexOf(Buffer.from('\n}'), start);
   const out = {};
-  let i = start;
-  for (;;) {
-    i = b.indexOf(Buffer.from('["'), i);
-    if (i < 0 || i > end) break;
-    const close = b.indexOf(Buffer.from('"] = "'), i);
-    if (close < 0 || close > end) break;
-    const realm = b.slice(i + 2, close).toString('utf8');
-    i = close + 6;
+  // A Lua string literal from the opening quote at i: its bytes and where it ends.
+  const str = i => {
     const bytes = [];
+    i++;
     for (;;) {
       const c = b[i++];
       if (c === 0x22) break;
@@ -46,7 +42,33 @@ function realms(file) {
       else if (d === 0x0d && b[i] === 0x0a) { i++; bytes.push(10); }
       else bytes.push(d);
     }
-    out[realm] = Buffer.from(bytes);
+    return { bytes, i };
+  };
+  // Each top-level key starts a line: ["name"] = "..." or ["name"] = { "...", "...", }.
+  let i = start;
+  for (;;) {
+    i = b.indexOf(Buffer.from('\n["'), i);
+    if (i < 0 || i > end) break;
+    const close = b.indexOf(Buffer.from('"] = '), i);
+    const realm = b.slice(i + 3, close).toString('utf8');
+    i = close + 5;
+    if (b[i] === 0x22) {
+      const r = str(i);
+      out[realm] = Buffer.from(r.bytes);
+      i = r.i;
+    } else if (b[i] === 0x7b) {
+      // Each chunk is a CBOR map of its own (10,000 items at most).
+      const parts = [];
+      i++;
+      for (;;) {
+        while (b[i] === 0x0a || b[i] === 0x0d || b[i] === 0x20 || b[i] === 0x09 || b[i] === 0x2c) i++;
+        if (b[i] !== 0x22) break;
+        const r = str(i);
+        parts.push(Buffer.from(r.bytes));
+        i = r.i;
+      }
+      out[realm] = parts;
+    }
   }
   return out;
 }
@@ -58,7 +80,7 @@ for (const a of fs.existsSync(accounts) ? fs.readdirSync(accounts) : []) {
   if (!fs.existsSync(f)) continue;
   for (const [realm, bytes] of Object.entries(realms(f))) {
     try {
-      const db = decode(bytes);
+      const db = Array.isArray(bytes) ? Object.assign({}, ...bytes.map(p => decode(p))) : decode(bytes);
       if (db && typeof db === 'object' && Object.keys(db).length > (all[realm] ? Object.keys(all[realm]).length : 0)) all[realm] = db;
     } catch (e) { /* a realm without data ("version" only) */ }
   }

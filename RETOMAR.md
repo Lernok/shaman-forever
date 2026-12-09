@@ -2,6 +2,17 @@
 
 Leer esta primera parte antes de seguir. Debajo está la historia del proyecto (plan de fases y sesiones).
 
+## 2026-12-09: update general (raids abren hoy), pesos, tótems, Pre-raid sin 0.5, oro
+
+- **Pedido del usuario:** info nueva, datos/equipo al día, BiS contra otras páginas, alternativas al Tier 0.5 (caro), precios de wowfah, qué farmear para la montura de 900 de oro. Juega Puter (Tauren, Desuello + Peletería) en US RP-PvP Horde (= mercado por defecto de wowfah.com).
+- **Novedades del juego:** hotfixes 7-dic (Maelstrom: golpe con hechizos 1-9% y +3-15% LB por carga, ya en WoWSims upstream: el parche local MWDEC4 quedó guardado en `enhsim2/mwdec4-local.patch` y el worktree está en origin/master b228273b04); 8-dic: recetas de reputación mucho más baratas, Writs de una sola vez con más reputación, Stormshroud Pants de nuevo en vendedor (Werg Thickblade, Tirisfal), desuello de bichos 61-62 (UBRS) con +skill. Raids (Onyxia, Barrow Deeps 10, Hyjal 20) abren el 9-dic; botín oculto hasta que se descubra.
+- **WoWSims:** recompilar = protoc de `.cache/tools/protoc-npm` + protoc-gen-go de `.cache/tools/gopath/bin` + go de `.cache/tools/go` (ver makefile). Defaults de Enh ahora en `defaults.siml`; los scripts usan `enhsim2/default-enh.build.json` (copia del build JSON viejo, env BUILD en ep2.js).
+- **Pesos (r7.txt):** raid 17/31/3: Str 2,2, Agi 1,61, Int 2,53, SD 1,78, Nat 1,05, Fire 0,73, crit 3,13, haste 2,99, pericia 5,67, MH 14,4 AP. Leveo 11/32/8 (30/45 s): Agi 1,44, Int 3,04, SD 1,77, Nat 1,19, crit 2,8, haste 2,0, pericia 4,69. Golpe leveo queda 2,6 (con TF5 el sim lo da 1,5: casi en el tope).
+- **Tótems (`enhsim2/totems.js`, r8.txt), AP raid / solo:** Maelstrom 38,9 / 32,7, Storm 22,6 / 27,7, Rage 20,7 / 19,3, Burning −2 / 20,5. Van en `TRINKET_RAID` (prebis los toma por sim). Pre-raid elige Totem of the Maelstrom (como Wowhead 8-dic e Icy Veins 7-dic).
+- **Pre-raid:** casilla "Tier 0.5" (`pbT05`). Tauren sin profesión: sin 0.5 −6,2%; etapas 1-3 −3,2%; con Peletería sin 0.5 −3,1% (Black Dragonscale Helm, Spiritcaller, Timbermaw Tunic, Ironfeather: crafteos caros). Costo estimado del 0.5 con wowfah (9-dic): ~650 g (Mooncloth ×3 175 g, Cured Rugged Hide ×4 94 g, Brazier 120-133 g, Delicate Arcanite Converter 36 g, Flask of Supreme Power 37 g, pagos 20+40+40 g...). Icy Veins "Affordable" mide −12% en nuestro motor (Soulstealer, Clutch of Andros, Ogre Forged Hauberk...).
+- **Precios:** Auctionator nuevo guarda cada reino como tabla de trozos CBOR (10.000 ítems cada uno): `import-prices.js` los une. prices.json = RPPvP Horde 9-dic.
+- **Addon 0.37.4:** empalmados weights, items, names, paths, dungeons, pre.
+
 ## 2026-12-05: leveo Enh después del hotfix de Maelstrom Weapon, Mindfulness a 5 min, Ghost Wolf
 
 - **Pedido del usuario:** árbol de leveo al día con el hotfix del 4-dic, peleas de 5 min, opiniones sobre "sin Mindfulness se siente mal", y al menos 1 punto en Improved Ghost Wolf para hacer misiones con el build de raid.

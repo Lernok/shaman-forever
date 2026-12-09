@@ -44,7 +44,7 @@
   const isWeapon = i => i.dps != null && i.speed != null;
   const slotOf = i => (isWeapon(i) ? 'Weapon' : ['Shield', 'Held In Off-hand'].includes(i.slot) ? 'Off Hand' : i.slot);
   const gear = () => ((window.GEAR_DATA && window.GEAR_DATA.gear) || []).concat((window.WEAPON_DATA && window.WEAPON_DATA.weapons) || []);
-  const state = { boe: UI.store.get('pbBoe', true), pvp: UI.store.get('pbPvp', true), craft: UI.store.get('pbCraft', false), showSkipped: false };
+  const state = { boe: UI.store.get('pbBoe', true), pvp: UI.store.get('pbPvp', true), craft: UI.store.get('pbCraft', false), t05: UI.store.get('pbT05', true), showSkipped: false };
   const myProfs = () => UI.store.get('profs', []) || [];
   // Your set, per spec: pinned ids in the order you pinned them, dropped
   // ids, Tidal Focus points (null = the raid build's).
@@ -70,6 +70,8 @@
     if (s.type === 'unknown' || s.type === 'unrecorded') return false;
     if ((s.pvp || BG.test(s.zone || '')) && !state.pvp) return false;
     if ((s.type === 'drop' || s.type === 'trash' || deck(s)) && !state.boe) return false;
+    // The Tier 0.5 chain costs some 650 gold of materials and fees: it can be left out.
+    if (!state.t05 && (/Five Thunders/.test(s.note || '') || /Tier 0\.5/.test(s.note || ''))) return false;
     if (s.type === 'crafted' && !myProfs().includes(s.profession) && !(state.craft && item.bind === 'equip')) return false;
     return ['quest', 'boss', 'crafted', 'vendor', 'drop', 'trash'].includes(s.type);
   }
@@ -533,7 +535,8 @@
     html += '<div class="wp-controls">' +
       '<label class="chk chip-toggle" title="' + t('pb.boeTitle') + '"><input type="checkbox" id="pbBoe"' + (state.boe ? ' checked' : '') + '> ' + t('pb.boe') + '</label>' +
       '<label class="chk chip-toggle" title="' + t('pb.craftTitle') + '"><input type="checkbox" id="pbCraft"' + (state.craft ? ' checked' : '') + '> ' + t('pb.craft') + '</label>' +
-      '<label class="chk chip-toggle"><input type="checkbox" id="pbPvp"' + (state.pvp ? ' checked' : '') + '> ' + t('pb.pvp') + '</label></div>';
+      '<label class="chk chip-toggle"><input type="checkbox" id="pbPvp"' + (state.pvp ? ' checked' : '') + '> ' + t('pb.pvp') + '</label>' +
+      '<label class="chk chip-toggle" title="' + t('pb.t05Title') + '"><input type="checkbox" id="pbT05"' + (state.t05 ? ' checked' : '') + '> ' + t('pb.t05') + '</label></div>';
     html += '<p class="note-text dim">' + t('pb.how.' + Site.spec) + '</p>';
     html += '<p class="note-text">' + (profs.length ? t('pb.profs', { profs: profs.map(p => (window.I18N.term ? window.I18N.term(p) : p)).join(', ') }) : t('pb.noProfs')) + '</p>';
     html += mineCard(res);
@@ -568,7 +571,7 @@
     if (container.dataset.pbDrawn) window.scrollTo(0, y);
     container.dataset.pbDrawn = '1';
     const again = () => render(container, tabs, ui);
-    [['pbBoe', 'boe'], ['pbPvp', 'pvp'], ['pbCraft', 'craft']].forEach(([id, key]) => container.querySelector('#' + id).addEventListener('change', e => {
+    [['pbBoe', 'boe'], ['pbPvp', 'pvp'], ['pbCraft', 'craft'], ['pbT05', 't05']].forEach(([id, key]) => container.querySelector('#' + id).addEventListener('change', e => {
       state[key] = e.target.checked; UI.store.set(id, state[key]); again();
     }));
     container.querySelector('.pb-mine').addEventListener('click', e => {

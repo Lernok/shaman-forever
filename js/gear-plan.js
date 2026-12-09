@@ -45,15 +45,19 @@
   // three minutes.
   const WEIGHTS = {
     // Enhancement, in AP per point (these units are half that: 1 Strength =
-    // 2.2 AP = 1.1): Strength 2.2, Agility 1.37, Intellect 2.8 (1.98 in 30 s
-    // fights, 3.63 in 45 s: you run out of mana, and Mental Dexterity turns
-    // it into attack power), crit rating 2.68, hit rating 6.1 with none on
-    // gear (2.6 here: nothing past the cap), expertise rating 4.2, haste
-    // rating 1.95, spell damage 1.49, Nature 0.83, Fire 0.66. A point of
-    // weapon DPS is 14.4 AP (DPS_WEIGHT). Stamina adds no damage; it keeps a
-    // little for staying alive while leveling.
-    Enhancement: { strength: 1.1, agility: 0.68, attackPower: 1, crit: 1.34, critRating: 1.34, hit: 2.6, hitRating: 2.6, hasteRating: 0.97, expertiseRating: 2.1,
-      intellect: 1.4, stamina: 0.25, spellPower: 0.62, spellDamage: 0.88, natureDamage: 0.59, fireDamage: 0.47 },
+    // 2.2 AP = 1.1), re-measured on Dec 9 with WoWSims master of that day
+    // (Maelstrom Weapon's hotfix of Dec 7: up to 9% spell hit and +15%
+    // Lightning Bolt damage a stack) and the 11/32/8 leveling build:
+    // Strength 2.2, Agility 1.44, Intellect 3.04 (2.06 in 30 s fights, 4.02
+    // in 45 s: you run out of mana, and Mental Dexterity turns it into
+    // attack power), crit rating 2.8, expertise rating 4.69, haste rating
+    // 2.0, spell damage 1.77, Nature 1.19, Fire 0.59. Hit stays at 2.6 (6.1
+    // on Nov 25 with none on gear and Tidal Focus 3; the build's Tidal Focus
+    // 5 from 46 covers most of the cap, so the sim now prices it at 1.5).
+    // A point of weapon DPS is 14.4 AP (DPS_WEIGHT). Stamina adds no damage;
+    // it keeps a little for staying alive while leveling.
+    Enhancement: { strength: 1.1, agility: 0.72, attackPower: 1, crit: 1.4, critRating: 1.4, hit: 2.6, hitRating: 2.6, hasteRating: 1, expertiseRating: 2.34,
+      intellect: 1.52, stamina: 0.25, spellPower: 0.74, spellDamage: 1.04, natureDamage: 0.85, fireDamage: 0.42 },
     // Elemental, in spell power per point (these units are 1.2 per spell
     // power point, so each weight is that times 1.2 over the stat's price):
     // Nature 0.89, Fire and Frost 0.11 (Flame Shock), crit rating 0.53,
@@ -65,13 +69,15 @@
     Restoration: { healing: 1, spellPower: 1, intellect: 0.75, mp5: 1, spirit: 0.5, spellCrit: 0.4, critRating: 0.4, hasteRating: 0.6, stamina: 0.25 }
   };
   const WEIGHTS_RAID = {
-    // Per point in AP: Strength 2.2, Agility 1.56, Intellect 2.87 (out of
-    // mana 27 s of 180 with raid buffs and no Mana Spring from others), crit
-    // rating 2.88, hit rating 7.2 below the 8% cap (RAID_HIT: 2.2 past it),
-    // expertise rating 5.45, haste rating 2.42, spell damage 1.31, Nature
-    // 0.67, Fire 0.64, weapon DPS 14.4.
-    Enhancement: { strength: 1.1, agility: 0.78, attackPower: 1, crit: 1.44, critRating: 1.44, hit: 3.58, hitRating: 3.58, hasteRating: 1.21, expertiseRating: 2.72,
-      intellect: 1.43, stamina: 0, spellPower: 0.55, spellDamage: 0.77, natureDamage: 0.48, fireDamage: 0.46 },
+    // Per point in AP (Dec 9, the 17/31/3 raid build, Maelstrom Weapon's
+    // hotfix of Dec 7): Strength 2.2, Agility 1.61, Intellect 2.53 (out of
+    // mana 9 s of 180 with raid buffs and no Mana Spring from others), crit
+    // rating 3.13, hit rating 7.2 below the 8% cap (RAID_HIT: 2.2 past it),
+    // expertise rating 5.67, haste rating 2.99, spell damage 1.78 (1.31 on
+    // Nov 25: Lightning Bolt hits harder), Nature 1.05, Fire 0.73, weapon
+    // DPS 14.4.
+    Enhancement: { strength: 1.1, agility: 0.81, attackPower: 1, crit: 1.57, critRating: 1.57, hit: 3.58, hitRating: 3.58, hasteRating: 1.5, expertiseRating: 2.84,
+      intellect: 1.27, stamina: 0, spellPower: 0.74, spellDamage: 1.05, natureDamage: 0.75, fireDamage: 0.52 },
     // In spell power: Nature 0.88, Fire 0.12, Intellect 0.61, Spirit 0.28,
     // MP5 0.8, crit rating 0.65, hit rating 1.57 below the cap, haste 0.69.
     Elemental: { spellPower: 1, spellDamage: 1, natureDamage: 0.88, fireDamage: 0.12, frostDamage: 0.12, intellect: 0.73, spellCrit: 0.78, critRating: 0.78,
@@ -121,9 +127,14 @@
   // crit) measured one by one in WoWSims' raid setup (.cache/tools/enhsim2
   // trinkets.js, Dec 2: the trinket alone against both slots empty, priced
   // in AP by +40 AP), in these units (AP / 2). Pieces with hit aren't here:
-  // their hit counts against the cap.
+  // their hit counts against the cap. Totems too (totems.js, Dec 9, against
+  // an empty relic slot): Totem of the Maelstrom 38.9 AP (Lightning Bolt
+  // stacks Maelstrom Weapon), Totem of the Storm 22.6, Totem of Rage 20.7,
+  // Burning Totem -2 (a longer Flame Shock adds nothing in a raid; alone,
+  // 45 s, it's worth 20.5).
   const TRINKET_RAID = {
-    Enhancement: { 22321: 36, 19289: 32.2, 13965: 28.9, 272437: 28.7, 11815: 23.3, 280065: 17, 272438: 15.4, 280060: 14.1, 280074: 13.3, 249470: 6.5, 13382: 4.9, 11832: 1.4, 19287: 0.5 }
+    Enhancement: { 22321: 36, 19289: 32.2, 13965: 28.9, 272437: 28.7, 11815: 23.3, 280065: 17, 272438: 15.4, 280060: 14.1, 280074: 13.3, 249470: 6.5, 13382: 4.9, 11832: 1.4, 19287: 0.5,
+      272432: 19.5, 23199: 11.3, 22395: 10.4, 272433: 0 }
   };
   // Your whole power, roughly, for the addon's "+3% damage" and its gear
   // level: unit = attack power (Enhancement) or spell power / healing
